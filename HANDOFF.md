@@ -9,7 +9,7 @@
 
 - Proyecto: wiki local estilo Fandom para el juego **Braviestale** (`btm/jh`).
 - Ruta: `/home/gerardo/Desktop/braviestale-wiki`
-- Base: `data/braviestale_wiki.db` (SQLite + FTS5) · **430 artículos**, 7 categorías.
+- Base: `data/braviestale_wiki.db` (SQLite + FTS5) · **431 artículos**, 7 categorías.
 - Levantar: `./start.sh` o `python3 server.py` → `http://localhost:8080`.
 - Fuente canónica del juego (solo **lectura**): `/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh`
 - Historial detallado de la expansión: `~/.hermes/documentacion/braviestale-wiki/EXPANSION-20261124.md`
@@ -76,11 +76,11 @@ salieron de `lore-mundo`.
 | bestiario-enemigos | 125 | Enemigos y jefes |
 | regiones | 10 | Países y ciudades |
 | facciones | 7 | Gobiernos, gremios y pueblos |
-| sistemas-juego | 20 | Magia, armas, objetos, progresión, música, campaña… |
+| sistemas-juego | 21 | Magia, armas, objetos, progresión, música, campaña, guía de compañeros… |
 | lore-mundo | 9 | Cosmogonía, Dones, Miasma, templos, cronología |
-| **Total** | **430** | +2artículos nuevos: `progresion-niveles`, `musica-y-temas` |
+| **Total** | **431** | +1 artículo: `guia-companeros-afinidad` (2026-11-25) |
 
-- FTS: 430 filas, sin duplicados; 0 imágenes rotas.
+- FTS: 431 filas, sin duplicados; 0 imágenes rotas.
 - Respaldo previo al reorden: `data/backups/braviestale_wiki.db.pre-organizacion`.
 - Frontend: índice A–Z (`#/indice`), filtros por inicial y etiqueta dentro de cada
   categoría, y carga completa de artículos para enlaces cruzados (antes se cortaba en 300).
@@ -93,6 +93,12 @@ salieron de `lore-mundo`.
   con cita de `docs/arte/canon_personajes/*.md` y `game/data/progresion_ff4_jh.json`.
   No se asignó zodiaco: no aparece en las fuentes revisadas. Respaldo:
   `data/backups/braviestale_wiki.db.pre-fichas-20261125`.
+- `anadir_guia_companeros_20261125.py` creó `guia-companeros-afinidad` (reclutamiento,
+  afinidad 0-100, habilidades, romance y los seis arcos) y amplió las fichas de
+  Mira, Dorian, Theron, Wren, Elyra y Sable con «Cómo se une / cómo crece su vínculo /
+  su historia», todo citado desde `game/*.rpy` y `docs/*.md`. Las secciones llevan
+  marcadores para poder reejecutar el script sin duplicarlas. Respaldo:
+  `data/backups/braviestale_wiki.db.pre-guia-companeros-20261125`.
 - Imágenes: 49 generadas por IA (marcadas «Generado por IA (no canónico)» en el infobox),
   resto son sprites reales del juego copiados a `public/assets/avatars/`.
 
@@ -144,6 +150,7 @@ python3 assign_generated_images.py   # monta y marca procedencia
 python3 merge_duplicates.py          # fusiona duplicados confirmados
 python3 organizar_wiki_20261124.py   # reordena categorías + progresión/música (idempotente)
 python3 enriquecer_fichas_20261125.py # fichas de los 8 compañeros (idempotente)
+python3 anadir_guia_companeros_20261125.py # guía + 6 fichas (idempotente)
 ```
 
 Imágenes (post-proceso): `postproceso_imagenes.py` (flood fill + islas), `limpiar_final.py`
