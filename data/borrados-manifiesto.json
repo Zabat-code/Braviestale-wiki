@@ -1,0 +1,39 @@
+{
+ "borrados": [
+  {
+   "fecha": "2026-11-24",
+   "slug": "aldous",
+   "motivo": "duplicado de sabio-aldous (mismo personaje)",
+   "fila": {
+    "id": 254,
+    "slug": "aldous",
+    "title": "Sabio Aldous",
+    "subtitle": "Personaje secundario · 7 intervención(es) verificada(s)",
+    "category_slug": "personajes-secundarios",
+    "summary": "Personaje secundario con 7 intervención(es) verificadas en 2 archivo(s) del código actual.",
+    "content_markdown": "# Sabio Aldous\n\n**ID de código:** `aldous`  \n**Color de diálogo:** `#b0bec5`  \n**Intervenciones verificadas:** 7  \n\n## Resumen\n\n**Sabio Aldous** es un personaje secundario del juego con 7 intervención(es) localizadas en el código actual, distribuidas en 2 archivo(s) de guion. Este artículo consolida únicamente lo que el código actual dice: citas textuales, escenas y archivos de origen. No se infieren personalidad, motivaciones ni parentescos.\n\n## Diálogos verificados\n\n> **«La gente dice que el mar cambia de humor. Es al revés: cambia el viento y nosotros llegamos tarde a entenderlo.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:91`*\n\n> **«Si los pescadores vuelven antes del mediodía, no preguntes primero qué vieron. Mira el horizonte.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:92`*\n\n> **«He visto cosas que no deberían existir.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:95`*\n\n> **«Criaturas de la Gran Guerra. Todavía vivas.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:96`*\n\n> **«Predican en el mercado.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:99`*\n\n> **«Cuidado con ellos.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:100`*\n\n> **«Que el mar te sea favorable.»**  \n> — *Escena: dialogo aldous · `40_puerto_ballenar.rpy:103`*\n\n## Definición en código\n\n- `02_personajes.rpy:54` · SHA-256 `12c054680ab1060cb37d74f214b2ffdfbff386b1f7bf15098b16a2900808b4a5`\n\n```renpy\ndefine aldous = Character(\"Sabio Aldous\", color=\"#b0bec5\")\n```\n\n- `40_puerto_ballenar.rpy:91` · SHA-256 `30f41dfc7a6611ed2a781f366825fbcada9b92a08ca97a2cd80d21cb99bcd8c5`\n\n```renpy\naldous \"La gente dice que el mar cambia de humor. Es al revés: cambia el viento y nosotros llegamos tarde a entenderlo.\"\n```\n\n- `40_puerto_ballenar.rpy:92` · SHA-256 `30f41dfc7a6611ed2a781f366825fbcada9b92a08ca97a2cd80d21cb99bcd8c5`\n\n```renpy\naldous \"Si los pescadores vuelven antes del mediodía, no preguntes primero qué vieron. Mira el horizonte.\"\n```\n\n- `40_puerto_ballenar.rpy:95` · SHA-256 `30f41dfc7a6611ed2a781f366825fbcada9b92a08ca97a2cd80d21cb99bcd8c5`\n\n```renpy\naldous \"He visto cosas que no deberían existir.\"\n```\n\n## Archivos de origen\n\n| Archivo | SHA-256 |\n|---|---|\n| `02_personajes.rpy` | `12c054680ab1060c…` |\n| `40_puerto_ballenar.rpy` | `30f41dfc7a6611ed…` |\n\n> Fuente: fichas verificadas del código Ren'Py de Braviestale (wiki/verificada/personajes). Las citas son textuales; la asociación con cada escena es léxica, no una prueba de alcanzabilidad.\n",
+    "infobox_json": "{\"title\": \"Sabio Aldous\", \"subtitle\": \"Personaje Secundario\", \"color\": \"#b0bec5\", \"image\": \"/assets/avatars/aldous1.png\", \"attributes\": [{\"label\": \"ID de código\", \"value\": \"`aldous`\"}, {\"label\": \"Intervencias verificadas\", \"value\": \"7 en 2 archivo(s)\"}, {\"label\": \"Color de diálogo\", \"value\": \"<span style='color:#b0bec5;font-weight:bold;'>#b0bec5 ■</span>\"}, {\"label\": \"Primera escena registrada\", \"value\": \"dialogo aldous\"}]}",
+    "image_path": "/assets/avatars/aldous1.png",
+    "tags": "personajes-secundarios,aldous,npc,verificado"
+   }
+  },
+  {
+   "fecha": "2026-11-24",
+   "slug": "el-miasma-y-la-corrupcion",
+   "motivo": "subconjunto de el-miasma (mismo tema)",
+   "fila": {
+    "id": 199,
+    "slug": "el-miasma-y-la-corrupcion",
+    "title": "El Miasma y la Corrupcion",
+    "subtitle": "Energia residual corrupta fundamental del mundo",
+    "category_slug": "lore-mundo",
+    "summary": "El Miasma y la Corrupcion",
+    "content_markdown": "# El Miasma y la Corrupcion\n\nEl **Miasma** es la energia residual corrupta que rune el ciclo espiritual de **Braviestale**.\n\n## Matriz de la corrupcion\nLa presencia del Miasma en el contorno es un sintoma de la historia.\n\n## La corrupcion de la mente y el suelo\nEl miasma degrada la vida, la mente y el suelo.\n\n## Importancia narrativa\nEl Miasma no solo es un elemento de entorno: es un personaje secundario.\n",
+    "infobox_json": "{\"title\": \"El Miasma y la Corrupcion\", \"subtitle\": \"Energia residual corrupta fundamental del mundo\", \"color\": \"#22c55e\", \"attributes\": []}",
+    "image_path": null,
+    "tags": ""
+   }
+  }
+ ],
+ "fusiones": []
+}

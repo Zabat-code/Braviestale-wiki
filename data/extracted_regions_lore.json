@@ -1,0 +1,779 @@
+[
+  {
+    "slug": "aldenbrock",
+    "title": "Aldenbrock",
+    "subtitle": "Aldea rural y agrícola de oficio; hogar pacífico y punto de inicio del viaje",
+    "category_slug": "facciones-reinos",
+    "summary": "Aldenbrock es una aldea rural, familiar, agrícola y de oficio donde crecieron Kael, Mira y Dorian. Alejada del ruido bélico, sufre el asalto inicial de Destigio que desencadena la travesía heroica. Guarda en su memoria ancestral la conexión con el Templo del Fuego.",
+    "content_markdown": "# Aldenbrock\n\n**Aldenbrock** es la región inicial de *Braviestale*, una comunidad agraria de carácter apacible, laborioso y familiar. Enclavada entre colinas suaves y tierras de cultivo fértiles, es el hogar natal de Kael, Mira y Dorian, así como el taller de Bram. Su identidad dista por completo de la grandilocuencia imperial o las pretensiones militares: su fuerza radica en el trabajo artesanal, la autosuficiencia campesina y la solidaridad vecinal.\n\nEl destino de la aldea cambia drásticamente tras el sorpresivo asalto inicial perpetrado por las huestes corrompidas de Destigio, un suceso traumático que incendia sus campos y obliga a los jóvenes protagonistas a huir hacia la Ciudadela, iniciando su peregrinaje por el mundo.\n\n---\n\n## 1. Identidad Visual y Arquitectura\n\nDe acuerdo con el canon visual de trabajo ratificado, Aldenbrock cuenta con el emblema regional oficial **Opción C Aprobada**:\n- **Símbolos heráldicos:** Hogar y casa tradicional, surcos de campos agrícolas, camino o arroyo sinuoso, colinas onduladas de fondo y un brote vegetal discreto.\n- **Lectura cultural:** Aldea campesina, rural, familiar y de oficios manuales. Cero pretensiones heráldicas imperiales o marciales.\n- **Paleta cromática regional:** \n  - Verde bosque y verde agrícola.\n  - Crema y marfil natural.\n  - Ocre y oro apagado.\n  - Marrón de tierra húmeda y madera rústica como apoyo.\n- **Estilo arquitectónico:** Casas de entramado de madera local y piedra rústica no labrada, techos de paja o teja de arcilla cocida a dos aguas para soportar lluvias, cercados bajos de estacas y graneros comunales. En interiores y exteriores se evita la microtextura realista innecesaria; prima la técnica de anime pictórico y acuarela con pinceladas amplias y superficies limpias.\n- **Densidad de señalética y banderas:** Prácticamente nula en espacios domésticos (máximo un banderín de lona en todo el pueblo o el taller). La identidad se expresa a través de herramientas, canastos de mimbre, huertos y carros campesinos.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Templado, benigno y de estaciones muy marcadas. Mañanas de neblina fresca sobre los prados que dan paso a tardes luminosas, cielos despejados y brisas suaves.\n- **Entorno natural:** Valles fluviales de aluvión, arroyos cristalinos aptos para molinos hidráulicos, tierras arables ricas en humus y bosques circundantes de hoja caduca ricos en fauna silvestre menor.\n\n---\n\n## 3. Cultura, Sociedad y Costumbres\n\n- **Valores comunales:** Solidaridad vecinal, respeto a las estaciones del año, devoción al trabajo manual y al cuidado mutuo. La palabra dada y el trueque de cosechas constituyen la base cívica.\n- **Oficios principales:** Herrería tradicional, carpintería, agricultura cerealera, horticultura, boticaria y medicina herbolaria doméstica.\n- **Cosmovisión y Afinidades:** Aunque en la actualidad los aldeanos no practican un culto teológico complejo, en la cosmología antigua Aldenbrock albergaba el **Templo de la Afinidad de Fuego**. Para los campesinos, el fuego no es destrucción bélica sino calor del hogar, templanza de la forja de Bram y la llama de la vida cotidiana.\n- **Relación con el Miasma:** Miedo supersticioso a los páramos lejanos y a las sombras del bosque exterior. Desconocen la verdadera naturaleza de Destigio hasta el catastrófico ataque inicial.\n\n---\n\n## 4. Facciones y Grupos Locales\n\n- **Comunidad Agrícola de Aldenbrock:** Consejo informal de ancianos y vecinos trabajadores que organizan la siembra y el almacenaje comunal.\n- **La Forja y Taller de Bram:** El centro neurálgico de la artesanía local, donde se reparan aperos de labranza y se instruye en el templado del metal.\n- **Consultorio Botánico de Mira:** Espacio de sanación, preparación de ungüentos y atención a los heridos del pueblo.\n- **Milicia de Autodefensa Campesina:** Guardia mínima compuesta por labradores con horcas, cuchillos de caza y arcos cortos para espantar lobos o alimañas.\n\n---\n\n## 5. Lugares Clave\n\n1. **Plaza del Gran Roble:** Centro de encuentro aldeano donde se celebran las asambleas vecinales y el intercambio de grano.\n2. **Taller de Bram:** Fragua amplia con fuelle de cuero, banco de carpintería y patio de almacenamiento de maderas duras.\n3. **Casa y Dispensario de Mira:** Acogedora vivienda de dos plantas rodeada de canteros de hierbas medicinales, raíces secas y ungüentos.\n4. **Hogar de Dorian:** Vivienda campesina sólida y sencilla, reflejo de su carácter templado y su vínculo con la tierra.\n5. **Molino de Agua y Arroyo Trémulo:** Molino harinero que abastece de pan a toda la comarca.\n6. **Camino del Bosque Occidental:** Sendero que conecta con las rutas comerciales hacia Ciudadela del Valle Hondo, bordeado por matorrales espesos.\n7. **Vestigio del Antiguo Templo:** Cimientos de piedra semiocultos por la hiedra al pie de la colina norte, recuerdo milenario del santuario del Fuego.\n\n---\n\n## 6. Bestiario y Amenazas del Entorno\n\n- **Lobos de Linde:** Depredadores naturales que merodean los bosques colindantes en invierno.\n- **Jabalíes de Cerdas Duras:** Fauna común que ocasionalmente arremete contra las cercas de los sembrados.\n- **Bandidos de Camino:** Pequeños grupos de desertores o asaltantes oportunistas que acechan caravanas aisladas.\n- **Huestes de Asalto Corruptas:** Escuadras de criaturas y sectarios deformados por el Miasma durante el ataque sorpresa que devasta la aldea.",
+    "infobox": {
+      "title": "Aldenbrock",
+      "subtitle": "Aldea rural y punto de partida",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Aldea Rural / Asentamiento"
+        },
+        {
+          "label": "Afinidad Ancestral",
+          "value": "Fuego (Hogar y Forja)"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Opción C (Hogar, campos, camino y colinas)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Verde agrícola, crema, ocre y marrón madera"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Pre-industrial / Agrícola tradicional"
+        },
+        {
+          "label": "Clima",
+          "value": "Templado benigno de valle"
+        },
+        {
+          "label": "Habitantes Clave",
+          "value": "Kael, Mira, Dorian, Bram"
+        },
+        {
+          "label": "Estado Canónico",
+          "value": "Devastada tras el asalto inicial"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,aldenbrock,region,fuego,kael,mira,dorian,bram"
+  },
+  {
+    "slug": "ciudadela-del-valle-hondo",
+    "title": "Ciudadela del Valle Hondo",
+    "subtitle": "Gran capital fortificada, refugio cívico, orden y centro político-geográfico",
+    "category_slug": "facciones-reinos",
+    "summary": "Ciudadela del Valle Hondo es la mayor urbe fortificada y baluarte de civilización en el mundo humano. Representa el orden, la permanencia y el refugio. Centro neurálgico del Gremio de Aventureros, el comercio artesanal y la acogida de refugiados.",
+    "content_markdown": "# Ciudadela del Valle Hondo\n\n**Ciudadela del Valle Hondo** es la capital política, cívica y cultural del mundo humano conocido en *Braviestale*. Emplazada en el corazón de un valle protegido por gargantas rocosas y colosales murallas de sillería, la Ciudadela representa la idea de refugio inquebrantable, orden civil y continuidad frente a los estragos del tiempo y las guerras.\n\nA diferencia de las urbes costeras o los enclaves militaristas septentrionales, Ciudadela no es una nación naval ni una potencia tecnológica hiperavanzada: es un gran centro cívico medieval-fantástico donde convergen el comercio artesanal, las órdenes de estudio, las hermandades de aventureros y cientos de refugiados desplazados por la corrupción periférica.\n\n---\n\n## 1. Identidad Visual y Acabado Maestro de Arte\n\nCiudadela fija el **estándar técnico y estilístico oficial** de todo el arte de fondos de *Braviestale* (`BG_CANONICO_CIUDADELA_PLAZA_DIA.png`):\n- **Estilo pictórico:** Acuarela y anime pictórico con pinceladas amplias y legibles, superficies simplificadas, gran luminosidad y eliminación total de microgranos, ruidos de textura fotográfica o punteados de impresión.\n- **Emblema regional oficial (Opción B Aprobada):**\n  - **Símbolos heráldicos:** Torre central imponente, murallas almenadas, valle/camino en perspectiva y una estrella superior que simboliza guía y esperanza.\n  - **Corrección canónica fundamental:** Los antiguos estandartes azules con motivos vegetales quedan terminantemente desestimados como identidad de la ciudad.\n- **Paleta cromática regional:**\n  - Rojo vino / granate majestuoso.\n  - Marfil y piedra clara de cantera.\n  - Carbón y gris oscuro para herrajes y perfiles.\n  - Dorado envejecido como acento de dignidad pública.\n- **Regla de densidad de símbolos:** En plazas y edificios cívicos (ayuntamiento, cuartel, gremio) se colocan de 2 a 4 banderas como máximo. En viviendas domésticas no se usa ninguna o a lo sumo un pendón discreto. En escenas nocturnas se mantiene la misma cantidad de banderas sin sobrecargar, realzando faroles y vitrales cálidos.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Continental templado de valle protegido. Mañanas despejadas de aire puro de montaña, tardes templadas y noches frescas donde la piedra absorbe el calor solar.\n- **Topografía:** Asentada en una cuenca fluvial fértil rodeada por cordales montañosos que proporcionan defensa natural frente a incursiones exteriores y vientos polares.\n\n---\n\n## 3. Cultura, Sociedad y Vida Urbana\n\n- **Estructura social:** Sociedad civil estructurada por corporaciones gremiales, cofradías de oficios, órdenes clericales no dogmáticas y una asamblea cívica.\n- **Espíritu de refugio:** Tradición secular de acoger a comunidades expulsadas de sus tierras. La ciudad cuenta con distritos enteros destinados al hospedaje y reubicación de familias campesinas y mineras.\n- **Cosmovisión:** Aunque conviven cultos a diversas afinidades y santos locales, la mentalidad predominante en Ciudadela valora el deber cívico, la hospitalidad, la ley escrita y la memoria compartida.\n- **Ocio y festividades:** Grandes ferias de artesanía en la plaza mayor, justas atléticas en el Coliseo y festivales cívicos donde se entonan himnos a la fundación de las murallas.\n\n---\n\n## 4. Facciones y Poderes Activos\n\n- **El Gremio de Aventureros:** Sede principal de la mayor red de mercenarios y exploradores del continente, administrada por Irene en el mostrador central.\n- **Guardia de la Ciudadela:** Guarnición encargada de custodiar las almenas, vigilar las puertas y patrullar los distritos interiores.\n- **Gremio de Maestros Artesanos:** Corporación que supervisa talleres de cantería, herrería y joyería, con veteranos como el enano Borin en puestos destacados.\n- **El Monasterio y Gran Biblioteca:** Custodios del archivo histórico, códices antiguos sobre la Gran Guerra y crónicas de los reinos vecinos.\n- **La Posada del Refugio:** Punto neurálgico de encuentro, rumores y alojamiento temporal de héroes, viajeros y recién llegados.\n\n---\n\n## 5. Lugares Clave\n\n1. **Plaza de la Ciudadela:** Plaza monumental empedrada con fuente de piedra tallada, soportales de arcos de medio punto y estandartes granate y marfil. Estándar de arte canónico.\n2. **Gran Puerta del Valle:** Baluarte colosal con rastrillo levadizo y torres gemelas que controlan el acceso al camino real.\n3. **Sede Central del Gremio:** Amplio edificio con tablón de anuncios de madera maciza, mostradores de recepción, sala de mapas y cantina de aventureros.\n4. **Distrito Artesano:** Calles bulliciosas pobladas por talleres de forja enana, cantería fina, curtidores y carpinteros.\n5. **El Monasterio del Valle Hondo:** Claustro silencioso con jardines medicinales, vitrales de alabastro y archivos restringidos.\n6. **El Coliseo Cívico:** Arena circular de piedra destinada a pruebas de destreza, exhibiciones de combate y torneos de campeones.\n7. **Muelles Fluviales del Río Interior:** Dársena interior que permite la llegada de barcazas de suministros agrícolas desde valles aledaños.\n\n---\n\n## 6. Bestiario y Conflictos Periféricos\n\n- **Goblins de Cañada:** Merodeadores que emboscan carromatos de suministros en los desfiladeros del valle.\n- **Bandidos del Camino Real:** Cuadrillas armadas que operan en los márgenes jurisdiccionales de la guardia.\n- **Infiltrados de la Secta de Destigio:** Agentes encubiertos que buscan corromper las instituciones cívicas y propagar sabotajes durante la estancia del grupo.\n- **Crisis del Día Treinta:** Gran ataque coordinado de criaturas del Miasma y huestes oscuras que pone a prueba las defensas de la urbe.",
+    "infobox": {
+      "title": "Ciudadela del Valle Hondo",
+      "subtitle": "Capital del Orden y el Refugio",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Gran Capital Fortificada / Metrópoli"
+        },
+        {
+          "label": "Afinidad Cultural",
+          "value": "Tierra y Deber Cívico (Orden)"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Opción B (Torre, muralla, valle y estrella)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Rojo vino, marfil, carbón y oro envejecido"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Medieval civil avanzado / Gremial"
+        },
+        {
+          "label": "Clima",
+          "value": "Continental templado de valle"
+        },
+        {
+          "label": "Institución Clave",
+          "value": "Sede Central del Gremio (Irene)"
+        },
+        {
+          "label": "Referencia de Arte",
+          "value": "BG_CANONICO_CIUDADELA_PLAZA_DIA.png"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,ciudadela-del-valle-hondo,region,capital,gremio,irene,valle-hondo"
+  },
+  {
+    "slug": "puerto-ballenar",
+    "title": "Puerto Ballenar",
+    "subtitle": "Principal metrópoli portuaria del este, comercio naval, navegación y contrabando",
+    "category_slug": "facciones-reinos",
+    "summary": "Puerto Ballenar es la gran urbe marítima y comercial del oriente. Centro neurálgico de flotas mercantes, astilleros y rutas transoceánicas hacia el Continente Olvidado. Vinculada ancestralmente al Templo del Agua.",
+    "content_markdown": "# Puerto Ballenar\n\n**Puerto Ballenar** es la ciudad portuaria más importante del este de *Braviestale*. Su escala es la de una metrópoli comercial vibrante, populosa y cosmopolita, muy alejada del carácter modesto de una simple caleta o aldea pesquera. Constituye el eje neurálgico de las rutas mercantes marinas, el centro de fletamento de bajeles de ultramar y la principal puerta de embarque hacia las misteriosas aguas del Continente Olvidado.\n\nBajo sus muelles de piedra y madera curada se entrecruzan la riqueza legal del comercio textil y especiero con las redes clandestinas de contrabando, piratas organizados y células de culto encubiertas.\n\n---\n\n## 1. Identidad Visual y Arquitectura\n\nSiguiendo el canon oficial de identidad regional, Puerto Ballenar tiene asignada la **Opción B Aprobada**:\n- **Símbolos heráldicos:** Gran ancla naval de hierro forjado, buque de tres velas desplegadas, olas marinas estilizadas en rompiente y un marco marítimo heráldico ovalado.\n- **Lectura cultural:** Metrópoli marítima de gran envergadura; potencia comercial, astilleros de altura y centro de intercambio transoceánico.\n- **Paleta cromática regional:**\n  - Azul marino profundo de alta mar.\n  - Azul verdoso / teal marítimo.\n  - Crema de velas y lonas.\n  - Oro latón envejecido en apliques y fanales.\n- **Estilo arquitectónico:** Edificios de varias alturas con fachadas de madera alquitranada y piedra de escollera, tejados de cobre oxidado a verde cardenillo, grandes almacenes con poleas de carga, muelles de amarre de gran tonelaje y faros de sillería blanca.\n- **Densidad heráldica:** En el muelle mayor, capitanía y lonja de contratación se muestran entre 2 y 4 banderas marítimas azul y crema; las calles comerciales priorizan toldos náuticos, rótulos de tabernas y enseñas gremiales.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Oceánico templado húmedo. Vientos costeros salinos constantes, brumas marinas densas que envuelven la rada durante las primeras horas matinales y temporales estacionales provenientes del océano oriental.\n- **Costa:** Bahía natural de aguas profundas protegida por dos espigones de piedra ciclópica que permiten el amarre de navíos de guerra y grandes naos mercantes.\n\n---\n\n## 3. Cultura y Sociedad Marítima\n\n- **Idiosincrasia:** Pragmática, atrevida, mercantil y abierta a forasteros. En sus cantinas convergen leyendas de navegantes, tratos comerciales multimillonarios y supersticiones de pescadores.\n- **Cosmovisión y Afinidades:** Históricamente, Puerto Ballenar alberga la conexión con el **Templo de la Afinidad de Agua**. Para sus gentes, el agua es vida, adaptabilidad, ruta hacia la fortuna o tumba para los descuidados. Se rinde respeto tradicional a las corrientes y a los ciclos de las mareas.\n- **Economía gris:** La proximidad a aguas no cartografiadas propicia un floreciente mercado negro de reliquias, minerales exóticos y sustancias reguladas, tolerado a cambio de sobornos por funcionarios locales.\n\n---\n\n## 4. Facciones y Fuerzas en Conflicto\n\n- **Consorcio de Gremios Mercantes:** Asociación de armadores y comerciantes que controla las tarifas aduaneras, las bodegas francas y los contratos de flete.\n- **Capitanía de Puerto y Guardia Naval:** Fuerza oficial responsable del orden público, inspección de cargueros y patrulla de bajíos.\n- **Hermandad de Contrabandistas:** Red encubierta de marineros y taberneros que mueve cargamentos clandestinos a través de los canales subterráneos.\n- **Piratas de Bajío:** Flotillas corsarias organizadas que hostigan las rutas exteriores hacia Extenia o el Continente Olvidado.\n- **Células de la Secta de Destigio:** Agentes infiltrados en almacenes portuarios que buscan hacerse con embarcaciones y artefactos de almas.\n\n---\n\n## 5. Lugares Clave\n\n1. **Muelle Mayor de las Naos:** Kilométrica dársena de piedra y madera donde descargan mercantes de gran calado mediante grúas mecánicas.\n2. **Lonja de Contratación y Aduana:** Gran edificio porticado con balanzas monumentales y oficinas de corretaje naval.\n3. **Faro de la Baliza Oriental:** Imponente torre de sillería blanca coronada por una lente de fuego rúnico que guía a los navegantes en la niebla.\n4. **Taberna \"El Buque Varado\":** Concurrido establecimiento levantado sobre el casco de un antiguo galeón encallado; epicentro de rumores y contratación de tripulaciones.\n5. **Astilleros de Carena:** Maestranzas navales donde se construyen, calafatean y reparan quillas de roble y abeto.\n6. **Antiguo Santuario de las Mareas:** Estructura de piedra marina esculpida con motivos de olas y caracolas, vestigio del Templo de Agua ancestral.\n\n---\n\n## 6. Bestiario y Amenazas del Mar\n\n- **Piratas Organizados:** Grupos tácticos armados con sables de abordaje, trabucos o arcos de brea y capitanes con bonificaciones de mando.\n- **Sirenas de Arrecife:** Criaturas de voz cautivadora que emplean magia de agua y confusión para hacer zozobrar embarcaciones en los bajos.\n- **Mantícoras Menores de Acantilado:** Bestias voladoras de aguijón ponzoñoso que anidan en los promontorios cercanos y cazan presas en las rutas costeras.\n- **Quimeras Marinas:** Aberraciones surgidas de la confluencia de residuos mágicos y fauna oceánica, avistadas en naufragios profundos.\n- **Asesinos Sectarios:** Encaramados en las sombras de los almacenes, actúan con venenos silenciosos eliminando objetivos clave.",
+    "infobox": {
+      "title": "Puerto Ballenar",
+      "subtitle": "Metrópoli Mercantil del Este",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Gran Ciudad Portuaria / Eje Comercial"
+        },
+        {
+          "label": "Afinidad Ancestral",
+          "value": "Agua (Comercio, Mareas y Vínculos)"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Opción B (Ancla, buque de vela y olas)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Azul marino, teal marítimo, crema y oro latón"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Náutica y comercio marítimo avanzado"
+        },
+        {
+          "label": "Clima",
+          "value": "Oceánico húmedo, nieblas y vientos salinos"
+        },
+        {
+          "label": "Amenaza Principal",
+          "value": "Piratería, contrabando y células sectarias"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,puerto-ballenar,region,puerto,agua,maritimo,comercio,contrabando"
+  },
+  {
+    "slug": "lumensia",
+    "title": "Lumensia",
+    "subtitle": "Sagrada urbe sureña de la luz, el saber, la sanación y el debate doctrinal",
+    "category_slug": "facciones-reinos",
+    "summary": "Lumensia es la ciudad sureña de la arquitectura sagrada, el conocimiento, la memoria y la sanación. Conectada en la geografía antigua al Templo del Viento y en su doctrina a la Luz y el Aire, es un remanso de paz y archivo histórico donde creció Elyra.",
+    "content_markdown": "# Lumensia\n\n**Lumensia** (referenciada en antiguos identificadores de desarrollo como *Lumenia*, grafía corregida de forma concluyente por el autor a **Lumensia**) es la distinguida ciudad del sur asociada a la luz, el aprendizaje superior, la sanación médica y espiritual, y la dignidad litúrgica y cívica.\n\nEn marcado contraste con la densidad defensiva de la Ciudadela o la agresividad industrial de Extenia, Lumensia se yergue como un oasis de serenidad arquitectónica y conocimiento. Sus calles de mármol y marfil acogen a eruditos, médicos, peregrinos en busca de curación y filósofos dedicados al estudio doctrinal de las Afinidades y el ciclo espiritual de las almas. Es también el hogar ancestral de la semielfa Elyra.\n\n---\n\n## 1. Identidad Visual y Arquitectura Sagrada\n\nLumensia cuenta con el emblema regional oficial **Opción C Aprobada**:\n- **Símbolos heráldicos:** Templo de fachada sacra de acusada verticalidad ceremonial, halo solar radiante que corona la estructura y una estrella o luz central resplandeciente.\n- **Lectura cultural:** Ciudad asociada a la luz, el aprendizaje, la sanación y la elevación espiritual.\n- **Aclaración de diseño vital:** La biblia visual recalca explícitamente **no convertir Lumensia en una \"Ciudadela azul\"**. El azul de Lumensia es suave y secundario; su verdadera identidad plástica es **luz radiante + arquitectura sagrada**.\n- **Paleta cromática regional:**\n  - Marfil luminoso y mármol claro.\n  - Azul grisáceo / acero suave en cúpulas y forjas delicadas.\n  - Dorado claro y cálido en halos y ribetes.\n  - Blanco puro y blanco cálido en túnicas y estandartes.\n- **Estilo arquitectónico:** Columnatas esbeltas de piedra blanquecina, arcos ojivales de alabastro, cúpulas con vitrales solares que filtran luz multicolor, bibliotecas aterrazadas y hospitales de curación abiertos a fuentes de agua corriente.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Mediterráneo-cálido sureño. Cielos diáfanos de azul celeste, abundante insolación durante todo el año, vientos suaves y templados que refrescan las colinas y ausencia casi total de tempestades crudas.\n- **Entorno natural:** Jardines aterrazados de olivos, cipreses centenarios, huertos de plantas medicinales y fuentes termales naturales ricas en sales sanadoras.\n\n---\n\n## 3. Cultura, Sanación y Pensamiento\n\n- **Doctrina y conocimiento:** Considerada la capital intelectual del mundo civilizado. Sus academias debaten incansablemente sobre el ciclo de reencarnación de las almas, la memoria espiritual y las fronteras de los Dones.\n- **Cosmovisión y Afinidades:** En la geografía fundacional de los Antiguos, Lumensia albergaba la conexión con el **Templo del Viento**, mientras que su teología urbana abraza la **Luz** (conciencia, sentido y verdad) y el **Aire** (libertad, memoria y palabra). La sanación se entiende no como un negocio, sino como un servicio de dignidad cívica.\n- **Tradición hospitalaria:** Cualquier viajero herido o consumido por la fatiga tiene derecho a asilo temporal en los atrios de los santuarios de la luz.\n\n---\n\n## 4. Facciones y Órdenes Locales\n\n- **Orden de los Sanadores de la Luz:** Hermandad de médicos y clérigos dedicados a tratar dolencias físicas y corrupciones espirituales menores.\n- **Círculo de Eruditos y Archiveros:** Guardianes de la Gran Biblioteca, dedicados a recopilar copias de crónicas previas a la Gran Guerra.\n- **Sacerdocio Ceremonial de las Afinidades:** Custodios de los rituales litúrgicos solares y árbitros de debates filosóficos.\n- **Cofradía de Peregrinos:** Red civil que asiste a las comitivas de fieles que viajan anualmente desde todos los reinos para visitar los santuarios.\n\n---\n\n## 5. Lugares Clave\n\n1. **Gran Basílica de la Luz:** Templo colosal de mármol marfileño y cúpula de cristal transparente donde se realizan plegarias y ceremonias diurnas.\n2. **Archivos Centrales del Saber:** Laberinto de estanterías que custodia miles de pergaminos, mapas astronómicos y tratados sobre el éter.\n3. **Pabellón de los Enfermos y Aguas Termales:** Complejo de sanación donde se aplican baños terapéuticos, ungüentos y curaciones lumínicas.\n4. **Jardines del Halo Celestial:** Parque botánico de plantas aromáticas y estatuas de sabios que bordean el atrio de la basílica.\n5. **Antigua Residencia de Elyra:** Elegante casa de herencia familiar en el barrio alto, decorada con motivos botánicos y libros de magia.\n6. **Atrio del Viento:** Terraza elevada orientada al sur donde los teólogos debaten al aire libre bajo los sones de campanas rúnicas.\n\n---\n\n## 6. Bestiario y Pruebas Doctrinales\n\n- **Minotauro de Laberinto:** Colosales brutos que sirven como guardianes en antiguos recintos de prueba o laberintos rituales de acceso restringido.\n- **Basilisco de Santuario:** Bestias consagradas en antiguos mitos como personificación del \"juicio inmóvil\"; altamente peligrosos si el Miasma los enloquece y petrifican a sus presas.\n- **Arpías del Viento:** Criaturas aladas veloces que hostigan las caravanas en los pasos montañosos que dan acceso a la región sureña.\n- **Sirenas de Aguas Interiores:** Voces cautivadoras en los lagos sagrados que ponen a prueba la templanza mental de los peregrinos.\n- **Perro de Hueso (Criatura huérfana):** Criaturas caninas que portan fragmentos óseos de sus congéneres caídos como defensa y recuerdo; protagonistas de trágicos encuentros de valor empático.",
+    "infobox": {
+      "title": "Lumensia",
+      "subtitle": "Urbe Sagrada de la Luz y el Saber",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Ciudad Sagrada / Centro Académico"
+        },
+        {
+          "label": "Afinidad Primaria",
+          "value": "Luz (Verdad y Sanación) / Viento Ancestral"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Opción C (Templo vertical, halo solar y estrella)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Marfil luminoso, acero suave, dorado claro y blanco"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Erudición clásica, medicina espiritual y archivos"
+        },
+        {
+          "label": "Clima",
+          "value": "Mediterráneo cálido y diáfano"
+        },
+        {
+          "label": "Personaje Vinculado",
+          "value": "Elyra (Origen y residencia familiar)"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,lumensia,region,luz,viento,elyra,sanacion,eruditos"
+  },
+  {
+    "slug": "caleta-rovena",
+    "title": "Caleta Rovena",
+    "subtitle": "Ensenada costera del norte, agreste, protegida entre acantilados rocosos y mar frío",
+    "category_slug": "facciones-reinos",
+    "summary": "Caleta Rovena es un puerto costero norteño, frío, práctico y encajonado entre altos farallones rocosos. Hogar natal de Wren, sus gentes viven de la pesca brava y la resiliencia comunal. Vinculada ancestralmente al Templo de la Tierra.",
+    "content_markdown": "# Caleta Rovena\n\n**Caleta Rovena** es una histórica población costera ubicada en la agreste ribera septentrional de *Braviestale*. Emplazada al pie de vertiginosos acantilados de roca oscura que caen en picado hacia las frías aguas del norte, Rovena destaca por su carácter austero, pragmático y profundamente resistente.\n\nA diferencia del bullicio mercantil y la opulencia de Puerto Ballenar, o de la audaz volatilidad de Bahía Wyndmere, Rovena es una comunidad de marineros curtidos, constructores navales de aguas duras y pescadores que han aprendido a convivir con la niebla, las mareas implacables y el aislamiento. Es la localidad natal de la hábil ladrona y exploradora Wren antes de su traslado a Ciudadela.\n\n---\n\n## 1. Identidad Visual y Arquitectura\n\nCaleta Rovena cuenta con el emblema regional oficial **Opción C Aprobada**:\n- **Símbolos heráldicos:** Ensenada protegida entre murallones rocosos, altos acantilados de piedra viva, nudo marinero tradicional entrelazado y vegetación costera resistente adaptada a la salmuera.\n- **Lectura cultural:** Ciudad costera septentrional: más fría, práctica, estoica y protegida por la roca y el mar.\n- **Paleta cromática regional:**\n  - Verde petróleo / verde mar oscuro y profundo.\n  - Verde salvia.\n  - Crema rústico de cuerdas y lonas salitrosas.\n  - Gris roca y carbón oscuro.\n- **Estilo arquitectónico:** Viviendas levantadas con bloques de pizarra y granito sin pulir, cimentadas sobre las terrazas del risco; vigas gruesas de pino impregnadas de brea para resistir la humedad marina, pasarelas de madera y escaleras de piedra talladas directamente en la peña.\n- **Densidad de símbolos:** Señalética sobria basada en estacas talladas, cuerdas con nudos marineros y telas de color verde salvia o petróleo en almacenes comunales.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Subpolar marítimo. Vientos helados provenientes del norte oceánico, frecuentes temporales que azotan los acantilados y densos bancos de niebla húmeda que penetran en la ensenada durante gran parte del año.\n- **Geografía:** Costa de rías y fiordos estrechos con cavernas marinas de marea, islotes escarpados donde anidan aves rapaces y aguas ricas en bacalao y cetáceos menores.\n\n---\n\n## 3. Cultura y Modos de Vida\n\n- **Resiliencia norteña:** Vida comunitaria basada en la mutua dependencia. Las cuadrillas de marineros se reparten el producto de la pesca en partes justas y los artesanos del pueblo cooperan en el mantenimiento de las defensas y bajeles.\n- **Cosmovisión y Afinidades:** En la cosmología ancestral, Caleta Rovena guardaba la conexión con el **Templo de la Afinidad de Tierra**. Esta influencia pervive en el culto popular a la piedra protectora de los riscos, el respeto por las profundidades telúricas y la firmeza del carácter de sus gentes.\n- **Supersticiones prácticas:** Costumbres de lanzar monedas de cobre al agua antes de cruzar los rompientes y atar amuletos rúnicos de hueso en las quillas de las barcas para aplacar a los espíritus del abismo.\n\n---\n\n## 4. Facciones y Gremios Locales\n\n- **Gremio de Pescadores de Altura:** Asociación de patrones de lanchas que regula las campañas de pesca y el secado del pescado.\n- **Vigías de los Riscos:** Guardianes que patrullan los senderos elevados para avisar de temporales o avistamientos de bestias marinas y piratas.\n- **Hermandad de Calafates y Cordeleros:** Maestros artesanos que producen las cuerdas de cáñamo más resistentes de la región y brea de impermeabilización.\n- **Círculo de la Piedra Costera:** Pequeño consejo de ancianos sabios que preserva las tradiciones y la historia de los templos de roca.\n\n---\n\n## 5. Lugares Clave\n\n1. **La Ensenada Hundida:** Rada natural de aguas calmas resguardada por dos titánicos promontorios rocosos donde fondean las embarcaciones.\n2. **Escalinata del Acantilado Mayor:** Camino empinado de más de quinientos peldaños tallados en la roca que conecta el muelle bajo con el poblado superior.\n3. **Hogar y Taller Natal de Wren:** Antigua vivienda austera de madera y pizarra con escondites y herramientas de cerrajería en el barrio de las terrazas.\n4. **Cueva de las Mareas Negras:** Gruta marina cavernosa accesible solo en bajamar, envuelta en leyendas de contrabandistas y ritos antiguos.\n5. **Faro de la Campana:** Torreta de piedra que no solo emite luz, sino que hace sonar una pesada campana de bronce para guiar botes en días de niebla espesa.\n6. **Santuario de Piedra Profunda:** Cripta excavada en la base del risco consagrada a la Tierra, con inscripciones milenarias casi erosionadas por las olas.\n\n---\n\n## 6. Bestiario y Amenazas del Risco\n\n- **Bestias de Caverna Marina:** Crustáceos gigantes y depredadores anfibios que atacan a los pescadores en las grutas aisladas.\n- **Osos de Montaña Costera:** Fieras pesadas y territoriales que descienden de las cumbres nevadas hacia las terrazas del pueblo en busca de comida.\n- **Mantícoras de los Riscos:** Depredadores alados que anidan en los riscos inaccesibles y lanzan púas venenosas contra las caravanas de altura.\n- **Piratas del Norte:** Saqueadores de bajíos que acechan barcas extraviadas en los bancos de niebla.\n- **Sirenas de Escollo:** Criaturas marinas que aprovechan los cantos resonantes en las hendiduras de la roca para atraer bajeles contra los arrecifes.",
+    "infobox": {
+      "title": "Caleta Rovena",
+      "subtitle": "Ensenada Septentrional de Acantilados",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Puerto Costero / Asentamiento Escarpado"
+        },
+        {
+          "label": "Afinidad Ancestral",
+          "value": "Tierra (Permanencia y Roca Protectora)"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Opción C (Ensenada, acantilados, nudo marinero)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Verde petróleo, salvia, crema y gris roca"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Náutica costera brava y cantería rústica"
+        },
+        {
+          "label": "Clima",
+          "value": "Subpolar marítimo, nieblas y temporales"
+        },
+        {
+          "label": "Personaje Vinculado",
+          "value": "Wren (Lugar de nacimiento)"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,caleta-rovena,region,rovena,tierra,wren,costa,acantilados"
+  },
+  {
+    "slug": "bahia-wyndmere",
+    "title": "Bahía Wyndmere",
+    "subtitle": "Bahía costera sureña, inquieta, atrevida y cuna de exploradores de horizontes",
+    "category_slug": "facciones-reinos",
+    "summary": "Bahía Wyndmere es una activa ciudad costera sureña de espíritu aventurero, dinámico e impetuoso. Polo de navegantes audaces, cazadores de monstruos marinos y exploradores. Hogar de Marek y Orin, y lugar de retorno de Sable y Roselia.",
+    "content_markdown": "# Bahía Wyndmere\n\n**Bahía Wyndmere** es una vibrante urbe portuaria localizada en la costa sur de *Braviestale*. Célebre por sus brisas incesantes y sus gentes audaces, Wyndmere encarna el espíritu de la aventura, la exploración marítima y la constante búsqueda de nuevos horizontes comerciales y cartográficos.\n\nA diferencia del conservadurismo y la burocracia de los gremios de Puerto Ballenar, o de la estoica cautela de Caleta Rovena, Bahía Wyndmere es una ciudad inquieta, atrevida, móvil y volátil. Sus tabernas vibran con historias de travesías imposibles, desafíos náuticos, cazadores de criaturas abisales y partidas de dados entre marineros temerarios. Es el hogar de Marek y Orin, así como el destino de retorno familiar para Sable y Roselia.\n\n---\n\n## 1. Identidad Visual y Arquitectura\n\nBahía Wyndmere cuenta con el emblema regional oficial **Opción B Aprobada**:\n- **Símbolos heráldicos:** Vela náutica inclinada al viento, ráfagas dinámicas de viento en espiral, ola rompiente estilizada y una rosa de los vientos / estructura de navegación integrada.\n- **Lectura cultural:** Ciudad costera sureña inquieta, intrépida y en perpetuo movimiento; identidad ligada a la navegación de riesgo y la audacia expedicionaria.\n- **Paleta cromática regional:**\n  - Carbón y azul petróleo muy oscuro.\n  - Oro envejecido y latón abrillantado.\n  - Crema de lonas y cabos marinos.\n  - Pequeños acentos fríos de verde mar y aguamarina.\n- **Estilo arquitectónico:** Edificios levantados con maderas curvadas inspiradas en cuadernas de barcos, balconadas de celosía que cortan el viento, techumbres hidrodinámicas con toldos de lona tensada por aparejos de polea, y embarcaderos elevados sobre pilotes oscuros para sortear las marejadas.\n- **Densidad de símbolos:** Estandartes estrechos y gallardetes triangulares que ondean al viento en los mástiles de vigía; banderas oficiales limitadas a 2 o 3 en la Casa de Navegación y la Capitanía.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Oceánico cálido, templado y sumamente ventoso. Brisas marinas vigorosas y constantes durante todo el día, cielos azules salpicados por nubes veloces y tormentas tropicales súbitas pero de breve duración.\n- **Geografía:** Una amplia bahía semicircular de arenas doradas rodeada de promontorios con vegetación baja azotada por el viento, arrecifes exteriores que exigen gran pericia náutica y canales de corriente rápida.\n\n---\n\n## 3. Cultura y Espíritu Expedicionario\n\n- **Mentalidad audaz:** Los wyndmerenses se enorgullecen de su desprecio por la rutina y el miedo al peligro. Se valora al marino que arriesga su cargamento por descubrir una ruta más rápida o al arponero que enfrenta monstruos marinos de aguas abiertas.\n- **Afinidad con el Viento y el Desafío:** Su cosmovisión está estrechamente ligada a la energía del **Viento** (libertad, movimiento, evasión y palabra) y a la chispa creadora del riesgo.\n- **Compañerismo y azar:** Ciudad donde las deudas se cobran en retos y apuestas; centro de tabernas de renombre donde se reclutan tripulaciones para expediciones que desafían las cartas de navegación tradicionales.\n\n---\n\n## 4. Facciones y Fuerzas de Bahía\n\n- **Cofradía de Navegantes y Pilotos de Wyndmere:** Gremio de cartógrafos y capitanes que compite ferozmente con los gremios de Ballenar por las mejores cartas de navegación.\n- **Hermandad de Cazadores de Marejadas:** Cuadrillas especializadas en la caza de mantícoras, sirenas salvajes y leviatanes menores para la venta de sus pieles y glándulas mágicas.\n- **Compañía Libre de Exploradores del Sur:** Agrupación mercenaria marítima que financia viajes a islas olvidadas y costas vírgenes.\n- **Guardia de la Bahía:** Flotilla de balandras veloces encargada de vigilar las rompientes exteriores y evitar abordajes piratas cerca del puerto.\n\n---\n\n## 5. Lugares Clave\n\n1. **La Rosa de los Vientos (Plaza de las Brisas):** Gran plaza abierta frente al mar pavimentada con un mosaico de piedra que marca rumbos náuticos y estrellas guía.\n2. **El Muelle de los Aventureros:** Embarcadero de tablones oscuros donde atracan los bajeles más rápidos, abarrotado de jarcias, anclas y botes de regata.\n3. **Faro de la Ráfaga Giratoria:** Faro aerodinámico equipado con deflectores de viento que hacen rotar su gigantesca linterna dorada con la fuerza del vendaval.\n4. **Taberna \"El Arpón de Oro\":** El punto de reunión favorito de capitanes temerarios, cazadores marinos y juglares; lugar de origen de incontables contratos.\n5. **Hogar Costero de Marek y Orin:** Casa de madera y pilotes frente a la rompiente, decorada con aperos de navegación y arpones tradicionales.\n6. **Almacenes del Dique Seco:** Complejo donde se diseñan cascos de veleros experimentales y quillas finas para cortar el oleaje.\n\n---\n\n## 6. Bestiario y Retos Marítimos\n\n- **Mantícoras Menores de Bahía:** Cazadoras aladas de aguijón cáustico que persiguen a las chalupas en alta mar.\n- **Sirenas de Aguas Abiertas:** Fascinantes y letales criaturas marinas que desorientan a las tripulaciones mediante ilusiones sonoras.\n- **Quimeras de Temporal:** Bestias monstruosas que siguen las tempestades marinas en busca de pecios y carroña.\n- **Asaltantes y Corsarios Libres:** Tripulaciones independientes que desafían la autoridad aduanera cobrando peajes en canales estrechos.\n- **Fauna Aérea Rapaz:** Buitres marinos y aves gigantes de rapiña que hostigan las cofas de los barcos.",
+    "infobox": {
+      "title": "Bahía Wyndmere",
+      "subtitle": "Puerto de los Vientos y la Aventura",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Bahía Costera / Urbe de Exploración"
+        },
+        {
+          "label": "Afinidad Cultural",
+          "value": "Viento (Libertad, Movimiento y Riesgo)"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Opción B (Vela inclinada, ola espiral y rosa náutica)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Carbón, azul petróleo oscuro, oro envejecido y crema"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Ingeniería náutica veloz y cartografía audaz"
+        },
+        {
+          "label": "Clima",
+          "value": "Oceánico cálido, ventoso y tormentas súbitas"
+        },
+        {
+          "label": "Personajes Vinculados",
+          "value": "Marek, Orin, Sable, Roselia"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,bahia-wyndmere,region,wyndmere,viento,sable,marek,navegacion"
+  },
+  {
+    "slug": "slevferia",
+    "title": "Slevferia",
+    "subtitle": "Hogar ancestral élfico y frontera viva entre el mundo físico y el espiritual",
+    "category_slug": "facciones-reinos",
+    "summary": "Slevferia es el santuario rúnico de los elfos y el punto del mundo donde el velo entre el plano terrenal y el espiritual es más delgado. Tierra de sabiduría arcana, doctrinas del Aire y origen del hechizo sagrado True Dispel custodiado por Alindras.",
+    "content_markdown": "# Slevferia\n\n**Slevferia** es la tierra ancestral del pueblo élfico en *Braviestale*. Geográfica y espiritualmente, se localiza en la frontera primordial donde el plano físico humano y el mundo espiritual de las almas convergen. Envuelto en nieblas fosforescentes y bosques milenarios, este reino conserva la memoria pura de las energías arcanas previas a la Gran Guerra del año cero.\n\nTras la tragedia histórica del robo rúnico perpetrado por los primeros enanos —quienes se apropiaron de las inscripciones sagradas para mecanizarlas y fundirlas en hierro— y tras siglos de desengaños con las ambiciones humanas, los elfos decidieron aislarse del resto del mundo. Desde sus santuarios arbolados observan el avance de la corrupción de Destigio con profundo dolor y cautela. Es el hogar de la venerable sacerdotisa Alindras, madre de Elyra.\n\n---\n\n## 1. Identidad Visual y Arte Rúnico\n\nSegún la biblia maestra de identidad regional, la enseña de Slevferia responde a una dirección estética **santa, rúnica y ceremonial**:\n- **Naturaleza del emblema:** Bandera vertical litúrgica de carácter sacro. **No debe parecer jamás una bandera militar o heráldica humana convencional.**\n- **Elementos simbólicos:** Runas élficas de armonía y flujo, geometría sagrada, patrones vegetales ancestrales y símbolos del umbral entre los mundos.\n- **Paleta cromática regional:**\n  - Verde esmeralda espiritual y verde musgo antiguo.\n  - Plata lunar brillante.\n  - Blanco traslúcido y marfil de cuarzo.\n  - Azul etéreo suave y toques de oro pálido.\n- **Arquitectura viva:** Construcciones que no talan ni perforan la naturaleza: moradas esculpidas en el interior de árboles titánicos que siguen vivos, puentes de lianas entrelazadas con magia, cúpulas de cristal rúnico que canalizan la luz astral y fuentes de piedra blanca pulida con glifos que resplandecen en la penumbra.\n- **Densidad de símbolos:** No existen banderas de tela convencionales; en su lugar hay estandartes de seda espiritual suspendidos en arcos sagrados y estelas de piedra grabadas con runas litúrgicas.\n\n---\n\n## 2. Clima y Entorno Místico\n\n- **Clima:** Templado, húmedo y perpetuamente crepuscular. La luz del sol se filtra a través de frondosas copas arbóreas doradas y plateadas; el aire es fresco, saturado de fragancias de resina y esporas de luz que flotan ingrávidas.\n- **El Velo Espiritual:** El ambiente físico posee una concentración de energía espiritual muy superior a la del resto del continente. Los susurros de almas en tránsito y ecos del ciclo de reencarnación son audibles en los claros del bosque sagrado.\n\n---\n\n## 3. Cultura Élfica y Doctrina del Aire\n\n- **Aislacionismo reflexivo:** La sociedad élfica prioriza la preservación del ciclo natural y la paz interior sobre los conflictos materiales. Habiendo experimentado debilidad y agravios en épocas pasadas a manos humanas y enanas, mantienen una estricta política de no intervención, salvo decisiones excepcionales guiadas por la compasión individual.\n- **Doctrina del Aire y la Purificación:** Las sacerdotisas élficas son las maestras absolutas de la doctrina elemental del **Aire**. De sus enseñanzas emana el arte sagrado de **True Dispel**, la única magia capaz de limpiar corrupciones espirituales profundas sin destruir el alma de la víctima.\n- **Longevidad y memoria:** Al vivir durante siglos (como atestigua la propia Elyra, semielfa bicentenaria), los elfos miden el tiempo en eras y recuerdan vívidamente los horrores de las antiguas armas de destrucción masiva.\n\n---\n\n## 4. Facciones y Círculos de Poder\n\n- **Consejo de Sabios del Velo:** Asamblea de ancianos elfos que vela por la intangibilidad de las fronteras territoriales y el respeto a las leyes sagradas.\n- **Círculo de Sacerdotisas del Aire:** Orden litúrgica encabezada por Alindras, dedicada a la meditación, la curación de heridas espirituales y la custodia de los cantos de purificación.\n- **Guardianes de la Frontera:** Exploradores y arqueros espectrales que vigilan las sendas de niebla para desviar o expulsar a intrusos, cazadores furtivos o agentes de la Secta.\n- **Tejedores de Runas Antiguas:** Maestros dedicados a inscribir la historia y las leyes naturales en pilares de cuarzo y hojas de plata.\n\n---\n\n## 5. Lugares Clave\n\n1. **El Umbral del Velo Espiritual:** Paso brumoso custodiado por pilares rúnicos que marca el límite entre el mundo profano y los bosques de Slevferia.\n2. **Santuario Arbóreo de Alindras:** Majestuoso templo-hogar erigido en el corazón de un roble milenario, donde la sacerdotisa enseña y prepara infusiones de éter puro.\n3. **El Claro de las Runas Cantoras:** Círculo de menhires de cuarzo que vibran melódicamente al paso del viento espiritual, registrando memorias del ciclo de las almas.\n4. **La Fuente del Desvanecimiento:** Manantial de aguas traslúcidas utilizado en los ritos de purificación y preparación del *True Dispel*.\n5. **Los Jardines del Crepúsculo:** Terrazas florales donde crecen hierbas mágicas que solo florecen bajo la luz de las constelaciones astrales.\n\n---\n\n## 6. Bestiario y Guardianes del Velo\n\n- **Fantasmas Errantes y Ecos del Ciclo:** Almas en tránsito que encuentran consuelo temporal en los claros del bosque antes de reencarnar.\n- **Bestias de Cristal Rúnico:** Ciervos y felinos místicos imbuidos de luz etérea que defienden el santuario frente a intrusos armados.\n- **Espíritus Elementales del Viento:** Entidades gaseosas que generan ráfagas defensivas y desorientan a las partidas de caza foráneas.\n- **Aberraciones del Miasma Filtradas:** Criaturas corrompidas que intentan penetrar la frontera en busca de consumir la pureza espiritual del hogar élfico.",
+    "infobox": {
+      "title": "Slevferia",
+      "subtitle": "Santuario Élfico del Velo Espiritual",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Reino Sagrado Élfico / Umbral Espiritual"
+        },
+        {
+          "label": "Afinidad Primaria",
+          "value": "Aire (Libertad, Memoria) y Luz Sagrada"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Estandarte sacro rúnico y litúrgico"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Esmeralda espiritual, plata lunar, blanco y azul etéreo"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Alta magia rúnica orgánica y botánica"
+        },
+        {
+          "label": "Clima",
+          "value": "Templado húmedo, crepúsculo continuo"
+        },
+        {
+          "label": "Figura Central",
+          "value": "Alindras (Sacerdotisa del Aire y True Dispel)"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,slevferia,region,elfos,aire,alindras,elyra,runas,espiritual"
+  },
+  {
+    "slug": "extenia",
+    "title": "Extenia",
+    "subtitle": "Nación militarista septentrional, disciplina semi-moderna e industria de guerra",
+    "category_slug": "facciones-reinos",
+    "summary": "Extenia es la potencia militarista del norte, caracterizada por su urbanismo semi-moderno, disciplina marcial y avances fabriles. En sus tierras yace sepultado el núcleo milenario de Destigio, quien usurpó la corte real y la convirtió en el epicentro de sus investigaciones oscuras.",
+    "content_markdown": "# Extenia\n\n**Extenia** es la formidable potencia militar y semi-moderna del norte de *Braviestale*. Dotada de un rígido aparato burocrático y castrense, una pujante industria metalúrgica y una sociedad organizada en torno al orden estatal y la disciplina, Extenia se diferencia radicalmente de la estética medieval tradicional de Ciudadela o del bucolismo agrario de Aldenbrock.\n\nSin embargo, tras su fachada de progreso marcial se oculta el secreto más siniestro del continente: tras la derrota de Destigio en la Gran Guerra 1800 años atrás, su núcleo indestructible fue expulsado hacia el norte y quedó enterrado bajo los estratos de esta región. Hacia el año 1800, un joven minero desenterró el artefacto, iniciando un proceso de posesión parasitaria que culminó cuando Destigio usurpó la identidad del científico principal del rey de Extenia. Desde entonces, los recursos del reino han sido secretamente desviados hacia la experimentación con almas, el desarrollo de armamento estatal y la búsqueda de un recipiente divino para la deidad de la destrucción.\n\n---\n\n## 1. Identidad Visual y Arquitectura Semi-Moderna\n\nDe acuerdo con la biblia regional de arte, la identidad visual de Extenia se encuentra en dirección canónica cerrada:\n- **Estilo de la bandera y heráldica:** Diseño **semi-moderno, geométrico, disciplinado e institucional**. Evita ornamentos medievales orgánicos y flores heráldicas; prioriza líneas afiladas, ángulos rectos y simbología de Estado marcial reconocible fuera del país como pista narrativa.\n- **Paleta cromática regional:**\n  - Gris acero y plomo oscuro.\n  - Negro militar / carbón industrial.\n  - Rojo escarlata estricto en gallardetes de Estado.\n  - Plata industrial y hierro pulido en molduras.\n- **Urbanismo y arquitectura:** Fuertes de hormigón primitivo y sillería gris oscura, cuarteles rectilíneos, avenidas anchas diseñadas para marchas militares y desfiles de artillería, puestos de control fronterizo (*checkpoints*) con barreras de hierro forjado, chimeneas de fundición y complejos de laboratorios gubernamentales con altas medidas de confinamiento.\n- **Densidad de símbolos:** Estandartes estatales colocados con rigidez métrica en sedes gubernamentales, cuarteles y puertas de control militar.\n\n---\n\n## 2. Clima y Geografía Septentrional\n\n- **Clima:** Frío continental extremo. Inviernos largos y crudos con ventiscas de nieve helada, cielos casi permanentemente cubiertos por estratos de nubes aceradas y neblinas grises mezcladas con humo de combustión de carbón y hornos rúnicos.\n- **Geografía:** Mesetas escarpadas ricas en filones de hierro, carbón y piedra dura; bosques de coníferas perennes y tundras heladas que se extienden hacia las cordilleras vírgenes del norte.\n\n---\n\n## 3. Cultura, Sociedad y Control Estatal\n\n- **Doctrina social:** Sociedad regida por la jerarquía castrense, la obediencia al mando, el honor patriótico y la productividad fabril. Los veteranos de guerra gozan de privilegios cívicos, mientras que los disidentes o marginados son vigilados estrechamente.\n- **Cosmovisión y Afinidades:** Históricamente, en el territorio de Extenia se emplazaba la conexión ancestral con el **Templo de la Luz** de los Antiguos. Irónicamente, esta profunda conexión con la Luz convirtió la región en el blanco predilecto de Destigio, quien busca corromper la fuente luminosa para fusionarla con la Sombra en su consumación final.\n- **Miedo a lo anómalo y propaganda:** A pesar de la propaganda gubernamental que pregona la seguridad nacional, entre la población cunde el pánico silencioso a las desapariciones nocturnas, los experimentos clandestinos en los laboratorios de la corte y la presencia de fauna mutada.\n- **Marginación orca:** Las comunidades orcas que habitan la periferia de Extenia —descendientes de humanos expuestos a la energía residual del núcleo de Destigio durante siglos— son discriminadas y recluidas en zonas mineras o trabajos pesados debido a su tolerancia a la Sombra.\n\n---\n\n## 4. Facciones y Estructuras de Poder\n\n- **Alto Mando y Ejército Regular de Extenia:** La fuerza de infantería y artillería más disciplinada del continente, leal a la corona y a la cadena de mando.\n- **El Gabinete Científico de la Corte (Destigio):** Cúpula de investigadores estatales controlada en secreto por la conciencia parasitaria de Destigio, dedicada a proyectos biológicos con almas y Miasma.\n- **Policía de Seguridad y Aduana Fronteriza:** Cuerpo encargado de gestionar los *checkpoints*, pasaportes internos y la neutralización del contrabando.\n- **Células de Sectarios Clandestinos:** Agentes infiltrados en la burocracia y la milicia que facilitan el traslado de sujetos de prueba y componentes alquímicos.\n- **Resistencia Periférica y Clanes de Orcos:** Grupos clandestinos que luchan por la supervivencia y la dignidad de las comunidades marginadas frente a los abusos estatales.\n\n---\n\n## 5. Lugares Clave\n\n1. **La Fortaleza de Acero (Sede Real de Extenia):** Complejo gubernamental amurallado con torres de artillería y salas de consejo de la corte real.\n2. **Laboratorios Subterráneos de la Corte:** Complejo secreto blindado donde Destigio y sus científicos cómplices experimentan con fluidos de Miasma y contenedores de almas.\n3. **Puesto de Control Fronterizo Norte:** Monumental aduana fortificada con rastrillos de acero y baterías de balistas que corta el paso por la garganta montañosa.\n4. **Distrito Industrial de las Grandes Forjas:** Zona de fundición pesada donde operan martinetes de vapor y hornos de refinamiento de hierro.\n5. **Minas del Núcleo Antiguo:** Pozo minero septentrional abandonado donde el joven minero halló originalmente el núcleo de Destigio 1800 años tras la Gran Guerra.\n6. **Ruinas del Santuario Solar (Antiguo Templo de Luz):** Restos sagrados al pie de la montaña helada, hoy bajo estricta vigilancia militar.\n\n---\n\n## 6. Bestiario y Amenazas Militares\n\n- **Fauna Mutada del Norte:** Ciervos, lobos y osos con aberraciones morfológicas, ojos fosforescentes y resistencias atípicas provocadas por filtraciones de energía residual.\n- **Pie Grande / Críptido de la Tundra:** Acechadores pesados de fuerza demoledora que emboscan patrullas en los bosques boreales.\n- **Banshee y Brujas Erráticas:** Espíritus dolientes y hechiceras corrompidas por experimentos fallidos que desatan gritos paralizantes en los páramos nocturnos.\n- **Sectarios Clandestinos:** Escuadras tácticas de magos oscuros y acólitos sacrificables que operan en las grietas urbanas.\n- **Asaltantes y Asesinos de la Sombra:** Humanoides entrenados en combate táctico con hojas envenenadas y técnicas de ocultación.",
+    "infobox": {
+      "title": "Extenia",
+      "subtitle": "Potencia Militar y Cuna de la Sombra",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Nación Militarista / Estado Semi-Moderno"
+        },
+        {
+          "label": "Afinidad Ancestral",
+          "value": "Luz (Templo Antiguo) / Sombra Corrupta"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Diseño estatal geométrico semi-moderno"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Gris acero, carbón, rojo escarlata y plata"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Semi-moderno / Industria pesada y laboratorios"
+        },
+        {
+          "label": "Clima",
+          "value": "Frío continental extremo, ventiscas y smog"
+        },
+        {
+          "label": "Gobernante en la Sombra",
+          "value": "Destigio (Científico principal del Rey)"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,extenia,region,militar,destigio,industria,norte,frio,ciencia"
+  },
+  {
+    "slug": "quazelia",
+    "title": "Quazelia",
+    "subtitle": "Civilización tecnológica aislada, circuitos espirituales y vanguardia científica",
+    "category_slug": "facciones-reinos",
+    "summary": "Quazelia es un pequeño continente o gran isla insular situado al oriente del Continente Olvidado. Posee una civilización futurista aislada que domina los circuitos espirituales, la aviación (aviones y dirigibles) y búnkeres de alta tecnología. Lugar donde Kael y Theron se entrenan como pilotos.",
+    "content_markdown": "# Quazelia\n\n**Quazelia** es una singular y avanzada civilización tecnológica emplazada en un continente menor o isla de gran extensión al este de las peligrosas aguas del Continente Olvidado en *Braviestale*. Mientras el resto del mundo experimentó un colapso regresivo hacia organizaciones de corte medieval-feudal tras la Gran Guerra, Quazelia preservó y expandió los principios de la ciencia experimental, la cibernética espiritual y la aeronáutica.\n\nCompletamente aislada del oscurantismo exterior, Quazelia es una sociedad altamente tecnificada que utiliza **circuitos espirituales** para canalizar la energía del éter de manera limpia y controlada. Desconfían de los forasteros por temor a las contaminaciones del Miasma y las guerras de facciones, sometiendo a cualquier recién llegado a rigurosos exámenes de autenticidad e interrogatorios mediante detectores de mentiras biomecánicos. Es el hogar de la intrépida guía Ree y del eminente sabio Veltes, así como el sitio donde Kael y Theron cursan el intensivo curso de aviación que les permitirá cruzar los cielos del mundo.\n\n---\n\n## 1. Identidad Visual y Estética Futurista\n\nDe acuerdo con la biblia regional de arte ratificada:\n- **Estilo heráldico y visual:** Estética **puramente futurista**. No emplea heráldica medieval, escudos de armas ni hojas de acanto. Su lenguaje gráfico está optimizado para señalética técnica de hangares, interfaces de usuario de fósforo/holográficas, fuselajes de aviones y telemetría de búnkeres.\n- **Geometría:** Líneas limpias, modulares, luminosas y de alta precisión geométrica.\n- **Paleta cromática regional:**\n  - Blanco puro / titanio en paneles estructurales.\n  - Cian luminoso / azul neón espiritual para circuitos activos y pantallas.\n  - Gris grafito y aleaciones de magnesio en chasises.\n  - Acentos cromados y plateados en turbinas e instrumentos.\n- **Arquitectura:** Búnkeres herméticos excavados bajo tierra y en superficie, hangares aeronáuticos con techumbres abovedadas de aleación ligera, pistas de despegue pavimentadas con asfalto rúnico reflectante, torres de control con antenas de frecuencia etérea y compuertas hidráulicas blindadas contra radiación.\n- **Densidad visual:** Señalética funcional de emergencia, marcas de pista luminiscentes y paneles de acceso digital; cero banderas decorativas innecesarias.\n\n---\n\n## 2. Clima y Entorno Geográfico\n\n- **Clima:** Marítimo templado y estable. Cielos abiertos con térmicas de aire regulares sumamente favorables para la navegación aérea y pruebas de planeo; brisa marina constante que disipa cualquier polución.\n- **Geografía:** Territorio insular rodeado por mares de gran profundidad, acantilados costeros acondicionados con plataformas de despegue y valles interiores llanos dedicados a pistas de vuelo e instalaciones energéticas subterráneas.\n\n---\n\n## 3. Cultura, Racionalismo y Juicio\n\n- **Idiosincrasia tecnocrática:** Sociedad gobernada por la evidencia empírica, la prudencia analítica y la ingeniería social. Desprecian el fanatismo dogmático y los cultos ciegos; para ellos, las Afinidades no son dioses caprichosos sino leyes físicas y espirituales que pueden ser medidas y canalizadas.\n- **El Procedimiento de Admisión:** Quien llega a Quazelia no recibe auxilio por compasión ciega: el grupo de Kael debe someterse a un exhaustivo interrogatorio en el que los ingenieros evalúan sus diarios, los testimonios del asedio de Destigio y sus reacciones emocionales ante detectores de mentiras de vanguardia. Solo tras superar una rigurosa prueba de carácter y destreza se les concede apoyo logístico y el uso de un aeroplano.\n- **La Academia de Vuelo:** Durante una semana de entrenamiento exhaustivo por las tardes, Kael y Theron son instruidos en mecánica de vuelo, aerodinámica y lectura de brújulas de navegación y altitud.\n\n---\n\n## 4. Facciones y Estructuras Tecnológicas\n\n- **El Consejo de Quazelia:** Órgano rector compuesto por los decanos de energía, telecomunicaciones y defensa civil.\n- **Cuerpo de Ingenieros y Aviación:** Los mejores mecánicos y pilotos del mundo, responsables del mantenimiento de la flota aérea y del búnker central.\n- **Grupo de Investigación de Veltes y Ree:** Equipo científico de vanguardia que investiga las alteraciones del Miasma y proporciona el instrumental de navegación al grupo.\n- **Guardia de Seguridad de Instalaciones:** Escuadras de centinelas equipadas con armaduras modulares ligeras y armas de contención electromagnética.\n\n---\n\n## 5. Lugares Clave\n\n1. **Búnker Central de Comando:** Complejo subterráneo fortificado con salas de servidores rúnicos, pantallas de proyección y mesa de mando territorial.\n2. **Complejo de Hangares y Pistas de Lanzamiento:** Enormes naves de montaje donde se construyen prototipos de aviones monomotores y dirigibles de reconocimiento.\n3. **Centro de Interrogatorios y Sensores:** Sala hermética equipada con detectores biomecánicos donde se examina a los forasteros que arriban tras un naufragio.\n4. **Laboratorio de Circuitos Espirituales:** Sala blanca donde se graban microcircuitos de silicio y cuarzo que canalizan la energía del éter sin pérdidas térmicas.\n5. **Torre de Telemetría y Guía Aérea:** Estructura esbelta coronada por faros de cuarzo y antenas que emiten señales para guiar vuelos sobre el océano.\n6. **Muelle Tecnológico de Atraque:** Dársena marítima equipada con grúas hidráulicas donde fue conducido el maltrecho navío del grupo tras el naufragio.\n\n---\n\n## 6. Bestiario y Amenazas Tecnológicas\n\n- **Constructos Rúnicos Fuera de Control:** Autómatas mecánicos cuyos circuitos sufrieron cortocircuitos energéticos, atacando con descargas y brazos hidráulicos.\n- **Drones de Vigilancia Descalibrados:** Unidades aéreas automatizadas que disparan proyectiles de energía cinética a quienes entran en sectores restringidos.\n- **Anomalías Electromagnéticas de Prueba:** Focos de radiación de éter desestabilizada que generan campos de fuerza peligrosos y atracción de rayos.\n- **Fauna Marina Atípica:** Escualos y reptiles de gran tamaño atraídos a las costas insulares por el zumbido constante de los generadores submarinos.",
+    "infobox": {
+      "title": "Quazelia",
+      "subtitle": "Civilización Tecnológica Insular",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Continente Aislado / Enclave Tecnológico"
+        },
+        {
+          "label": "Cosmovisión",
+          "value": "Racionalismo científico / Circuitos espirituales"
+        },
+        {
+          "label": "Emblema Oficial",
+          "value": "Simbología futurista modular y geométrica"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Blanco titanio, cian neón, gris grafito y cromo"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Futurista / Aviación, búnkeres y telemetría"
+        },
+        {
+          "label": "Clima",
+          "value": "Marítimo templado y térmicas estables"
+        },
+        {
+          "label": "Personajes Clave",
+          "value": "Ree (Guía), Veltes (Científico líder)"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,quazelia,region,futurista,tecnologia,aviones,ree,veltes,circuitos"
+  },
+  {
+    "slug": "continente-olvidado",
+    "title": "Continente Olvidado",
+    "subtitle": "Vasta civilización caída en ruinas, cuna del Miasma y escenario de la batalla final",
+    "category_slug": "facciones-reinos",
+    "summary": "El Continente Olvidado es la colosal extensión en ruinas donde se libró la Gran Guerra del año cero. Tierra baldía cubierta de ceniza y Miasma, alberga las almas atrapadas que Destigio busca consumir y el laboratorio donde retiene a Ysolda. Es el clímax de la aventura y el inicio de la sanación del mundo.",
+    "content_markdown": "# Continente Olvidado\n\nEl **Continente Olvidado** es el escenario más sobrecogedor, trágico y trascendental de la historia de *Braviestale*. Lejos de ser una nación próspera o un reino activo, este vasto territorio es tratado visual y narrativamente como **una gigantesca civilización en ruinas**, vestigio colapsado de los gloriosos imperios humanos que en el año cero se aniquilaron mutuamente mediante armas de destrucción masiva.\n\nEl descomunal flujo de millones de muertes violentas y almas desgarradas condensó aquí a la entidad de caos conocida como **Destigio**. En estas mismas llanuras, la guerrera Radia y los cinco portadores originales de los Dones elementales canalizaron el haz divino que destrozó el cuerpo de la entidad. Los restos de carne y energía corrupta que cayeron sobre la tierra formaron el **Miasma**: una ciénaga espiritual subterránea donde miles de almas quedaron atrapadas sin poder regresar al ciclo natural de reencarnación.\n\nEn la actualidad, Destigio regresa en su dirigible hacia el origen de su creación para apoderarse de este foco y forzar la consumación de un nuevo cuerpo utilizando el alma y cuerpo sagrado de Ysolda. Tras la batalla final y el heroico sacrificio con el hechizo Holy, las almas son liberadas y la vegetación comienza a brotar por primera vez en 1800 años entre las ruinas muertas.\n\n---\n\n## 1. Identidad Visual y Ruinas Arqueológicas\n\nLa biblia regional de arte establece una dirección estética precisa e innegociable:\n- **Tratamiento visual:** **Una civilización caída y fosilizada**, no un reino poblado.\n- **Emblemas y banderas:** Banderas antiguas, rasgadas, descoloridas y carcomidas por la ceniza, halladas ocasionalmente en murales semiocultos, arquivos hundidos o estelas rotas. No deben colocarse banderas intactas ni símbolos recientes.\n- **Paleta cromática regional:**\n  - Gris ceniza de suelo baldío y polvo volcánico.\n  - Negro carbón y obsidiana de estructuras calcinadas.\n  - Morado miasma y púrpura violáceo oscuro en emanaciones de éter corrupto.\n  - Óxido de hierro en maquinaria bélica antigua.\n  - Brote verde esmeralda fresco como acento narrativo de renacimiento al final del arco.\n- **Estilo pictórico:** Edificios colosales partidos a la mitad, bulevares devorados por arenas de ceniza, columnatas ciclópeas caídas, laboratorios subterráneos improvisados entre criptas y altares consagrados a deidades olvidadas.\n\n---\n\n## 2. Clima y Atmósfera de Desolación\n\n- **Clima:** Baldío tóxico y opresivo. Cielos encapotados por neblinas de ceniza perpetua con tonos violáceos y bermellones enfermizos; vientos áridos que arrastran polvo de almas y tormentas de éter corrosivo.\n- **El Miasma:** Vapores densos que emergen de grietas telúricas. El aire deteriora rápidamente los pulmones y desestabiliza la mente de quienes carecen de bendiciones de Luz o resistencia biológica de Sombra.\n\n---\n\n## 3. Ecología de la Devastación y Memoria Rota\n\n- **Inexistencia de sociedad organizada:** No hay ciudades vivas, comercios ni tribunales. Los únicos humanos presentes son sectarios fanáticos de la comitiva de Destigio, saqueadores desesperados de chatarra arqueológica o expediciones de vanguardia que casi nunca regresan.\n- **Almas Atrapadas:** Las almas que forman el Miasma conservan vestigios de sus recuerdos y sufrimientos. Quienes caminan por las ruinas escuchan susurros desarticulados, sollozos y plegarias de personas muertas hace casi dos milenios.\n- **La Renovación Posterior:** El canon ratificado por el autor exige que tras la batalla definitiva y la caída de Destigio, el Miasma se disipe y una vegetación exuberante comience a brotar de inmediato sobre el páramo muerto, simbolizando el retorno del ciclo espiritual.\n\n---\n\n## 4. Facciones y Presencias en el Páramo\n\n- **La Comitiva Central de Destigio:** El séquito más fanático de la Secta, compuesto por hechiceros oscuros, autómatas corrompidos y guardias poseídos.\n- **Almas Atrapadas del Ciclo Roto:** La conciencia colectiva del Miasma, no malévola en su totalidad, pero atormentada por la incapacidad de reencarnar.\n- **Expediciones Militares y Eruditas Extintas:** Campamentos abandonados y esqueletos de antiguas misiones procedentes de Extenia o Ciudadela que perecieron en el intento de cartografiar el continente.\n\n---\n\n## 5. Lugares Clave\n\n1. **El Cráter de la Gran Fusión (Punto Cero):** Hendidura tectónica titánica donde el rayo de los cinco Dones impactó contra Destigio en el año cero.\n2. **El Laboratorio Clandestino de Destigio:** Complejo subterráneo erigido entre criptas prehistóricas donde se encuentra el contenedor con el cuerpo de Ysolda y los instrumentos de transmutación.\n3. **La Avenida de los Gigantes Caídos:** Calzada monumental flanqueada por estatuas decapitadas de antiguos monarcas humanos devoradas por la ceniza.\n4. **El Altar del Brote de Holy:** El lugar exacto del desenlace donde la luz de Ysolda purifica la tierra y donde comienza a crecer el primer árbol de vida renovada.\n5. **Las Dunas de Ceniza y Escombros:** Extensas llanuras baldías donde merodean gusanos carroñeros y acechan slimes negros.\n6. **Muelle Muerto de las Naves Fantasma:** Costa acantilada donde yacen varados cascos de buques destrozados hace siglos, rodeados de olas teñidas de negro.\n\n---\n\n## 6. Bestiario y Aberraciones de Miasma\n\n- **Ghoul Carroñero:** Humanos y animales deformados por el hambre espiritual y la inhalación continua de Miasma; cazan en manadas rápidas provocando hemorragias.\n- **Slime Negro de Miasma:** Concentraciones semivivas de energía corrupta condensada que disuelven materia y devoran recuerdos; inmunes al daño físico estándar.\n- **Lich del Ciclo Roto:** Eruditos antiguos que anclaron su propia voluntad mágica para evitar disolverse; casters de pesadilla que comandan legiones de no-muertos.\n- **Vampiros del Miasma:** Huéspedes biológicos vinculados a la energía vital de otros seres por rituales de la Secta; letales en velocidad y robo de vida.\n- **Murciélago de Obsidiana:** Fauna cavernaria cuyas alas y garras se cristalizaron por la ceniza volcánica endurecida; atacan desde techos de ruinas.\n- **Gusano de Arena de Ceniza:** Depredadores titánicos de suelo inestable que tragan presas enteras mediante emboscadas subterráneas telegrafiadas.\n- **Buitres Rapaces:** Aves carroñeras gigantes que se alimentan de los campamentos caídos y presagian desastres.\n- **Demonios de Foco:** Manifestaciones masivas de energía residual violenta que guardan los accesos a los núcleos de corrupción.",
+    "infobox": {
+      "title": "Continente Olvidado",
+      "subtitle": "Civilización Caída y Cuna del Miasma",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Continente Desolado / Ruinas Ancestrales"
+        },
+        {
+          "label": "Condición",
+          "value": "Tierra baldía de ceniza y almas atrapadas"
+        },
+        {
+          "label": "Emblema",
+          "value": "Vestigio roto de civilización caída (inactivo)"
+        },
+        {
+          "label": "Paleta Cromática",
+          "value": "Gris ceniza, carbón, morado miasma, óxido y verde brote"
+        },
+        {
+          "label": "Nivel Tecnológico",
+          "value": "Vestigios de civilización ancestral colapsada"
+        },
+        {
+          "label": "Clima",
+          "value": "Atmósfera tóxica, nieblas violáceas y ceniza"
+        },
+        {
+          "label": "Clímax Narrativo",
+          "value": "Batalla final contra Destigio y rescate de Ysolda"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,continente-olvidado,region,miasma,destigio,ysolda,ruinas,ceniza,climax"
+  },
+  {
+    "slug": "la-secta-de-destigio",
+    "title": "La Secta de Destigio",
+    "subtitle": "Red clandestina de ocultistas, asesinos y científicos al servicio del usurpador",
+    "category_slug": "facciones-reinos",
+    "summary": "La Secta de Destigio es una siniestra organización clandestina que opera en las grietas sociales de Extenia, Puerto Ballenar y el Continente Olvidado. Dedicada a la recolección forzada de almas, sabotajes y bio-alquimia de Miasma para reconstruir el cuerpo de Destigio.",
+    "content_markdown": "# La Secta de Destigio\n\n**La Secta de Destigio** (frecuentemente referida en crónicas como *la Secta de la Transmutación* o *los Clandestinos*) es la principal facción antagonista estructurada de *Braviestale*. Operando desde las sombras, sus tentáculos abarcan desde las más altas instancias gubernamentales del reino de Extenia hasta las tabernas de mala muerte de Puerto Ballenar y los campamentos de investigación del Continente Olvidado.\n\nBajo la dirección del núcleo milenario de Destigio —quien tras poseer al minero y posteriormente al científico en jefe de la corona de Extenia coordina los recursos de la red—, la Secta trabaja con el propósito de subvertir las leyes naturales del ciclo espiritual. Consideran que la reencarnación de las almas es un desperdicio biológico y persiguen la condensación del éter vital en recipientes sintéticos de inmenso poder.\n\n---\n\n## 1. Doctrina y Objetivos\n\n- **Ruptura del Ciclo Espiritual:** Los líderes doctrinales (como la enigmática figura conocida como la Predicadora) presentan su causa como el siguiente paso evolutivo de la humanidad: trascender la fragilidad mortal unificando las almas en una superconciencia inmortal encarnada por Destigio.\n- **Bio-alquimia del Miasma:** Experimentación con fluidos contaminados, órganos de monstruos mutados y corazones humanos para crear quimeras bélicas y armas biológicas capaces de doblegar a las guardias cívicas.\n- **El Contenedor Primordial:** El objetivo supremo de la organización en la campaña actual es capturar y mantener en estasis a Ysolda, cuya pureza de afinidad luminosa es la única capaz de estabilizar la masa oscura de Miasma en el cuerpo final de Destigio (la entidad Lucifer).\n\n---\n\n## 2. Estructura y Células Operativas\n\nLa Secta opera mediante un modelo descentralizado de células independientes que minimiza el riesgo de delaciones:\n1. **La Cúpula Científica de Extenia:** Investigadores de la corte real controlados directa o indirectamente por Destigio, responsables de dotar a la secta de presupuesto estatal, reactivos y tecnología de vanguardia.\n2. **Células de Infiltración Urbana:** Agentes encubiertos en Puerto Ballenar y Ciudadela del Valle Hondo que sobornan funcionarios aduaneros, contratan corsarios y eliminan testigos incómodos.\n3. **Escuadras de Asesinos Tácticos:** Combatientes especializados en sigilo, armas con ponzoña y ataques selectivos contra objetivos vulnerables del Gremio de Aventureros.\n4. **La Comitiva del Páramo:** Fanáticos religiosos y acólitos sacrificables que custodian las excavaciones y laboratorios subterráneos en el Continente Olvidado.\n\n---\n\n## 3. Relación con el Miasma y la Sombra\n\nA diferencia de las comunidades orcas —que desarrollaron una resistencia biológica natural a la Sombra por supervivencia—, los miembros de la Secta fuerzan la inoculación de Miasma mediante sacrificios rituales. Esto suele provocar deformaciones corporales grotescas, ojos sanguinolentos, delirios místicos y una dependencia voraz de absorber la energía vital de otros seres (origen de los vampiros y aberraciones subordinadas).\n\n---\n\n## 4. Figuras Relevantes y Arquetipos\n\n- **Destigio (El Huésped Científico):** La mente colectiva rectora que manipula las cuerdas políticas y científicas de la conspiración.\n- **Karmilla y Morwena:** Figuras asociadas en fuentes de campaña a la manipulación alquímica, venenos y ritos de alteración de cuerpos y almas.\n- **La Predicadora:** Sacerdotisa fanática que transmite los dogmas de la ruptura del ciclo a los adeptos de bajo rango.\n- **Asesinos Sectarios (Enemigos recurrentes):** Unidades móviles armadas con dagas envenenadas y bombas de humo que operan en contratos de gremio y emboscadas nocturnas.\n- **Sectarios Clandestinos:** Invocadores menores que usan sangre humana como catalizador para convocar slimes negros y aberraciones menores.",
+    "infobox": {
+      "title": "La Secta de Destigio",
+      "subtitle": "Culto Ocultista y Conspiración Estatal",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Organización Clandestina / Culto Antagónico"
+        },
+        {
+          "label": "Líder Supremo",
+          "value": "Destigio (Espíritu Colectivo / Científico Real)"
+        },
+        {
+          "label": "Sedes de Operación",
+          "value": "Extenia, Puerto Ballenar, Continente Olvidado"
+        },
+        {
+          "label": "Afinidad Mágica",
+          "value": "Miasma / Sombra Corrupta y Transmutación"
+        },
+        {
+          "label": "Objetivo Central",
+          "value": "Ruptura del ciclo espiritual y reconstrucción de Destigio"
+        },
+        {
+          "label": "Enemigos Declarados",
+          "value": "El Gremio de Aventureros, Portadores de Dones"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,la-secta-de-destigio,faccion,antagonistas,destigio,karmilla,morwena,secta,miasma"
+  },
+  {
+    "slug": "el-gremio-de-aventureros",
+    "title": "El Gremio de Aventureros",
+    "subtitle": "Red pan-regional de auxilio cívico, expediciones, contratos y defensa común",
+    "category_slug": "facciones-reinos",
+    "summary": "El Gremio de Aventureros es la mayor institución civil de auxilio y contratación de *Braviestale*. Con sede principal en la Ciudadela del Valle Hondo y tablones de contratos en pueblos y puertos, conecta a comunidades necesitadas con mercenarios y cazadores para resolver plagas, escoltas y anomalías del Miasma.",
+    "content_markdown": "# El Gremio de Aventureros\n\nEl **Gremio de Aventureros** (conocido simplemente como *el Gremio*) es la columna vertebral de la seguridad civil y el auxilio público en los reinos humanos de *Braviestale*. Fundado tras las guerras de reconstrucción para evitar que partidas armadas y mercenarios sin control asolaran las comarcas, el Gremio canaliza la fuerza de combatientes independientes, artesanos, médicos y usuarios de Dones hacia la resolución organizada de problemas comunitarios.\n\nSu sede suprema se erige en la Ciudadela del Valle Hondo, pero su presencia se hace sentir en cada rincón civilizado mediante representaciones locales, salas de postas y los célebres **tablones del gremio**, presentes en tabernas, capitanías de puerto y ayuntamientos rurales.\n\n---\n\n## 1. Funcionamiento y Tablones de Contratos\n\nEl Gremio no responde a coronas particulares ni cobra impuestos territoriales: se financia mediante comisiones sobre los contratos pactados entre solicitantes y aventureros matriculados. El sistema de contratación está diseñado bajo el principio de **lore en capas**:\n- **Contexto local enriquecido:** Cada aviso en el tablón no es un simple encargo de exterminio; detalla quién solicita auxilio (un agricultor de Aldenbrock, una cofradía de Ballenar o un monje de Lumensia), por qué surgió la anomalía y qué rumores folclóricos circulan al respecto.\n- **Tipologías de contrato:**\n  1. *Caza y Purga:* Eliminación de plagas de fauna agresiva o criaturas de Miasma que amenazan caminos.\n  2. *Escolta de Caravanas:* Protección de suministros y familias a través de puertos de montaña o pasos infestados de bandidos.\n  3. *Investigación y Rastreo:* Búsqueda de personas desaparecidas, inspección de ruinas antiguas o identificación de cultos secretos.\n  4. *Recuperación Rúnica:* Búsqueda de piezas de autómatas, reliquias arcanas o minerales raros para gremios artesanos y clanes enanos.\n  5. *Auxilio Humanitario:* Suministro de plantas medicinales, escolta de médicos y rescate de náufragos.\n\n---\n\n## 2. Organización y Cobertura Territorial\n\n- **Sede Central de Ciudadela:** Edificio monumental con salas de cartografía, albergue para miembros de paso, biblioteca de monstruosidades y la gran mesa de contratación coordinada por **Irene**.\n- **Delegación de Puerto Ballenar:** Centrada en salvamento marítimo, protección contra piratas y control de criaturas costeras.\n- **Puestos de Enlace en Aldenbrock y Caleta Rovena:** Módulos de tablón gestionados por ancianos o posaderos locales que remiten los partes de novedades a la capital.\n- **Presencia en Extenia:** Mantenida bajo estricta vigilancia por las autoridades militares norteñas, el Gremio en Extenia asume contratos de rastreo de fauna mutada y anomalías en tundras heladas.\n\n---\n\n## 3. Código de Conducta y Neutralidad\n\nLos miembros del Gremio juran estricta neutralidad en conflictos dinásticos entre nobles o naciones: su mandato se limita a salvaguardar las vidas civiles, erradicar la corrupción espiritual y mantener expeditas las vías de comunicación. El quebrantamiento del código (saqueo a inocentes, complicidad con sectas o abandono de contratos de auxilio vital) acarrea la expulsión inmediata y la captura como proscrito.\n\n---\n\n## 4. Figuras Clave\n\n- **Irene (Coordinadora Principal de Recepción):** La cara más visible y respetada del Gremio en Ciudadela. Con su carácter amable pero riguroso y pragmático, atiende a los recién llegados, valida las recompensas y asigna los contratos más delicados.\n- **Oficiales de Campo y Tasadores:** Inspectores encargados de certificar los restos de monstruos abatidos y tasar reliquias rúnicas recuperadas.\n- **El Grupo de Kael:** Tras el asalto a su aldea, Kael y sus compañeros se integran activamente en las filas del Gremio como plataforma para financiar su viaje, ganar experiencia y desentrañar las pistas sobre Destigio.",
+    "infobox": {
+      "title": "El Gremio de Aventureros",
+      "subtitle": "Institución Pan-Regional de Auxilio y Expediciones",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Gremio Civil Independiente / Red de Expediciones"
+        },
+        {
+          "label": "Sede Principal",
+          "value": "Ciudadela del Valle Hondo"
+        },
+        {
+          "label": "Figura de Referencia",
+          "value": "Irene (Coordinadora Central)"
+        },
+        {
+          "label": "Presencia Territorial",
+          "value": "Ciudadela, Aldenbrock, Ballenar, Rovena, Wyndmere, Extenia"
+        },
+        {
+          "label": "Misión Fundamental",
+          "value": "Defensa cívica, contratos de auxilio, investigación ecológica"
+        },
+        {
+          "label": "Mecánica Asociada",
+          "value": "Tablón de Contratos y Radiants de Lore"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,el-gremio-de-aventureros,faccion,gremio,irene,contratos,aventureros,ciudadela"
+  },
+  {
+    "slug": "gremios-mercantes-de-ballenar",
+    "title": "Gremios Mercantes y Hermandad Costera",
+    "subtitle": "Consorcio marítimo comercial, armadores y redes de navegación oriental",
+    "category_slug": "facciones-reinos",
+    "summary": "Los Gremios Mercantes de Puerto Ballenar constituyen el motor comercial naval más influyente del este. Controlan las rutas transoceánicas, los astilleros y las aduanas, conviviendo con redes subterráneas de contrabando y piratería organizada.",
+    "content_markdown": "# Gremios Mercantes y Hermandad Costera\n\nLos **Gremios Mercantes de Puerto Ballenar** (y la red asociada de marineros conocida como la *Hermandad Costera*) representan el mayor poder económico de origen no gubernamental en las regiones orientales de *Braviestale*. Su influencia abarca el fletamento de bajeles mercantes, el abastecimiento de cereales y metales entre reinos, el monopolio de las bodegas francas y el financiamiento de expediciones navales hacia aguas desconocidas.\n\nEn el complejo ecosistema de Puerto Ballenar, la legalidad formal de las grandes casas comerciales convive de manera pragmática con una \"economía gris\" donde armadores, contrabandistas experimentados y corsarios se reparten las ganancias del tráfico marítimo.\n\n---\n\n## 1. Estructura Comercial y Flotas\n\nEl poder de los gremios se divide en tres corporaciones principales federadas bajo la Gran Lonja:\n1. **La Cofradía de Armadores de Altura:** Propietarios de los galeones y naos comerciales de gran tonelaje que cubren la ruta Ballenar–Wyndmere–Extenia.\n2. **El Gremio de Pescadores y Salazoneros:** Responsables del abastecimiento alimentario de la costa oriental y de la extracción de aceite de cetáceos.\n3. **El Sindicato de Calafates y Maestranzas:** Maestros carpinteros de ribera que controlan los astilleros y la reparación de quillas.\n\n---\n\n## 2. La Economía Gris: Contrabando y Piratería\n\nDebido a los férreos aranceles de importación impuestos por reinos militaristas como Extenia y a las prohibiciones religiosas sobre el comercio de ciertas reliquias, ha florecido una vasta red de contrabando:\n- **Tráfico de Reliquias Antiguas:** Recuperación clandestina de artefactos hallados en los márgenes del Continente Olvidado.\n- **Relación con la Piratería:** Lejos del mito de la hostilidad indiscriminada, muchos capitanes piratas operan bajo cartas de patrocinio encubiertas de comerciantes respetables para hostigar convoyes de la competencia.\n- **Infiltración de la Secta:** La Secta de Destigio utiliza las bodegas de la Hermandad Costera para transportar cautivos y reactivos de Miasma sin pasar por las aduanas oficiales de la Capitanía de Puerto.\n\n---\n\n## 3. Impacto en el Juego y Misiones\n\nA través de los Gremios Mercantes, el jugador accede a misiones de escolta de cargamentos de alto valor, contratos de limpieza de arrecifes infestados por sirenas de bajío y persecución de cuadrillas de asaltantes marinos que amenazan la seguridad de las rutas comerciales orientales.",
+    "infobox": {
+      "title": "Gremios Mercantes y Hermandad Costera",
+      "subtitle": "Consorcio Comercial Marítimo del Este",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Federación Mercantil y Red Marítima"
+        },
+        {
+          "label": "Sede",
+          "value": "Puerto Ballenar (La Gran Lonja)"
+        },
+        {
+          "label": "Ámbito de Influencia",
+          "value": "Rutas costeras de Ballenar, Rovena y Wyndmere"
+        },
+        {
+          "label": "Actividades",
+          "value": "Comercio naval, fletes de ultramar, contrabando y astilleros"
+        },
+        {
+          "label": "Afinidad Económica",
+          "value": "Agua (Comercio fluido y adaptabilidad)"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,gremios-mercantes-de-ballenar,faccion,ballenar,comercio,maritimo,contrabando"
+  },
+  {
+    "slug": "los-elfos-de-slevferia",
+    "title": "Los Elfos de Slevferia",
+    "subtitle": "Custodios ancestrales de la frontera espiritual, doctrina del Aire y maestros rúnicos",
+    "category_slug": "facciones-reinos",
+    "summary": "Los Elfos de Slevferia son una civilización ancestral vinculada al plano espiritual y a la doctrina del Aire. Creadores originales del arte rúnico sagrado, rompieron relaciones con los enanos tras el robo de sus glifos. Hogar de la sabia Alindras y custodios de la purificación True Dispel.",
+    "content_markdown": "# Los Elfos de Slevferia\n\nEl **Pueblo Élfico de Slevferia** es una de las razas más antiguas y místicas de *Braviestale*. Habitantes de los bosques crepusculares del Velo Espiritual, su biología y cultura están íntimamente entretejidas con la corriente de las almas y la energía del éter.\n\nA diferencia de las razas humanas de vida breve y ambiciones expansionistas, los elfos disfrutan de una longevidad que abarca siglos, lo que les confiere una perspectiva histórica paciente, contemplativa y cautelosa. Son los creadores originales del lenguaje rúnico universal: símbolos sagrados inscritos en piedra y madera viva que canalizan la armonía de la naturaleza sin profanarla.\n\n---\n\n## 1. La Herida Histórica: El Robo Rúnico de los Enanos\n\nEl acontecimiento que definió la geopolítica y el aislamiento élfico ocurrió siglos atrás, tras la Gran Guerra:\n- Al emerger los primeros enanos de sus refugios subterráneos, debilitados y deslumbrados por la luz del sol, una congregación de sacerdotes y benefactores élficos acudió en su ayuda, guiándolos en su readaptación al mundo exterior y enseñándoles el uso pacífico de la naturaleza.\n- En respuesta, los líderes enanos copiaron clandestinamente los glifos sagrados élficos y comenzaron a alterarlos, mecanizándolos y fundiéndolos en forjas de metal para crear autómatas y armas de guerra.\n- Los sabios élficos consideraron esta industrialización como una profanación atroz del orden espiritual. Rotos los lazos de fraternidad, los elfos se retiraron a los confines de Slevferia, jurando no volver a intervenir en los asuntos de las razas de la superficie.\n\n---\n\n## 2. Doctrina del Aire y la Purificación (True Dispel)\n\nEn la cosmología élfica, el elemento **Aire** representa la memoria, la ligereza del alma, la palabra justa y la liberación del dolor:\n- La madre de Elyra, la sabia sacerdotisa **Alindras**, es la mayor exponente de esta doctrina en el mundo conocido.\n- De sus conocimientos deriva el rito sagrado conocido como **True Dispel**: la única intervención arcana capaz de purificar contaminaciones profundas de Miasma y restaurar la integridad del alma sin matar al receptor.\n- Aunque la sociedad élfica prefiere mantenerse al margen de la crisis provocada por el regreso de Destigio (alegando que los humanos deben afrontar las consecuencias de sus errores pasados), Alindras toma la decisión individual de asistir al grupo de héroes cuando estos demuestran su pureza de propósito.\n\n---\n\n## 3. Relación con los Semielfos\n\nLos semielfos (como la protagonista Elyra, fruto de la unión entre Alindras y el humano Thomas) son figuras sumamente infrecuentes. Viven con el peso de una longevidad que duplica o triplica la humana, observando envejecer y morir a sus compañeros mortales, pero sin llegar a compartir plenamente la eternidad de los elfos puros de Slevferia.",
+    "infobox": {
+      "title": "Los Elfos de Slevferia",
+      "subtitle": "Pueblo Sagrado del Velo Espiritual",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Civilización Ancestral Demi-humana"
+        },
+        {
+          "label": "Hogar",
+          "value": "Slevferia (Frontera Espiritual)"
+        },
+        {
+          "label": "Líder Moral",
+          "value": "Alindras (Sacerdotisa Mayor del Aire)"
+        },
+        {
+          "label": "Afinidad Elemental",
+          "value": "Aire (Memoria y Purificación) / Luz"
+        },
+        {
+          "label": "Creación Fundamental",
+          "value": "Arte Rúnico Sagrado y Hechizo True Dispel"
+        },
+        {
+          "label": "Postura Política",
+          "value": "Aislacionismo estricto defensivo"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,los-elfos-de-slevferia,faccion,elfos,slevferia,alindras,elyra,aire,runas"
+  },
+  {
+    "slug": "los-clanes-enanos",
+    "title": "Los Clanes Enanos de la Forja y la Mina",
+    "subtitle": "Supervivientes de los refugios subterráneos, maestros de la cantería y runa-mecánica",
+    "category_slug": "facciones-reinos",
+    "summary": "Los Enanos son un pueblo laborioso de ascendencia humana que sobrevivió a la Gran Guerra en profundas cavernas subterráneas. Tras recibir ayuda élfica, adaptaron las runas sagradas a la fundición y la cantería, desarrollando una orgullosa tradición minera y metalúrgica.",
+    "content_markdown": "# Los Clanes Enanos de la Forja y la Mina\n\nLos **Clanes Enanos** de *Braviestale* constituyen una rama singular de la humanidad cuya historia está forjada por el aislamiento, el trabajo infatigable en la oscuridad telúrica y una maestría sin igual en el dominio de los metales, la cantería y la runo-mecánica.\n\nLejos de responder a clichés genéticos inamovibles, la antropología del canon confirma que los enanos son descendientes de comunidades humanas de estatura compacta que, durante el cataclismo de la Gran Guerra en el año cero, se refugiaron en complejas redes de búnkeres y cavernas subterráneas. Durante cientos de años de endogamia forzada y supervivencia subterránea (efecto fundador), consolidaron su fisionomía robusta, su densa musculatura y su asombrosa capacidad de adaptación a la penumbra de las profundidades.\n\n---\n\n## 1. El Conflicto Rúnico y la Perspectiva Enana\n\nLa relación histórica entre enanos y elfos está marcada por una profunda contradicción diegética:\n- Mientras los elfos consideran que los enanos \"robaron y profanaron\" su arte sagrado, la tradición oral enana transmitida por veteranos como Borin sostiene una visión justificadora: para los clanes, las runas eran herramientas dadas por la providencia para reconstruir un mundo destruido.\n- Los artesanos enanos no consideraban que tallar runas en martillos mecánicos o herramientas de perforación fuera un pecado, sino la máxima expresión del ingenio humano frente a la adversidad.\n- Esta divergencia generó una rivalidad secular que aún persiste en las actitudes y debates de taberna entre ambas razas.\n\n---\n\n## 2. Asentamientos, Minas y Distritos\n\n- **La Mina y Refugio Subterráneo:** Complejo de túneles sellados por guardias militares donde reside una comunidad obrera de seis miembros emblemáticos (el veterano supervisor de herramientas, su esposa anciana custodia de los libros de registro, un joven aprendiz con deseos de viajar a Extenia, un orco de gran oficio y una sanadora).\n- **El Distrito Artesano de Ciudadela:** Donde maestros herreros como **Borin** dirigen talleres de herrería pesada, cantería monumental y mantenimiento de las compuertas de la urbe.\n- **Vínculos con Thrain:** El talentoso enano Thrain, que trabajó en el norte y conoce las maquinarias de Extenia, representa la vertiente más avanzada de la ingeniería de su pueblo.\n\n---\n\n## 3. Cultura y Valores\n\n- **La Dignidad del Oficio:** Un enano se define por la calidad de su obra. Las herramientas son reliquias familiares que se heredan de padres a hijos con marcas de forja identificativas.\n- **Afinidad Elemental:** Naturalmente vinculados a la **Tierra** (permanencia, refugio, compromiso y dureza) y al **Fuego** (transformación creadora de la forja).\n- **Solidaridad de Cuadrilla:** La camaradería forjada en el socavón de una mina se considera un vínculo tan sagrado como el de la sangre.",
+    "infobox": {
+      "title": "Los Clanes Enanos",
+      "subtitle": "Maestros Mineros y Runo-Metalúrgicos",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Pueblo Artesano / Rama de Ascendencia Humana"
+        },
+        {
+          "label": "Asentamientos Clave",
+          "value": "Distrito Artesano de Ciudadela, La Mina de los Riscos"
+        },
+        {
+          "label": "Figuras Notables",
+          "value": "Thrain, Borin (Artesano), Veterano de la Mina"
+        },
+        {
+          "label": "Afinidad Primaria",
+          "value": "Tierra (Cantería) y Fuego (Metalurgia)"
+        },
+        {
+          "label": "Logro Técnico",
+          "value": "Runa-mecánica aplicada a herramientas y autómatas"
+        },
+        {
+          "label": "Origen Histórico",
+          "value": "Supervivientes de refugios subterráneos post-Guerra"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,los-clanes-enanos,faccion,enanos,forja,runas,thrain,borin,mina,tierra"
+  },
+  {
+    "slug": "las-comunidades-orcas",
+    "title": "Las Comunidades Orcas (Pueblo de la Sombra)",
+    "subtitle": "Poblaciones de origen humano adaptadas biológica y espiritualmente a la Sombra",
+    "category_slug": "facciones-reinos",
+    "summary": "Los Orcos son descendientes de colectivos humanos que habitaron el norte de Extenia expuestos durante generaciones a la energía del núcleo sepultado de Destigio. Desarrollaron tolerancia biológica a la Sombra y rasgos arcaicos, luchando contra los prejuicios y la marginación.",
+    "content_markdown": "# Las Comunidades Orcas (Pueblo de la Sombra)\n\nLas **Comunidades Orcas** de *Braviestale* representan uno de los grupos más incomprendidos, nobles y resilientes del mundo conocido. Lejos de responder a mitos de monstruosidades nacidas de la maldad, el canon ratificado establece de forma concluyente su **origen humano directo**.\n\nTras la Gran Guerra, el núcleo de Destigio fue desterrado y quedó sepultado en las tierras septentrionales que más tarde conformarían Extenia. A lo largo de casi dos milenios, las comunidades campesinas y cazadoras humanas que habitaban esas mesetas consumieron agua, frutos y fauna impregnados de radiación y energía residual. Este contacto biológico prolongado desencadenó adaptaciones epigenéticas extraordinarias: una piel densa y curtida, facciones óseas arcaicas y pronunciadas, y una notable tolerancia espiritual frente a la contaminación del Miasma.\n\n---\n\n## 1. Naturaleza de la Sombra y Resistencia Biológica\n\n- **Sombra no es Corrupción Moral:** El lore distingue tajantemente entre la perversión de Destigio y la afinidad de **Sombra**. Para los orcos, la Sombra es supervivencia, secreto, resistencia ante la inclemencia y duelo por las pérdidas pasadas.\n- **La Inmunidad Parcial:** Gracias a su prolongada exposición hereditaria, a Destigio le resulta sumamente difícil parasitar o absorber las almas de las personas orcas. Por esta razón, el usurpador los desprecia abiertamente y los apoda en sus diarios como \"hijos bastardos\".\n- **El Agravio Histórico:** Ancestros de este pueblo intentaron transformar el culto original de los Portadores, dolidos porque la doctrina de Radia salvó al mundo pero abandonó a su suerte a las comunidades contaminadas del norte.\n\n---\n\n## 2. Vida Urbana, Trabajo y Prejuicios\n\n- **Ciudadanos y Trabajadores:** Pese a las leyendas prejuiciosas que circulan en salones nobles de Ciudadela o Extenia, los orcos son trabajadores pacíficos, estibadores portuarios de honestidad intachable, mineros expertos y artesanos leales.\n- **Ruk el Estibador:** El representativo trabajador de los muelles de Ciudadela, quien viste ropas cívicas y desempeña sus faenas con diligencia pese a las miradas desconfiadas de forasteros.\n- **Comunidades Periféricas:** En las fronteras de Extenia, clanes orcos viven en asentamientos agrícolas y mineros autogestionados, sirviendo de escudo frente a las bestias salvajes de la tundra helada.",
+    "infobox": {
+      "title": "Las Comunidades Orcas",
+      "subtitle": "Pueblo Adaptado de la Sombra",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Población Humana Adaptada / Resistencia Espiritual"
+        },
+        {
+          "label": "Origen",
+          "value": "Exposición milenaria al núcleo de Destigio en el norte"
+        },
+        {
+          "label": "Afinidad Cultural",
+          "value": "Sombra (Supervivencia, Resiliencia y Duelo)"
+        },
+        {
+          "label": "Distribución",
+          "value": "Periferia de Extenia, muelles de Ciudadela y minas"
+        },
+        {
+          "label": "Figuras Relevantes",
+          "value": "Ruk el Estibador (Ciudadela)"
+        },
+        {
+          "label": "Relación con Destigio",
+          "value": "Inmunes a la absorción directa; marginados por el régimen"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,las-comunidades-orcas,faccion,orcos,sombra,resistencia,ruk,extenia"
+  },
+  {
+    "slug": "regimen-militar-de-extenia",
+    "title": "El Régimen Militar y Corte de Extenia",
+    "subtitle": "Gobierno autocrático septentrional, ejército regular e industria estatal",
+    "category_slug": "facciones-reinos",
+    "summary": "El Régimen Militar de Extenia es la estructura gubernamental de la nación del norte. Compuesto por el ejército regular, la guardia de fronteras y la corte científica real, ha sido subvertido desde las sombras por Destigio tras usurpar el cuerpo del científico de confianza del rey.",
+    "content_markdown": "# El Régimen Militar y Corte de Extenia\n\nEl **Régimen Militar de Extenia** es el aparato estatal más disciplinado, centralizado e industrialmente avanzado de los reinos humanos de *Braviestale*. Basado en una monarquía de fuerte impronta marcial, el gobierno exteniense articula la vida pública alrededor del servicio al Estado, la tecnificación de los ejércitos y la fortificación de fronteras.\n\nNo obstante, esta sólida maquinaria institucional sufre una silenciosa putrefacción interna: desde que la conciencia de Destigio poseyó al científico más influyente del monarca, los altos mandos, sin saberlo, ejecutan órdenes y canalizan partidas de presupuesto público hacia proyectos clasificados de investigación con Miasma y capturas clandestinas de sujetos dotados de afinidades espirituales.\n\n---\n\n## 1. Ramas del Estado y Estructura Militar\n\n1. **La Guardia Real y el Alto Mando:** Mariscales y generales veteranos responsables de la defensa territorial, regimientos de infantería pesada con escudos de acero y batallones de artillería de balistas pesadas.\n2. **Cuerpo de Fronteras y Seguridad Interior:** Destacamentos desplegados en los *checkpoints* fronterizos y muros de paso que vigilan el tráfico de personas, documentos y cargamentos de hierro.\n3. **El Complejo Científico de la Corte:** Gabinete de alquimistas, médicos e ingenieros teóricamente abocados a la modernización industrial del país, pero instrumentalizados por Destigio para desarrollar los contenedores de almas y el dirigible militar de transporte.\n4. **La Maestranza Estatal de Fundición:** Talleres estatales que producen armamento estandarizado de gran precisión, superior al trabajo manual campesino de los reinos sureños.\n\n---\n\n## 2. Métodos de Control y Propaganda\n\nEl régimen mantiene la cohesión social mediante una agresiva campaña de propaganda patriótica que ensalza la disciplina frente al \"caos decadente\" de las democracias comerciales del sur como Ballenar o Wyndmere. La censura oficial persigue cualquier rumor relacionado con los experimentos biológicos en las minas y presenta la aparición de fauna mutada en la tundra como ataques perpetrados por subversivos extranjeros.",
+    "infobox": {
+      "title": "El Régimen Militar de Extenia",
+      "subtitle": "Aparato Estatal y Marcial del Norte",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Monarquía Militarizada / Complejo Bélico"
+        },
+        {
+          "label": "Sede de Poder",
+          "value": "Fortaleza Real de Acero (Extenia)"
+        },
+        {
+          "label": "Gobernantes",
+          "value": "El Rey de Extenia y el Gabinete Científico"
+        },
+        {
+          "label": "Fuerzas Armadas",
+          "value": "Ejército Regular, Policía Fronteriza y Maestranzas"
+        },
+        {
+          "label": "Condición Crítica",
+          "value": "Subvertido en las sombras por el parásito de Destigio"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,regimen-militar-de-extenia,faccion,extenia,militar,ejercito,corte,destigio"
+  },
+  {
+    "slug": "los-antiguos-y-culto-de-radia",
+    "title": "Los Antiguos y el Culto de Radia",
+    "subtitle": "Los primeros cinco portadores de los Dones elementales y la religión histórica",
+    "category_slug": "lore-mundo",
+    "summary": "Los Antiguos fueron los cinco guerreros legendarios que sirvieron como puentes de los dioses elementales para derrotar al Destigio original en el año cero. Liderados por Radia (portadora de la Luz), dieron origen a los Dones y a los templos que marcaron la historia religiosa del continente.",
+    "content_markdown": "# Los Antiguos y el Culto de Radia\n\n**Los Antiguos** (y la posterior tradición litúrgica conocida como el *Culto de Radia* o *Religión de los Cinco Dioses*) constituyen el fundamento cosmológico, espiritual y mitológico de la civilización en *Braviestale*.\n\nEn el año cero de la cronología del mundo, cuando las grandes naciones del pasado se aniquilaron con armas de destrucción masiva y la marea de almas atrapadas formó al titánico Destigio original, la deidad de la **Luz** descendió impulsivamente al plano mortal para detenerlo. Incapaz de derrotar a la masa destructiva en solitario, la Luz se refugió en el arma de una soldado humana llamada **Radia**, quien combatía en la retaguardia de un ejército diezmado. Juntas escaparon y recorrieron el mundo en busca de convencer a los otros cuatro dioses espirituales (Fuego, Agua, Viento y Tierra), unificando por primera vez las energías elementales del cosmos.\n\n---\n\n## 1. Los Cinco Puentes y la Gran Batalla\n\nPara vencer a una entidad que rompía el ciclo de la vida, cada deidad elemental eligió a un humano excepcional como su puente viviente. Estos cinco héroes, recordados como los **Primeros Portadores** o **Los Antiguos**, canalizaron un haz convergente de los cinco Dones directamente contra el núcleo de Destigio en el Continente Olvidado.\n\nAunque la colosal deflagración dispersó el cuerpo de la criatura y proyectó su núcleo hacia el norte helado, la inmensa liberación de éter adelgazó permanentemente la frontera entre el mundo humano y el plano de las almas, saturando el entorno terrenal de una concentración de energía espiritual nunca antes vista. Como muestra de agradecimiento y vínculo afectivo, los dioses legaron los **Dones Elementales** a los portadores y a sus linajes.\n\n---\n\n## 2. Los Cinco Templos Fundacionales\n\nAl regresar a sus comarcas natales, los cinco Antiguos erigieron los santuarios de comunión que definieron la geografía sagrada del mundo:\n- **Templo de la Luz:** Erigido en el norte (actual territorio de **Extenia**).\n- **Templo del Fuego:** Fundado en las tierras fértiles de la aldea inicial (**Aldenbrock**).\n- **Templo del Agua:** Levantado en la desembocadura de los grandes ríos (**Puerto Ballenar**).\n- **Templo del Viento:** Erigido en las colinas meridionales abiertas a los cielos (**Lumensia**).\n- **Templo de la Tierra:** Construido en las profundidades rocosas de los acantilados septentrionales (**Caleta Rovena**).\n\n---\n\n## 3. La Deformación Histórica del Culto\n\nA lo largo de los dieciocho siglos siguientes, la pérdida de textos canónicos, las guerras de sucesión y los intereses políticos alteraron profundamente la memoria de estos hechos:\n- La figura de Radia fue progresivamente divinizada, terminando por ser adorada como una diosa suprema por encima de los otros cuatro portadores, cuyos nombres quedaron casi olvidados en crónicas secundarias.\n- Una facción ancestral de humanos resistentes (ligada a los orígenes de las comunidades orcas) cuestionó severamente este culto oficial, recriminando a los sacerdotes de Radia que los portadores salvaran la existencia del cosmos pero abandonaran a su suerte a las poblaciones campesinas contaminadas por los residuos del combate.",
+    "infobox": {
+      "title": "Los Antiguos y el Culto de Radia",
+      "subtitle": "Origen Mitológico de los Dones y Templos",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Mito Fundacional / Tradición Cosmológica"
+        },
+        {
+          "label": "Época de Origen",
+          "value": "Año Cero (Gran Guerra y Primera Crisis)"
+        },
+        {
+          "label": "Líder Histórica",
+          "value": "Radia (Portadora de la Luz)"
+        },
+        {
+          "label": "Afinidades Divinas",
+          "value": "Luz, Fuego, Agua, Viento y Tierra"
+        },
+        {
+          "label": "Templos Sagrados",
+          "value": "Extenia, Aldenbrock, Ballenar, Lumensia, Rovena"
+        },
+        {
+          "label": "Legado Máximo",
+          "value": "Aparición de los Dones Elementales en la humanidad"
+        }
+      ]
+    },
+    "tags": "lore-mundo,los-antiguos-y-culto-de-radia,faccion,antiguos,radia,dones,dioses,religion,templos"
+  },
+  {
+    "slug": "consejo-tecnologico-de-quazelia",
+    "title": "El Consejo Tecnológico de Quazelia",
+    "subtitle": "Gobierno tecnocrático, directiva de aviación y guardianes de la ciencia espiritual",
+    "category_slug": "facciones-reinos",
+    "summary": "El Consejo Tecnológico de Quazelia es el órgano colegiado que gobierna la avanzada civilización insular de Quazelia. Compuesto por decanos de ingeniería, aviación y telemetría, custodia los secretos de los circuitos espirituales y coordina el adiestramiento de pilotos.",
+    "content_markdown": "# El Consejo Tecnológico de Quazelia\n\nEl **Consejo Tecnológico de Quazelia** (a menudo denominado *el Directorio Científico*) es la autoridad suprema que rige los destinos de la civilización futurista e insular de Quazelia en *Braviestale*. Conformado por los decanos de las distintas disciplinas técnicas (energía de éter, aeronáutica, metalurgia ligera y telecomunicaciones), el Consejo opera bajo principios estrictos de neutralidad pragmática, preservación del saber y defensa biosegura.\n\nMientras los reinos exteriores se sumían en querellas teológicas y guerras dinásticas feudales, el Consejo protegió el conocimiento de la humanidad mediante la construcción de búnkeres herméticos y el desarrollo sistemático de **circuitos espirituales** capaces de sustituir la magia caótica por energía medible y estable.\n\n---\n\n## 1. Doctrina de Admisión y Neutralidad Activa\n\nEl Consejo no permite el desembarco descontrolado de extranjeros en sus costas insulares:\n- **El Protocolo de Interrogatorio:** Cualquier náufrago o comitiva que arriba a la isla es puesto en cuarentena en el complejo de sensores. Allí son sometidos a evaluaciones fisiológicas con detectores biomecánicos que miden oscilaciones de pulso y resonancia del aura.\n- **La Ayuda Condicionada:** Cuando el grupo de Kael presenta los diarios recuperados de Destigio y explica el rumbo del dirigible hacia el Continente Olvidado, el Consejo analiza los hechos con fría lógica. Al constatar que la amenaza del usurpador pone en peligro la estabilidad global de las corrientes de éter, aprueban entregarles apoyo técnico, instrumental de navegación (la brújula de alta precisión) y acceso a los cursos intensivos de vuelo.\n\n---\n\n## 2. Departamentos e Investigadores Notables\n\n1. **La División de Aviación y Propulsión:** Encabezada por maestros de vuelo que entrenan a nuevos pilotos (incluyendo las lecciones recibidas por Kael y Theron en el manejo de monomotores).\n2. **El Laboratorio de Resonancia Espiritual:** Donde figuras ilustres como el sabio **Veltes** y la técnica de campo **Ree** analizan las perturbaciones del Miasma oceánico y diseñan deflectores de energía.\n3. **El Cuerpo de Mantenimiento de Búnkeres:** Especialistas en aislamiento atmosférico y blindajes electromagnéticos que salvaguardan la ciudadela subterránea.",
+    "infobox": {
+      "title": "El Consejo Tecnológico de Quazelia",
+      "subtitle": "Autoridad Científica y Aeronáutica Insular",
+      "attributes": [
+        {
+          "label": "Tipo",
+          "value": "Gobierno Tecnocrático Colegiado"
+        },
+        {
+          "label": "Sede Central",
+          "value": "Búnker de Comando (Quazelia)"
+        },
+        {
+          "label": "Figuras Clave",
+          "value": "Veltes (Decano de Ciencia), Ree (Especialista de Enlace)"
+        },
+        {
+          "label": "Áreas de Dominio",
+          "value": "Circuitos espirituales, aviación, búnkeres, telemetría"
+        },
+        {
+          "label": "Postura Externa",
+          "value": "Aislamiento prudente y cooperación contrastada"
+        }
+      ]
+    },
+    "tags": "facciones-reinos,consejo-tecnologico-de-quazelia,faccion,quazelia,tecnologia,veltes,ree,aviones"
+  }
+]

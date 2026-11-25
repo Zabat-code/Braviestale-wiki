@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braviestale Wiki — Guía del mundo y sus personajes</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Marked.js for Markdown parsing -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <link rel="stylesheet" href="/css/wiki.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            wiki: {
+              dark: '#17130d',
+              deep: '#110e09',
+              card: '#211b14',
+              surface: '#342c23',
+              accent: '#d8c39a',
+              accentLight: '#fff1d4',
+              border: '#66543b',
+              text: '#fff8e8',
+              muted: '#c8bdac'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-wiki-dark text-wiki-text min-h-screen flex flex-col font-sans antialiased selection:bg-wiki-accent selection:text-wiki-dark">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-50 bg-wiki-dark/95 backdrop-blur border-b border-wiki-border px-4 py-2.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <!-- Mobile menu button -->
+        <button id="btnMobileMenu" class="lg:hidden p-1.5 rounded border border-wiki-border/70 text-wiki-accent hover:bg-wiki-surface transition" aria-label="Abrir menú">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+
+        <a href="#/" class="flex items-center space-x-3 group flex-shrink-0">
+          <div class="w-9 h-9 rounded-sm bg-gradient-to-tr from-[#8b682a] to-[#e6cb83] flex items-center justify-center font-bold text-[#342c23] text-xl shadow group-hover:scale-105 transition">
+            ⚔️
+          </div>
+          <div class="hidden sm:block">
+            <span class="font-extrabold tracking-wider text-lg uppercase bg-gradient-to-r from-[#fff1d4] to-[#d8c39a] bg-clip-text text-transparent">Braviestale</span>
+            <span class="text-[11px] uppercase tracking-widest text-wiki-accent font-bold block -mt-1">Crónica del mundo</span>
+          </div>
+        </a>
+
+        <nav class="hidden xl:flex items-center space-x-1 pl-4 border-l border-wiki-border/60 text-xs font-medium text-wiki-muted" id="topNav">
+          <a href="#/category/personajes-principales" data-nav="personajes-principales" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="users" class="w-3.5 h-3.5 text-wiki-accent"></i> Protagonistas
+          </a>
+          <a href="#/category/personajes-secundarios" data-nav="personajes-secundarios" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="user-check" class="w-3.5 h-3.5 text-sky-300"></i> Habitantes
+          </a>
+          <a href="#/category/bestiario-enemigos" data-nav="bestiario-enemigos" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="skull" class="w-3.5 h-3.5 text-rose-400"></i> Bestiario
+          </a>
+          <a href="#/category/regiones" data-nav="regiones" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="map" class="w-3.5 h-3.5 text-emerald-300"></i> Regiones
+          </a>
+          <a href="#/category/sistemas-juego" data-nav="sistemas-juego" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="swords" class="w-3.5 h-3.5 text-amber-300"></i> Sistemas
+          </a>
+          <a href="#/category/lore-mundo" data-nav="lore-mundo" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="book-open" class="w-3.5 h-3.5 text-teal-300"></i> Lore
+          </a>
+        </nav>
+      </div>
+
+      <!-- Central Search Bar -->
+      <div class="relative flex-1 max-w-md">
+        <div class="relative flex items-center">
+          <i data-lucide="search" class="w-4 h-4 text-wiki-muted absolute left-3 pointer-events-none"></i>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Buscar personajes, enemigos, lore..."
+            class="w-full bg-wiki-deep/90 text-sm text-wiki-accentLight placeholder:text-wiki-muted/70 pl-9 pr-4 py-1.5 rounded-full border border-wiki-border/80 focus:outline-none focus:border-wiki-accent focus:ring-1 focus:ring-wiki-accent transition shadow-inner"
+          >
+        </div>
+        <!-- Search Dropdown Results -->
+        <div id="searchResults" class="hidden absolute top-full left-0 right-0 mt-1.5 bg-wiki-card border border-wiki-border rounded-lg shadow-2xl overflow-hidden z-50 max-h-96 overflow-y-auto">
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="#/indice" class="hidden sm:flex items-center gap-1.5 bg-wiki-surface/80 hover:bg-wiki-surface text-wiki-accent border border-wiki-border/80 text-xs font-semibold px-3 py-1.5 rounded transition">
+          <i data-lucide="list" class="w-3.5 h-3.5"></i> Índice
+        </a>
+        <button id="btnNewArticle" class="flex items-center gap-1.5 wiki-btn-primary text-xs px-3 py-1.5 rounded shadow">
+          <i data-lucide="plus" class="w-3.5 h-3.5"></i> <span class="hidden sm:inline">Nueva Entrada</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobileDrawer" class="hidden fixed inset-0 z-50 lg:hidden">
+    <div id="mobileDrawerBackdrop" class="fixed inset-0 bg-black/75 backdrop-blur-xs"></div>
+    <aside class="relative w-72 max-w-[85vw] h-full bg-wiki-dark border-r border-wiki-border p-4 overflow-y-auto space-y-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-wiki-border/70 pb-3">
+        <span class="wiki-title font-bold text-wiki-accent text-base">Explorar Braviestale</span>
+        <button id="btnCloseMobileMenu" class="p-1 text-wiki-muted hover:text-wiki-accentLight" aria-label="Cerrar menú">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <nav id="mobileCategoryList" class="space-y-1">
+        <!-- Populated by JS -->
+      </nav>
+    </aside>
+  </div>
+
+  <!-- MAIN WRAPPER -->
+  <div class="flex-1 flex max-w-7xl w-full mx-auto px-4 py-6 gap-6">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="w-64 flex-shrink-0 hidden lg:block space-y-5">
+      <!-- Quick Info Box -->
+      <div class="bg-wiki-card border border-wiki-border rounded-lg p-4 shadow-lg">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-wiki-accent mb-3 flex items-center gap-1.5">
+          <i data-lucide="compass" class="w-4 h-4"></i> Explorar Wiki
+        </h3>
+        <nav id="categoryList" class="space-y-1">
+          <!-- Populated by JS -->
+        </nav>
+      </div>
+
+      <!-- Quick Characters Spotlight -->
+      <div class="bg-wiki-card border border-wiki-border rounded-lg p-4 shadow-lg">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-wiki-accent mb-3 flex items-center gap-1.5">
+          <i data-lucide="sparkles" class="w-4 h-4"></i> Grupo Principal
+        </h3>
+        <div class="grid grid-cols-2 gap-2 text-xs" id="quickPartyList">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Database Stats -->
+      <div class="bg-wiki-card/70 border border-wiki-border/70 rounded-lg p-3.5 text-xs text-wiki-muted space-y-1.5">
+        <div class="flex justify-between">
+          <span>Artículos totales:</span>
+          <span id="statArticles" class="font-bold text-wiki-accentLight">--</span>
+        </div>
+        <div class="flex justify-between">
+          <span>Personajes:</span>
+          <span id="statCharacters" class="font-bold text-wiki-accent">--</span>
+        </div>
+        <div class="flex justify-between">
+          <span>Bestiario:</span>
+          <span id="statEnemies" class="font-bold text-rose-400">--</span>
+        </div>
+        <div class="pt-2 border-t border-wiki-border/60 text-[11px] text-wiki-muted/80">
+          Base de datos: <span class="text-wiki-accent">SQLite local</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CONTENT CONTAINER -->
+    <main class="flex-1 min-w-0" id="mainContent">
+      <div class="flex items-center justify-center py-20 text-wiki-muted space-x-3">
+        <i data-lucide="loader-2" class="w-6 h-6 animate-spin text-wiki-accent"></i>
+        <span>Cargando contenido de Braviestale...</span>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ARTICLE EDITOR MODAL -->
+  <div id="editorModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-wiki-card border border-wiki-border rounded-xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-wiki-border flex items-center justify-between bg-wiki-deep">
+        <h3 class="wiki-title font-bold text-lg text-wiki-accent flex items-center gap-2" id="editorTitle">
+          <i data-lucide="edit-3" class="w-5 h-5"></i> Editor de Artículo
+        </h3>
+        <button id="btnCloseEditor" class="text-wiki-muted hover:text-wiki-accentLight transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="articleForm" class="p-6 overflow-y-auto space-y-4 flex-1 text-sm">
+        <input type="hidden" id="formSlug">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase text-wiki-muted mb-1">Título</label>
+            <input type="text" id="formTitle" required class="w-full bg-wiki-deep border border-wiki-border rounded px-3 py-2 text-wiki-accentLight focus:outline-none focus:border-wiki-accent">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase text-wiki-muted mb-1">Subtítulo / Rol</label>
+            <input type="text" id="formSubtitle" class="w-full bg-wiki-deep border border-wiki-border rounded px-3 py-2 text-wiki-accentLight focus:outline-none focus:border-wiki-accent">
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase text-wiki-muted mb-1">Categoría</label>
+            <select id="formCategory" class="w-full bg-wiki-deep border border-wiki-border rounded px-3 py-2 text-wiki-accentLight focus:outline-none focus:border-wiki-accent">
+              <option value="personajes-principales">Compañeros Principales</option>
+              <option value="personajes-secundarios">Habitantes y Secundarios</option>
+              <option value="bestiario-enemigos">Bestiario y Amenazas</option>
+              <option value="regiones">Regiones del Mundo</option>
+              <option value="facciones">Facciones y Pueblos</option>
+              <option value="sistemas-juego">Sistemas de Juego</option>
+              <option value="lore-mundo">Mundo y Cronología</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase text-wiki-muted mb-1">Ruta de Imagen (Avatar)</label>
+            <input type="text" id="formImage" placeholder="/assets/avatars/kael.png" class="w-full bg-wiki-deep border border-wiki-border rounded px-3 py-2 text-wiki-accentLight focus:outline-none focus:border-wiki-accent">
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase text-wiki-muted mb-1">Resumen Corto</label>
+          <input type="text" id="formSummary" class="w-full bg-wiki-deep border border-wiki-border rounded px-3 py-2 text-wiki-accentLight focus:outline-none focus:border-wiki-accent">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase text-wiki-muted mb-1">Contenido Markdown</label>
+          <textarea id="formContent" rows="12" class="w-full bg-wiki-deep border border-wiki-border rounded p-3 font-mono text-xs text-wiki-accentLight focus:outline-none focus:border-wiki-accent"></textarea>
+        </div>
+        <div class="flex justify-end gap-3 pt-3 border-t border-wiki-border/70">
+          <button type="button" id="btnCancelEditor" class="px-4 py-2 bg-wiki-surface hover:bg-wiki-border/60 rounded text-wiki-accentLight transition">Cancelar</button>
+          <button type="submit" class="px-5 py-2 wiki-btn-primary rounded flex items-center gap-1.5">
+            <i data-lucide="save" class="w-4 h-4"></i> Guardar en SQLite
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-wiki-deep border-t border-wiki-border py-6 text-center text-xs text-wiki-muted mt-auto">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+        <span>Braviestale Wiki · archivo de personajes, lugares e historias</span>
+      </div>
+      <div>
+        Una guía hecha para explorar y desarrollar el mundo de Braviestale
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
