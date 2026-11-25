@@ -32,7 +32,7 @@ En el Escritorio también tienes el acceso directo:
 ```text
 /home/gerardo/Desktop/braviestale-wiki/
 ├── data/
-│   ├── braviestale_wiki.db          # Base de datos SQLite principal con 430 artículos y FTS5
+│   ├── braviestale_wiki.db          # Base de datos SQLite principal con 431 artículos y FTS5
 │   └── backups/                     # Respaldos antes de reordenar la base
 │   └── extracted_regions_lore.json  # Backup estructurado en JSON de regiones y facciones
 ├── public/                          # Frontend servido por el servidor local
@@ -69,7 +69,8 @@ En el Escritorio también tienes el acceso directo:
 │   ├── reintentar_imgs.py            # Reintento anti-cupo de pendientes
 │   ├── assign_generated_images.py    # Monta las imagenes y marca "generado por IA"
 │   ├── organizar_wiki_20261124.py    # Organiza categorías y agrega progresión/música
-│   └── enriquecer_fichas_20261125.py # Tema, arco, padres, arma y crecimiento de los 8 compañeros
+│   ├── enriquecer_fichas_20261125.py # Tema, arco, padres, arma y crecimiento de los 8 compañeros
+│   └── anadir_guia_companeros_20261125.py # Guía de desbloqueo, afinidad y arcos de los 6 reclutables
 ├── server.py                        # Servidor HTTP y API REST en Python estándar (puerto 8080)
 ├── start.sh                         # Script de arranque automático y apertura de navegador
 └── README.md                        # Documentación técnica completa para ti y futuras IAs
@@ -160,7 +161,7 @@ Si otra IA o desarrollador necesita sincronizar o extraer más datos del juego:
 > convención de contenido, scripts, pendientes y trampas. Léelo primero.
 
 Si estás retomando este trabajo:
-1. **Verificar estado:** Comprueba el número de artículos ejecutando `python3 -c "import sqlite3; con=sqlite3.connect('data/braviestale_wiki.db'); print(con.execute('SELECT count(*) FROM articles').fetchone())"` (430 tras la reorganización de 2026-11-24).
+1. **Verificar estado:** Comprueba el número de artículos ejecutando `python3 -c "import sqlite3; con=sqlite3.connect('data/braviestale_wiki.db'); print(con.execute('SELECT count(*) FROM articles').fetchone())"` (431 tras la guía de compañeros de 2026-11-25).
 2. **Re-ejecutar extractores:** Si se añaden nuevos archivos en `/media/gerardo/1C02208A02206ACA2/Braviestale/`, puedes ejecutar en orden:
    - `python3 scripts/extract_braviestale.py`
    - `python3 scripts/enrich_characters.py`
