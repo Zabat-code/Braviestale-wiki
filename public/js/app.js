@@ -73,13 +73,15 @@ function handleRoute() {
     loadCategoryGrid(param);
   } else if (route === 'indice') {
     loadIndexPage();
+  } else if (route === 'biblia') {
+    loadBibliaPage();
   } else {
     loadHomePage();
   }
 }
 
 function updateActiveNav(route, param) {
-  const activeKey = route === 'category' ? param : route === 'indice' ? 'indice' : '';
+  const activeKey = route === 'category' ? param : (route === 'indice' || route === 'biblia') ? route : '';
   document.querySelectorAll('[data-nav]').forEach(el => {
     const isActive = activeKey && el.dataset.nav === activeKey;
     el.classList.toggle('nav-link-active', Boolean(isActive));
@@ -861,6 +863,116 @@ async function loadArticle(slug) {
   `;
 
   if (window.lucide) lucide.createIcons();
+}
+
+// BIBLIA ÚNICA — consulta única sobre artículos, lore, código, narrativa y registros de agente.
+async function loadBibliaPage() {
+  mainContent.innerHTML = `
+    <section class="space-y-5">
+      <header class="border-b border-wiki-border/70 pb-4">
+        <h1 class="wiki-title text-2xl font-bold text-wiki-accent flex items-center gap-2">
+          <i data-lucide="library" class="w-6 h-6"></i> Biblia de Braviestale
+        </h1>
+        <p class="text-sm text-wiki-muted mt-2">
+          Una sola búsqueda sobre la wiki, el lore canónico, el código del juego, los archivos verificados
+          y los registros de los agentes. Cada resultado conserva su estado y su procedencia; los datos
+          privados ya fueron redactados.
+        </p>
+      </header>
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-3">
+        <div class="relative">
+          <i data-lucide="search" class="w-4 h-4 text-wiki-muted absolute left-3 top-3 pointer-events-none"></i>
+          <input id="bibliaInput" type="search" autocomplete="off"
+            placeholder="Buscar deidades, personajes, flags, decisiones…"
+            class="w-full bg-wiki-deep text-sm text-wiki-accentLight pl-9 pr-3 py-2.5 rounded border border-wiki-border focus:outline-none focus:border-wiki-accent">
+        </div>
+        <select id="bibliaStatus" class="bg-wiki-deep text-sm text-wiki-accentLight px-3 py-2.5 rounded border border-wiki-border focus:outline-none focus:border-wiki-accent">
+          <option value="">Todos los estados</option>
+          <option value="CONFIRMADO">CONFIRMADO</option>
+          <option value="DOCUMENTADO">DOCUMENTADO</option>
+          <option value="HISTÓRICO">HISTÓRICO</option>
+          <option value="PROPUESTA">PROPUESTA</option>
+          <option value="PENDIENTE">PENDIENTE</option>
+          <option value="NO CANON">NO CANON</option>
+        </select>
+      </div>
+      <div id="bibliaStats" class="text-xs text-wiki-muted"></div>
+      <div id="bibliaResults" class="space-y-2"></div>
+      <div id="bibliaDetail" class="hidden bg-wiki-card border border-wiki-border rounded-lg p-5"></div>
+    </section>`;
+  if (window.lucide) lucide.createIcons();
+
+  const input = document.getElementById('bibliaInput');
+  const statusSel = document.getElementById('bibliaStatus');
+  const results = document.getElementById('bibliaResults');
+  const detail = document.getElementById('bibliaDetail');
+  const statsBox = document.getElementById('bibliaStats');
+  let timer;
+
+  const stats = await fetchJSON(`${API_BASE}/biblia/stats`);
+  if (stats) {
+    const states = (stats.by_status || []).map(s => `${s.status}: ${s.n}`).join(' · ');
+    statsBox.textContent = `${stats.items} registros · ${stats.sources} fuentes · ${states}`;
+  }
+
+  const badgeColors = {
+    'CONFIRMADO': 'bg-emerald-500/20 text-emerald-200 border-emerald-500/40',
+    'DOCUMENTADO': 'bg-sky-500/20 text-sky-200 border-sky-500/40',
+    'HISTÓRICO': 'bg-amber-500/20 text-amber-200 border-amber-500/40',
+    'PROPUESTA': 'bg-violet-500/20 text-violet-200 border-violet-500/40',
+    'PENDIENTE': 'bg-rose-500/20 text-rose-200 border-rose-500/40',
+    'NO CANON': 'bg-wiki-surface text-wiki-muted border-wiki-border'
+  };
+
+  async function runSearch() {
+    const q = input.value.trim();
+    if (!q) {
+      results.innerHTML = `<div class="text-sm text-wiki-muted">Escribe un término para consultar la biblia.</div>`;
+      return;
+    }
+    const status = statusSel.value ? `&status=${encodeURIComponent(statusSel.value)}` : '';
+    const rows = await fetchJSON(`${API_BASE}/biblia/search?q=${encodeURIComponent(q)}&limit=20${status}`) || [];
+    if (!rows.length) {
+      results.innerHTML = `<div class="text-sm text-wiki-muted">Sin resultados para «${escapeHtml(q)}».</div>`;
+      return;
+    }
+    results.innerHTML = rows.map(r => `
+      <button data-item-id="${r.id}" class="w-full text-left bg-wiki-card hover:bg-wiki-surface border border-wiki-border rounded-lg p-3 transition">
+        <div class="flex items-start justify-between gap-3">
+          <span class="font-semibold text-sm text-wiki-accentLight">${escapeHtml(r.title)}</span>
+          <span class="text-[10px] uppercase px-2 py-0.5 rounded border flex-shrink-0 ${badgeColors[r.status] || badgeColors['DOCUMENTADO']}">${escapeHtml(r.status)}</span>
+        </div>
+        <div class="text-[11px] text-wiki-muted mt-1">${escapeHtml(r.authority)} · ${escapeHtml(r.source_uri)} · ${escapeHtml(r.kind)}</div>
+        <div class="text-xs text-wiki-text/80 mt-2 line-clamp-2">${escapeHtml(r.snippet)}</div>
+      </button>`).join('');
+  }
+
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(runSearch, 250);
+  });
+  statusSel.addEventListener('change', runSearch);
+  results.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-item-id]');
+    if (!btn) return;
+    const item = await fetchJSON(`${API_BASE}/biblia/item?id=${btn.dataset.itemId}`);
+    if (!item) return;
+    detail.classList.remove('hidden');
+    detail.innerHTML = `
+      <div class="flex items-start justify-between gap-3">
+        <h2 class="wiki-title text-lg font-bold text-wiki-accent">${escapeHtml(item.title)}</h2>
+        <button id="bibliaCloseDetail" class="text-wiki-muted hover:text-wiki-accentLight" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="text-[11px] text-wiki-muted mt-1">
+        ${escapeHtml(item.status)} · ${escapeHtml(item.kind)} · ${escapeHtml(item.authority)}
+      </div>
+      <div class="text-[11px] text-wiki-muted mt-1">Fuentes: ${item.sources.map(escapeHtml).join(' · ')}</div>
+      <pre class="mt-4 whitespace-pre-wrap break-words font-mono text-xs text-wiki-text/90 max-h-96 overflow-y-auto">${escapeHtml(item.content)}</pre>`;
+    detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    document.getElementById('bibliaCloseDetail').addEventListener('click', () => detail.classList.add('hidden'));
+  });
+
+  await runSearch();
 }
 
 // SEARCH SETUP
