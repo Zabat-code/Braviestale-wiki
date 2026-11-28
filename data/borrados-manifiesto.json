@@ -33,6 +33,586 @@
     "image_path": null,
     "tags": ""
    }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "adela",
+   "fusionado_en": "vecina-cueva",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 591,
+    "slug": "adela",
+    "title": "Adela",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Vecina de las rocas que informa de gruñidos y permite investigar la cueva de Dorian  La ubicación vigente debe consultarse en rutas_ciudadela: el mapa posterior desplaza este recorrido al bosque.",
+    "content_markdown": "# Adela\n\nVecina de las rocas que informa de gruñidos y permite investigar la cueva de Dorian. La ubicación vigente debe consultarse en rutas_ciudadela: el mapa posterior desplaza este recorrido al bosque. Compartir imagen con Miranda no establece parentesco ni identidad. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/39_gremio_rutas_personales.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Adela.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Adela\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Adela.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "ari",
+   "fusionado_en": "vecina-elfa",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 592,
+    "slug": "ari",
+    "title": "Ari",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Vecina elfa que recuerda cambios en la fuente y orienta hacia la plaza  La escena no establece una edad exacta.",
+    "content_markdown": "# Ari\n\nVecina elfa que recuerda cambios en la fuente y orienta hacia la plaza. La escena no establece una edad exacta. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Ari.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Ari\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Ari.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "bastian",
+   "fusionado_en": "showman-coliseo",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 593,
+    "slug": "bastian",
+    "title": "Bastián",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Presentador del Coliseo, identificado en código como showman_coliseo  Confirmar continuidad y ampliar solo con decisiones del autor.",
+    "content_markdown": "# Bastián\n\nPresentador del Coliseo, identificado en código como showman_coliseo. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/37_coliseo_fugitivo.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Bastián.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Bastián\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Bastián.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "berto",
+   "fusionado_en": "marido-bardo",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 594,
+    "slug": "berto",
+    "title": "Berto",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Identificado como marido del bardo  La reutilización de recursos de Marek no establece que sea Marek.",
+    "content_markdown": "# Berto\n\nIdentificado como marido del bardo. La reutilización de recursos de Marek no establece que sea Marek. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/38_bardo_memoria.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Berto.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Berto\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Berto.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "borin",
+   "fusionado_en": "artesano-enano",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 595,
+    "slug": "borin",
+    "title": "Borin",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Artesano enano del distrito: repara cerraduras y distingue su oficio del de Thrain  Ya existe antes de la propuesta de la mina.",
+    "content_markdown": "# Borin\n\nArtesano enano del distrito: repara cerraduras y distingue su oficio del de Thrain. Ya existe antes de la propuesta de la mina. No identificarlo automáticamente con el veterano minero. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Borin.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Borin\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Borin.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "capitana-ree",
+   "fusionado_en": "ree",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 44,
+    "slug": "capitana-ree",
+    "title": "Capitana ree",
+    "subtitle": "Secundaria Quazelia/postgame",
+    "category_slug": "personajes-secundarios",
+    "summary": "Capitana/piloto; contrapunto práctico de Theron.",
+    "content_markdown": "# CAPITANA REE\n\n**ID de código:** `ree`  \n**Estatus:** Secundaria Quazelia/postgame  \n**Origen / vínculo geográfico:** Quazelia  \n\n## Función narrativa\nCapitana/piloto; contrapunto práctico de Theron.\n\n## Personalidad consolidada\nCompetente, directa, aterrizada. Obliga a Theron a mirar el mundo además de los números.\n\n## Voz y diálogo\nCorta y práctica; humor seco.\n\n## Relaciones clave\nTheron: colega/mentora práctica. Grupo: guía en Quazelia/Veltes.\n\n## Arco / función a largo plazo\nAyuda a Theron a convertir teoría en experiencia.\n\n## Rutina / presencia en mundo\nNo fijada; respetar escenas activas y tandas cuando existan.\n\n## Subtexto y dirección de escena\nCuando Theron intelectualiza, Ree responde con una instrucción simple.\n\n## Archivos de código relacionados\n- `02_personajes.rpy`\n- `53_arcos_theron.rpy`\n- `70_postgame_veltes.rpy`\n\n## Regla de canon\nSi una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n\n## Citas y Diálogos Notables\n\n> **«Y esta tarde casi nos estrellas por mirar esos mismos números.»**  \n> — *Escena: Theron quazelia dia*\n\n> **«Y sigue siendo correcta.»**  \n> — *Escena: Theron quazelia dia*\n\n> **«Orgulloso. Se llama aprender.»**  \n> — *Escena: Theron quazelia dia*\n\n> **«Una grúa se quedó detenida sobre una línea de paso. No quiero que adivinen cómo arreglarla. Quiero que me digan qué harían primero.»**  \n> — *Escena: Campana prueba hangar*\n\n> **«Bien. Pueden necesitar información sin dejar de tomar decisiones.»**  \n> — *Escena: Campana prueba hangar*\n\n> **«¿Con gente debajo? Primero despejen el paso. Después preguntamos cómo detenerla. Vuelvan a mirar.»**  \n> — *Escena: Campana prueba hangar*\n\n<!-- BIO-ARCOS-20261127 -->\n\n## Intervenciones registradas\n\n- `53_arcos_theron.rpy:57` — «ree \"Y esta tarde casi nos estrellas por mirar esos mismos números.\"»\n- `53_arcos_theron.rpy:60` — «ree \"Y sigue siendo correcta.\"»\n- `53_arcos_theron.rpy:65` — «ree \"Orgulloso. Se llama aprender.\"»\n\n> Fuente: `wiki/verificada/personajes/ree.md` (ficha derivada del código; no se inventan motivaciones).\n## Intervenciones registradas\n\n- `53_arcos_theron.rpy:57` — «ree \"Y esta tarde casi nos estrellas por mirar esos mismos números.\"»\n- `53_arcos_theron.rpy:60` — «ree \"Y sigue siendo correcta.\"»\n- `53_arcos_theron.rpy:65` — «ree \"Orgulloso. Se llama aprender.\"»\n\n> Fuente: `wiki/verificada/personajes/ree.md` (ficha derivada del código; no se inventan motivaciones).\n",
+    "infobox_json": "{\"title\": \"Capitana ree\", \"subtitle\": \"Secundaria Quazelia/postgame\", \"attributes\": [{\"label\": \"Estatus\", \"value\": \"Secundaria Quazelia/postgame\"}, {\"label\": \"Origen\", \"value\": \"Quazelia\"}, {\"label\": \"Edad\", \"value\": \"Desconocida\"}, {\"label\": \"Afinidad / Don\", \"value\": \"Ninguna / No manifestada\"}, {\"label\": \"Arma / Combate\", \"value\": \"No combate\"}, {\"label\": \"ID en Código\", \"value\": \"ree\"}, {\"label\": \"Color de Diálogo\", \"value\": \"<span style='color:#4dd0e1;font-weight:bold;'>#4dd0e1 ■</span>\"}], \"image\": \"/assets/avatars/ree1.png\", \"color\": \"#4dd0e1\"}",
+    "image_path": "/assets/avatars/ree1.png",
+    "tags": "personajes-secundarios,capitana ree",
+    "views": 0,
+    "updated_at": "2026-11-27 08:55:46"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "capitanaree",
+   "fusionado_en": "ree",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 606,
+    "slug": "capitanaree",
+    "title": "CAPITANA REE",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# CAPITANA REE\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `ree` **Estatus:** Secundaria Quazelia/postgame **Origen / vínculo geográfico:** Quazelia Capitana/piloto; contrapunto práctico de Theron. Competente, directa, aterrizada. Obliga a Theron a mirar el mundo además de los números. Corta y práctica; humor seco. Theron: colega/mentora práctica. Grupo: guía en Quazelia/Veltes. Ayuda a Theron a convertir teoría en experiencia. No fijada; respetar escenas activas y tandas cuando existan. Cuando Theron intelectualiza, Ree responde con una instrucción simple. - `02_personajes.rpy` - `53_arcos_theron.rpy` - `70_postgame_veltes.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/REE__Capitana_Ree.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"CAPITANA REE\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/REE__Capitana_Ree.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "celia",
+   "fusionado_en": "refugiada-costurera",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 597,
+    "slug": "celia",
+    "title": "Celia",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Costurera refugiada  Ayuda a identificar familias para el encargo de las cartas y comenta el resultado de enviarlas.",
+    "content_markdown": "# Celia\n\nCosturera refugiada. Ayuda a identificar familias para el encargo de las cartas y comenta el resultado de enviarlas. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Celia.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Celia\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Celia.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "kaelprotagonista",
+   "fusionado_en": "kael",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 598,
+    "slug": "kaelprotagonista",
+    "title": "KAEL / PROTAGONISTA",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Durante la semana en Quazelia, Kael toma el curso por las tardes con o sin Theron  Si Theron está presente, ambos aprenden juntos.",
+    "content_markdown": "# KAEL / PROTAGONISTA\n\nDurante la semana en Quazelia, Kael toma el curso por las tardes con o sin Theron. Si Theron está presente, ambos aprenden juntos. Theron quiere ser el piloto y Kael le deja hacerlo. Kael también sabe pilotar y puede hacerlo cuando Theron no esté. Esta decisión prevalece sobre las notas antiguas que reservaban el avión a Theron o exigían pterodáctilos si faltaba. Pterodáctilos opcionales aún por decidir; no se retiran automáticamente como recurso del mundo. Ficha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. P06/P19: protagonista separado de Dorian; edad aproximada por consolidar. **ID narrativo:** `p` / `player_name` **ID de combate:** `prota` **Estatus:** Protagonista **Origen:** Aldenbrock **Edad:** 18–19 aprox. **Don:** Elegible: Fuego, Agua, Tierra, Aire, Luz o Sombra. **Arma:** Elegida al inicio; la elección define estilo, no personalidad completa. Kael es el punto de unión del grupo. No lidera porque sea “el elegido” ni porque todos lo admiren automáticamente: termina representando al grupo porque observa, escucha, se adapta a personas distintas y toma decisiones cuando hace falta. Curioso, adaptable, socialmente inteligente. Lee el ambiente y suele notar el detalle que otros dejan pasar. Puede insistir, bromear, preguntar o callarse según la persona. La elección del Don modifica el tono de algunas respuestas, pero no borra este núcleo. - Natural, flexible, poco grandilocuente. - Pregunta por curiosidad real, no para activar lore. - Puede desbloquear líneas por PER/CAR/INT/VOL. - Una opción de silencio puede ser más “Kael” que una frase perfecta. - Debe recordar objetos, hábitos y conversaciones previas. - **Bram:** padre. Su vínculo se cuenta mediante trabajo compartido, herramientas y silencios. - **Diara:** madre fallecida. Kael recuerda menos de lo que Bram quisiera. - **Dorian:** hermanos de familias distintas; rivalidad y confianza antiguas. - **Mira:** amistad de infancia chico-chica; confianza cotidiana y posible romance. - **Wren:** cliente → confianza profesional → amistad gracias a consistencia, trabajo y ayuda con Ralf. - **Sable:** copas y conversación → curiosidad; combate → respeto. - **Theron:** interlocutor y representante natural por cadena de mando. - **Elyra:** ciertos gestos de Kael le recuerdan a su primer amor; PER puede descubrirlo antes de que ella lo diga. Sobreviviente de Aldenbrock → persona que conecta a gente distinta → líder aceptado por comportamiento, no por título. Nunca escribir “Kael es carismático” si puede demostrarse haciendo que recuerde qué necesita alguien, lea una habitación o cambie de tono a tiempo. - DESCARTAR cualquier documento que limite el Don a cuatro opciones. - Evitar el cliché de “destinado a liderar”. El liderazgo se construye en escenas pequeñas. Nuevas fuentes complementan esta ficha; no la sustituyen sin decisión explícita.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/KAEL__Protagonista.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"KAEL / PROTAGONISTA\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/KAEL__Protagonista.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "lia-de-quazelia",
+   "fusionado_en": "lia-quazelia",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 23,
+    "slug": "lia-de-quazelia",
+    "title": "Lía de quazelia",
+    "subtitle": "Secundaria Quazelia",
+    "category_slug": "personajes-secundarios",
+    "summary": "Lía de Quazelia; función exacta pendiente.",
+    "content_markdown": "# LÍA DE QUAZELIA\n\n**ID de código:** `lia_quazelia`  \n**Estatus:** Secundaria Quazelia  \n**Origen / vínculo geográfico:** Quazelia  \n\n## Función narrativa\nLía de Quazelia; función exacta pendiente.\n\n## Personalidad consolidada\nInformación insuficiente.\n\n## Voz y diálogo\nNo inventar.\n\n## Relaciones clave\nNo confundir con Lía de Aldenbrock/Perrin.\n\n## Arco / función a largo plazo\nPendiente.\n\n## Rutina / presencia en mundo\nNo fijada; respetar escenas activas y tandas cuando existan.\n\n## Subtexto y dirección de escena\nNecesita diferenciación clara de nombre si ambas siguen activas.\n\n## Archivos de código relacionados\n- `02_personajes.rpy`\n\n## Regla de canon\nSi una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n\n## Citas y Diálogos Notables\n\n> **«Perrin llama a esto investigación. Yo lo llamo vacaciones con demasiados monstruos.»**  \n> — *Escena: Dialogo lia*\n\n> **«Porque siempre lo he hecho. Y porque alguien tiene que recordarle comer cuando ve una huella interesante.»**  \n> — *Escena: Dialogo lia*\n\n> **«Son útiles y peligrosos. Tener uno no te hace buena persona y no tenerlo no te vuelve inútil.»**  \n> — *Escena: Dialogo lia*\n\n> **«Antes de irte al bosque, revisa tus recursos y tus compañeros. Una mochila llena no sirve si todos los remedios se quedan sin usar.»**  \n> — *Escena: Examen pista lia*\n\n> **«Por eso viajo con él. Tener un Don no te vuelve prudente, y no tenerlo no te vuelve inútil.»**  \n> — *Escena: Examen pista lia*\n\n> **«Perrin consigue materiales; yo conozco a quien puede aprovecharlos. No son armas legendarias. Son armas que funcionan.»**  \n> — *Escena: Trueques lia*\n\n<!-- BIO-ARCOS-20261127 -->\n\n## Definición registrada\n\n- `02_personajes.rpy:70` — «define lia_quazelia = Character(\"Lía de Quazelia\", color=\"#f48fb1\")»\n\n> Fuente: `wiki/verificada/personajes/lia_quazelia.md` (ficha derivada del código; no se inventan motivaciones).\n## Síntesis canónica\n\n- **Función narrativa:** Lía de Quazelia; función exacta pendiente.\n- **Personalidad consolidada:** Información insuficiente.\n- **Voz y diálogo:** No inventar.\n- **Relaciones clave:** No confundir con Lía de Aldenbrock/Perrin.\n- **Arco:** Pendiente.\n- **Subtexto:** Necesita diferenciación clara de nombre si ambas siguen activas.\n\n> Fuente: `docs/arte/canon_personajes/LIA_QUAZELIA__L_a_de_Quazelia.md`.\n",
+    "infobox_json": "{\"title\": \"Lía de quazelia\", \"subtitle\": \"Secundaria Quazelia\", \"attributes\": [{\"label\": \"Estatus\", \"value\": \"Secundaria Quazelia\"}, {\"label\": \"Origen\", \"value\": \"Quazelia\"}, {\"label\": \"Edad\", \"value\": \"Desconocida\"}, {\"label\": \"Afinidad / Don\", \"value\": \"Ninguna / No manifestada\"}, {\"label\": \"Arma / Combate\", \"value\": \"No combate\"}, {\"label\": \"ID en Código\", \"value\": \"lia_quazelia\"}, {\"label\": \"Color de Diálogo\", \"value\": \"<span style='color:#f48fb1;font-weight:bold;'>#f48fb1 ■</span>\"}], \"image\": \"/assets/avatars/lia_quazelia1.png\", \"color\": \"#f48fb1\"}",
+    "image_path": "/assets/avatars/lia_quazelia1.png",
+    "tags": "personajes-secundarios,lía de quazelia",
+    "views": 0,
+    "updated_at": "2026-11-27 08:55:46"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "liadequazelia",
+   "fusionado_en": "lia-quazelia",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 599,
+    "slug": "liadequazelia",
+    "title": "LÍA DE QUAZELIA",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# LÍA DE QUAZELIA\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `lia_quazelia` **Estatus:** Secundaria Quazelia **Origen / vínculo geográfico:** Quazelia Lía de Quazelia; función exacta pendiente. Información insuficiente. No inventar. No confundir con Lía de Aldenbrock/Perrin. Pendiente. No fijada; respetar escenas activas y tandas cuando existan. Necesita diferenciación clara de nombre si ambas siguen activas. - `02_personajes.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/LIA_QUAZELIA__L_a_de_Quazelia.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"LÍA DE QUAZELIA\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/LIA_QUAZELIA__L_a_de_Quazelia.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "rey-lothar",
+   "fusionado_en": "lothar",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 26,
+    "slug": "rey-lothar",
+    "title": "Rey lothar",
+    "subtitle": "Antagonista/figura política Extenia",
+    "category_slug": "personajes-secundarios",
+    "summary": "Rey de Extenia.",
+    "content_markdown": "# REY LOTHAR\n\n**ID de código:** `lothar`  \n**Estatus:** Antagonista/figura política Extenia  \n**Origen / vínculo geográfico:** Extenia  \n\n## Función narrativa\nRey de Extenia.\n\n## Personalidad consolidada\nCanon actual limitado; Thrain afirma que el príncipe Cedric ejerce el poder real.\n\n## Voz y diálogo\nPendiente de consolidación.\n\n## Relaciones clave\nCedric: príncipe. Bram: pasado como herrero real indirectamente.\n\n## Arco / función a largo plazo\nFigura política del arco Extenia.\n\n## Rutina / presencia en mundo\nNo fijada; respetar escenas activas y tandas cuando existan.\n\n## Subtexto y dirección de escena\nNo afirmar incompetencia o marioneta como verdad objetiva sin escena; es opinión de Thrain.\n\n## Archivos de código relacionados\n- `02_personajes.rpy`\n- `18_enemigos_economia.rpy`\n\n## Regla de canon\nSi una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n<!-- BIO-ARCOS-20261127 -->\n\n## Definición registrada\n\n- `02_personajes.rpy:66` — «define lothar = Character(\"Rey Lothar\", color=\"#ef5350\")»\n\n> Fuente: `wiki/verificada/personajes/lothar.md` (ficha derivada del código; no se inventan motivaciones).\n## Síntesis canónica\n\n- **Función narrativa:** Rey de Extenia.\n- **Personalidad consolidada:** Canon actual limitado; Thrain afirma que el príncipe Cedric ejerce el poder real.\n- **Voz y diálogo:** Pendiente de consolidación.\n- **Relaciones clave:** Cedric: príncipe. Bram: pasado como herrero real indirectamente.\n- **Arco:** Figura política del arco Extenia.\n- **Subtexto:** No afirmar incompetencia o marioneta como verdad objetiva sin escena; es opinión de Thrain.\n\n> Fuente: `docs/arte/canon_personajes/LOTHAR__Rey_Lothar.md`.\n",
+    "infobox_json": "{\"title\": \"Rey lothar\", \"subtitle\": \"Antagonista/figura política Extenia\", \"attributes\": [{\"label\": \"Estatus\", \"value\": \"Antagonista/figura política Extenia\"}, {\"label\": \"Origen\", \"value\": \"Extenia\"}, {\"label\": \"Edad\", \"value\": \"Desconocida\"}, {\"label\": \"Afinidad / Don\", \"value\": \"Ninguna / No manifestada\"}, {\"label\": \"Arma / Combate\", \"value\": \"No combate\"}, {\"label\": \"ID en Código\", \"value\": \"lothar\"}, {\"label\": \"Color de Diálogo\", \"value\": \"<span style='color:#ef5350;font-weight:bold;'>#ef5350 ■</span>\"}], \"image\": \"/assets/avatars/lothar1.png\", \"color\": \"#ef5350\"}",
+    "image_path": "/assets/avatars/lothar1.png",
+    "tags": "personajes-secundarios,rey lothar",
+    "views": 0,
+    "updated_at": "2026-11-27 08:55:46"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "reylothar",
+   "fusionado_en": "lothar",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 600,
+    "slug": "reylothar",
+    "title": "REY LOTHAR",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# REY LOTHAR\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `lothar` **Estatus:** Antagonista/figura política Extenia **Origen / vínculo geográfico:** Extenia Rey de Extenia. Canon actual limitado; Thrain afirma que el príncipe Cedric ejerce el poder real. Pendiente de consolidación. Cedric: príncipe. Bram: pasado como herrero real indirectamente. Figura política del arco Extenia. No fijada; respetar escenas activas y tandas cuando existan. No afirmar incompetencia o marioneta como verdad objetiva sin escena; es opinión de Thrain. - `02_personajes.rpy` - `18_enemigos_economia.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/LOTHAR__Rey_Lothar.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"REY LOTHAR\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/LOTHAR__Rey_Lothar.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "leandro",
+   "fusionado_en": "bardo-desmemoriado",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 601,
+    "slug": "leandro",
+    "title": "Leandro",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Bardo desmemoriado cuyo nombre se recupera mediante pistas  Su investigación recorre templo, taberna, biblioteca y monasterio.",
+    "content_markdown": "# Leandro\n\nBardo desmemoriado cuyo nombre se recupera mediante pistas. Su investigación recorre templo, taberna, biblioteca y monasterio. Compartir recursos con Miro no los convierte en la misma persona. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/38_bardo_memoria.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Leandro.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Leandro\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Leandro.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "maeseferro",
+   "fusionado_en": "maese-ferro",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 602,
+    "slug": "maeseferro",
+    "title": "MAESE FERRO",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# MAESE FERRO\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `maese_ferro` **Estatus:** Secundario Puerto Ballenar **Origen / vínculo geográfico:** Puerto Ballenar Barquero/capitán que habilita rutas. Hombre de mar práctico. Precios, rutas, clima y seguridad. Conecta Ballenar, Wyndmere y Rovena. Función de transporte. No fijada; respetar escenas activas y tandas cuando existan. El mundo marítimo se siente real si sabe cuándo NO zarpar. - `02_personajes.rpy` - `40_puerto_ballenar.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/MAESE_FERRO__Maese_Ferro.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"MAESE FERRO\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/MAESE_FERRO__Maese_Ferro.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "nerea",
+   "fusionado_en": "aprendiz-sacerdote",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 603,
+    "slug": "nerea",
+    "title": "Nerea",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Aprendiz del sacerdote: ayuda con registros y enfermos  Reconstruye direcciones de cartas con Celia y Lyanwe y participa en el orfanato.",
+    "content_markdown": "# Nerea\n\nAprendiz del sacerdote: ayuda con registros y enfermos. Reconstruye direcciones de cartas con Celia y Lyanwe y participa en el orfanato. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Nerea.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Nerea\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Nerea.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "oldnessa",
+   "fusionado_en": "old-nessa",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 604,
+    "slug": "oldnessa",
+    "title": "OLD NESSA",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# OLD NESSA\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `old_nessa` **Estatus:** Secundaria Ciudadela **Origen / vínculo geográfico:** Ciudadela Boticaria/alquimista. Profesional, experimentada, orientada a ingredientes y runas. Comercial, pragmática. Kael como cliente; posible red de curanderos. Función de economía y lore de alquimia. No fijada; respetar escenas activas y tandas cuando existan. Diferenciarla de Miranda: más ciudadana/comerciante, menos maternal. - `02_personajes.rpy` - `03_tiempo.rpy` - `30_ciudadela_nodos.rpy` - `31_ciudadela_dialogos.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/OLD_NESSA__Old_Nessa.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"OLD NESSA\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/OLD_NESSA__Old_Nessa.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "la-predicadora",
+   "fusionado_en": "predicadora",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 42,
+    "slug": "la-predicadora",
+    "title": "La predicadora",
+    "subtitle": "Secundaria Puerto Ballenar",
+    "category_slug": "personajes-secundarios",
+    "summary": "Predicadora sobre Dones/religión.",
+    "content_markdown": "# LA PREDICADORA\n\n**ID de código:** `predicadora`  \n**Estatus:** Secundaria Puerto Ballenar  \n**Origen / vínculo geográfico:** Puerto Ballenar  \n\n## Función narrativa\nPredicadora sobre Dones/religión.\n\n## Personalidad consolidada\nConvencida y pública.\n\n## Voz y diálogo\nRetórica; puede simplificar misterios complejos.\n\n## Relaciones clave\nContraste con Ysolda: predica más, trabaja menos directamente.\n\n## Arco / función a largo plazo\nColor religioso y posible conflicto de interpretaciones.\n\n## Rutina / presencia en mundo\nNo fijada; respetar escenas activas y tandas cuando existan.\n\n## Subtexto y dirección de escena\nNo hacerla necesariamente malvada; simplemente segura de su doctrina.\n\n## Archivos de código relacionados\n- `02_personajes.rpy`\n- `40_puerto_ballenar.rpy`\n\n## Regla de canon\nSi una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n\n## Citas y Diálogos Notables\n\n> **«Un Don no es una herramienta cualquiera. Que la gente lo use como si lo fuera no cambia de dónde viene.»**  \n> — *Escena: Dialogo predicadora*\n\n> **«La verdad de los dones.»**  \n> — *Escena: Dialogo predicadora*\n\n> **«Morwena nos guía hacia la evolución.»**  \n> — *Escena: Dialogo predicadora*\n\n> **«El cuerpo humano es una cárcel.»**  \n> — *Escena: Dialogo predicadora*\n\n> **«Nuestra líder. La que vio la verdad.»**  \n> — *Escena: Dialogo predicadora*\n\n> **«Ella romperá el ciclo.»**  \n> — *Escena: Dialogo predicadora*\n\n<!-- BIO-ARCOS-20261127 -->\n\n## Intervenciones registradas\n\n- `40_puerto_ballenar.rpy:138` — «predicadora \"Un Don no es una herramienta cualquiera. Que la gente lo use como si lo fuera no cambia de dónde viene.\"»\n- `40_puerto_ballenar.rpy:141` — «predicadora \"La verdad de los dones.\"»\n- `40_puerto_ballenar.rpy:142` — «predicadora \"Morwena nos guía hacia la evolución.\"»\n\n> Fuente: `wiki/verificada/personajes/predicadora.md` (ficha derivada del código; no se inventan motivaciones).\n## Intervenciones registradas\n\n- `40_puerto_ballenar.rpy:138` — «predicadora \"Un Don no es una herramienta cualquiera. Que la gente lo use como si lo fuera no cambia de dónde viene.\"»\n- `40_puerto_ballenar.rpy:141` — «predicadora \"La verdad de los dones.\"»\n- `40_puerto_ballenar.rpy:142` — «predicadora \"Morwena nos guía hacia la evolución.\"»\n\n> Fuente: `wiki/verificada/personajes/predicadora.md` (ficha derivada del código; no se inventan motivaciones).\n",
+    "infobox_json": "{\"title\": \"La predicadora\", \"subtitle\": \"Secundaria Puerto Ballenar\", \"attributes\": [{\"label\": \"Estatus\", \"value\": \"Secundaria Puerto Ballenar\"}, {\"label\": \"Origen\", \"value\": \"Puerto Ballenar\"}, {\"label\": \"Edad\", \"value\": \"Desconocida\"}, {\"label\": \"Afinidad / Don\", \"value\": \"Ninguna / No manifestada\"}, {\"label\": \"Arma / Combate\", \"value\": \"No combate\"}, {\"label\": \"ID en Código\", \"value\": \"predicadora\"}, {\"label\": \"Color de Diálogo\", \"value\": \"<span style='color:#ef9a9a;font-weight:bold;'>#ef9a9a ■</span>\"}], \"image\": \"/assets/avatars/predicadora1.png\", \"color\": \"#ef9a9a\"}",
+    "image_path": "/assets/avatars/predicadora1.png",
+    "tags": "personajes-secundarios,la predicadora",
+    "views": 0,
+    "updated_at": "2026-11-27 08:55:46"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "lapredicadora",
+   "fusionado_en": "predicadora",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 605,
+    "slug": "lapredicadora",
+    "title": "LA PREDICADORA",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# LA PREDICADORA\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `predicadora` **Estatus:** Secundaria Puerto Ballenar **Origen / vínculo geográfico:** Puerto Ballenar Predicadora sobre Dones/religión. Convencida y pública. Retórica; puede simplificar misterios complejos. Contraste con Ysolda: predica más, trabaja menos directamente. Color religioso y posible conflicto de interpretaciones. No fijada; respetar escenas activas y tandas cuando existan. No hacerla necesariamente malvada; simplemente segura de su doctrina. - `02_personajes.rpy` - `40_puerto_ballenar.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/PREDICADORA__La_Predicadora.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"LA PREDICADORA\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/PREDICADORA__La_Predicadora.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "principe-cedric",
+   "fusionado_en": "cedric",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 6,
+    "slug": "principe-cedric",
+    "title": "Príncipe cedric",
+    "subtitle": "Figura política Extenia",
+    "category_slug": "personajes-secundarios",
+    "summary": "Príncipe; poder efectivo según Thrain.",
+    "content_markdown": "# PRÍNCIPE CEDRIC\n\n**ID de código:** `cedric`  \n**Estatus:** Figura política Extenia  \n**Origen / vínculo geográfico:** Extenia  \n\n## Función narrativa\nPríncipe; poder efectivo según Thrain.\n\n## Personalidad consolidada\nCanon actual insuficiente para voz definitiva.\n\n## Voz y diálogo\nPendiente.\n\n## Relaciones clave\nLothar: rey/padre o vínculo real a confirmar.\n\n## Arco / función a largo plazo\nExtenia.\n\n## Rutina / presencia en mundo\nNo fijada; respetar escenas activas y tandas cuando existan.\n\n## Subtexto y dirección de escena\nEvitar rellenar motivaciones sin fuente.\n\n## Archivos de código relacionados\n- `02_personajes.rpy`\n\n## Regla de canon\nSi una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n\n## Citas y Diálogos Notables\n\n> **«Bajen la voz. Si quisiera dejarlos aquí, no habría traído la llave.»**  \n> — *Escena: Campana cedric libera*\n\n> **«Que salgan con información. Ese científico ya decide quién puede hablar con el rey.»**  \n> — *Escena: Campana cedric libera*\n\n> **«El laboratorio está al oeste. No se queden aquí esperando otra invitación.»**  \n> — *Escena: Campana cedric armas*\n\n> **«Buscan a una sanadora. He visto llegar un contenedor al laboratorio.»**  \n> — *Escena: Campana cedric armas*\n\n> **«No. Pero él ordenó que nadie lo abriera.»**  \n> — *Escena: Campana cedric armas*\n\n> **«Úsenlas. Si quieren averiguar algo, tendrán que seguir caminando.»**  \n> — *Escena: Campana cedric armas*\n\n<!-- BIO-ARCOS-20261127 -->\n\n## Intervenciones registradas\n\n- `66_campana_historia.rpy:395` — «cedric \"Bajen la voz. Si quisiera dejarlos aquí, no habría traído la llave.\"»\n- `66_campana_historia.rpy:397` — «cedric \"Que salgan con información. Ese científico ya decide quién puede hablar con el rey.\"»\n- `66_campana_historia.rpy:410` — «cedric \"El laboratorio está al oeste. No se queden aquí esperando otra invitación.\"»\n\n> Fuente: `wiki/verificada/personajes/cedric.md` (ficha derivada del código; no se inventan motivaciones).\n## Intervenciones registradas\n\n- `66_campana_historia.rpy:395` — «cedric \"Bajen la voz. Si quisiera dejarlos aquí, no habría traído la llave.\"»\n- `66_campana_historia.rpy:397` — «cedric \"Que salgan con información. Ese científico ya decide quién puede hablar con el rey.\"»\n- `66_campana_historia.rpy:410` — «cedric \"El laboratorio está al oeste. No se queden aquí esperando otra invitación.\"»\n\n> Fuente: `wiki/verificada/personajes/cedric.md` (ficha derivada del código; no se inventan motivaciones).\n",
+    "infobox_json": "{\"title\": \"Príncipe cedric\", \"subtitle\": \"Figura política Extenia\", \"attributes\": [{\"label\": \"Estatus\", \"value\": \"Figura política Extenia\"}, {\"label\": \"Origen\", \"value\": \"Extenia\"}, {\"label\": \"Edad\", \"value\": \"Desconocida\"}, {\"label\": \"Afinidad / Don\", \"value\": \"Ninguna / No manifestada\"}, {\"label\": \"Arma / Combate\", \"value\": \"No combate\"}, {\"label\": \"ID en Código\", \"value\": \"cedric\"}, {\"label\": \"Color de Diálogo\", \"value\": \"<span style='color:#ab47bc;font-weight:bold;'>#ab47bc ■</span>\"}], \"image\": \"/assets/avatars/cedric1.png\", \"color\": \"#ffffff\"}",
+    "image_path": "/assets/avatars/cedric1.png",
+    "tags": "personajes-secundarios,príncipe cedric",
+    "views": 0,
+    "updated_at": "2026-11-27 08:55:46"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "principecedric",
+   "fusionado_en": "cedric",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 596,
+    "slug": "principecedric",
+    "title": "PRÍNCIPE CEDRIC",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# PRÍNCIPE CEDRIC\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `cedric` **Estatus:** Figura política Extenia **Origen / vínculo geográfico:** Extenia Príncipe; poder efectivo según Thrain. Canon actual insuficiente para voz definitiva. Pendiente. Lothar: rey/padre o vínculo real a confirmar. Extenia. No fijada; respetar escenas activas y tandas cuando existan. Evitar rellenar motivaciones sin fuente. - `02_personajes.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/CEDRIC__Pr_ncipe_Cedric.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"PRÍNCIPE CEDRIC\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/CEDRIC__Pr_ncipe_Cedric.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "rebeca",
+   "fusionado_en": "viuda-marina",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 607,
+    "slug": "rebeca",
+    "title": "Rebeca",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Viuda vinculada al muelle  El encargo reúne flores del mirador y una despedida en el mar.",
+    "content_markdown": "# Rebeca\n\nViuda vinculada al muelle. El encargo reúne flores del mirador y una despedida en el mar. Su diálogo también admite compañía cotidiana. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Rebeca.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Rebeca\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Rebeca.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "ren",
+   "fusionado_en": "fugitivo-ren",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 608,
+    "slug": "ren",
+    "title": "Ren",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Fugitivo del arco del Coliseo; aparece inicialmente bajo la identidad de Viajera  Actualización del autor aplicada el 12 octubre: su tentativa de robo lo lleva al sótano del monasterio, donde ve a un dirigente torturando a un ladrón detenid.",
+    "content_markdown": "# Ren\n\nFugitivo del arco del Coliseo; aparece inicialmente bajo la identidad de Viajera. Actualización del autor aplicada el 12 octubre: su tentativa de robo lo lleva al sótano del monasterio, donde ve a un dirigente torturando a un ladrón detenido. Ren no conoce la banda ni pertenece a ella. Se conserva escolta, denuncia, recompensa y retirada de las falsas acusaciones; se sustituye el testimonio antiguo sobre experimentos para conectar la nueva historia de la cabaña. Confirmar continuidad y ampliar solo con decisiones del autor. La cabaña se abre después de cerrar la misión de Ren; la nueva liberación del detenido avanza por NPC y planes de compañeros. [Entrega jugable](../../ladrones_jugables_20261012/ENTREGA.txt).\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/37_coliseo_fugitivo.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Ren.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Ren\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Ren.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "ruk",
+   "fusionado_en": "cargador-orco",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 609,
+    "slug": "ruk",
+    "title": "Ruk",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Cargador orco del muelle, con turnos determinados por la llegada de barcos  Reconoce las consecuencias del encargo contra goblins.",
+    "content_markdown": "# Ruk\n\nCargador orco del muelle, con turnos determinados por la llegada de barcos. Reconoce las consecuencias del encargo contra goblins. El autor pide ropa civilizada y apariencia más humana; el monstruo marino reutilizado debe tener otra identidad. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Ruk.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Ruk\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Ruk.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "sacerdotedeltemplodeciudadela",
+   "fusionado_en": "sacerdote-del-templo-de-ciudadela",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 610,
+    "slug": "sacerdotedeltemplodeciudadela",
+    "title": "SACERDOTE DEL TEMPLO DE CIUDADELA",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# SACERDOTE DEL TEMPLO DE CIUDADELA\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `sacerdote_ciudadela` **Estatus:** Secundario ambiental **Ubicación:** Templo de Ciudadela Contraste con Ysolda. Representa la parte institucional y clasista del templo: prioriza recursos, posición y procedimiento por encima de la emergencia humana de los refugiados. No debe ser un villano caricaturesco. Es rígido, clasista y burocrático; cree que está defendiendo el orden correcto del templo. Formal, contenida, habla de “recursos”, “procedimientos” y “dependencia”. Cuando Ysolda lo reprende, no grita ni se rebela: su posición y fama pesan lo suficiente para que tenga que aceptar el boche. Ysolda tiene autoridad moral y reputación. Él puede discrepar, pero cuando ella lo enfrenta delante de los refugiados termina obedeciendo. La escena existe para mostrar quién es Ysolda sin que ella tenga que declarar que es compasiva.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/SACERDOTE_CIUDADELA__Sacerdote_del_Templo.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"SACERDOTE DEL TEMPLO DE CIUDADELA\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/SACERDOTE_CIUDADELA__Sacerdote_del_Templo.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "sargentokael",
+   "fusionado_en": "sargento-kael",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 611,
+    "slug": "sargentokael",
+    "title": "SARGENTO KAEL",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# SARGENTO KAEL\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `sargento_kael` **Estatus:** Secundario Extenia **Origen / vínculo geográfico:** Extenia Sargento; homónimo del protagonista. Canon actual insuficiente. Pendiente. Pendiente. Pendiente. No fijada; respetar escenas activas y tandas cuando existan. Evitar confusión con Kael protagonista; considerar renombrar si no es intencional. - `02_personajes.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/SARGENTO_KAEL__Sargento_Kael.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"SARGENTO KAEL\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/SARGENTO_KAEL__Sargento_Kael.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "lord-varin",
+   "fusionado_en": "varin",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 54,
+    "slug": "lord-varin",
+    "title": "Lord varin",
+    "subtitle": "Secundario Extenia",
+    "category_slug": "personajes-secundarios",
+    "summary": "Lord de Extenia.",
+    "content_markdown": "# LORD VARIN\n\n**ID de código:** `varin`  \n**Estatus:** Secundario Extenia  \n**Origen / vínculo geográfico:** Extenia  \n\n## Función narrativa\nLord de Extenia.\n\n## Personalidad consolidada\nCanon actual insuficiente en código activo.\n\n## Voz y diálogo\nNo fijar aún.\n\n## Relaciones clave\nNo consolidado.\n\n## Arco / función a largo plazo\nPendiente.\n\n## Rutina / presencia en mundo\nNo fijada; respetar escenas activas y tandas cuando existan.\n\n## Subtexto y dirección de escena\nNo inventar por el título.\n\n## Archivos de código relacionados\n- `02_personajes.rpy`\n\n## Regla de canon\nSi una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n<!-- BIO-ARCOS-20261127 -->\n\n## Definición registrada\n\n- `02_personajes.rpy:64` — «define varin = Character(\"Lord Varin\", color=\"#ce93d8\")»\n\n> Fuente: `wiki/verificada/personajes/varin.md` (ficha derivada del código; no se inventan motivaciones).\n## Síntesis canónica\n\n- **Función narrativa:** Lord de Extenia.\n- **Personalidad consolidada:** Canon actual insuficiente en código activo.\n- **Voz y diálogo:** No fijar aún.\n- **Relaciones clave:** No consolidado.\n- **Arco:** Pendiente.\n- **Subtexto:** No inventar por el título.\n\n> Fuente: `docs/arte/canon_personajes/VARIN__Lord_Varin.md`.\n",
+    "infobox_json": "{\"title\": \"Lord varin\", \"subtitle\": \"Secundario Extenia\", \"attributes\": [{\"label\": \"Estatus\", \"value\": \"Secundario Extenia\"}, {\"label\": \"Origen\", \"value\": \"Extenia\"}, {\"label\": \"Edad\", \"value\": \"Desconocida\"}, {\"label\": \"Afinidad / Don\", \"value\": \"Ninguna / No manifestada\"}, {\"label\": \"Arma / Combate\", \"value\": \"No combate\"}, {\"label\": \"ID en Código\", \"value\": \"varin\"}, {\"label\": \"Color de Diálogo\", \"value\": \"<span style='color:#ce93d8;font-weight:bold;'>#ce93d8 ■</span>\"}], \"image\": \"/assets/avatars/varin1.png\", \"color\": \"#ce93d8\"}",
+    "image_path": "/assets/avatars/varin1.png",
+    "tags": "personajes-secundarios,lord varin",
+    "views": 0,
+    "updated_at": "2026-11-27 08:55:46"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "lordvarin",
+   "fusionado_en": "varin",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 613,
+    "slug": "lordvarin",
+    "title": "LORD VARIN",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Ficha preexistente, conservada íntegra  **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.",
+    "content_markdown": "# LORD VARIN\n\nFicha preexistente, conservada íntegra. **DOCUMENTADO EN JH, no ratificado automáticamente por Gerardo en esta revisión.** No completar vacíos como hechos. **ID de código:** `varin` **Estatus:** Secundario Extenia **Origen / vínculo geográfico:** Extenia Lord de Extenia. Canon actual insuficiente en código activo. No fijar aún. No consolidado. Pendiente. No fijada; respetar escenas activas y tandas cuando existan. No inventar por el título. - `02_personajes.rpy` Si una futura fuente contradice esta ficha, no sustituirla automáticamente. Marcar la contradicción y decidirla antes de cambiar diálogo, arco o diseño.\n\n## Estado de verificación\n\n- **Estado:** Síntesis de trabajo; cada afirmación indica su autoridad.\n- **Código original:** no declarada en la ficha\n- **Ficha de origen:** `docs/wiki_lore/personajes/VARIN__Lord_Varin.md`\n\n## Pendiente\n\nSin nota adicional en la ficha de origen.\n",
+    "infobox_json": "{\"title\": \"LORD VARIN\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"Síntesis de trabajo; cada afirmación indica su autoridad.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/VARIN__Lord_Varin.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "slug": "silvan",
+   "fusionado_en": "mercader-escolta",
+   "motivo": "duplicado de personaje; consolidado sin pérdida de contenido",
+   "fila": {
+    "id": 612,
+    "slug": "silvan",
+    "title": "Silvan",
+    "subtitle": "Personaje documentado · no ratificado automáticamente",
+    "category_slug": "personajes-secundarios",
+    "summary": "Comerciante del distrito artesanal  Tiene una escolta y un encargo para recuperar su anillo de bodas consultando a Nessa, Thrain y Marta.",
+    "content_markdown": "# Silvan\n\nComerciante del distrito artesanal. Tiene una escolta y un encargo para recuperar su anillo de bodas consultando a Nessa, Thrain y Marta. Confirmar continuidad y ampliar solo con decisiones del autor.\n\n## Estado de verificación\n\n- **Estado:** documentado en el proyecto; no ratificado automáticamente por el autor.\n- **Código original:** `/home/gerardo/Desktop/btm/jh/game/36_ciudadela_vidas_y_misiones.rpy`\n- **Ficha de origen:** `docs/wiki_lore/personajes/Silvan.md`\n\n## Pendiente\n\nConfirmar continuidad y ampliar solo con decisiones del autor.\n",
+    "infobox_json": "{\"title\": \"Silvan\", \"subtitle\": \"Personaje documentado · no ratificado automáticamente\", \"color\": \"#64748b\", \"attributes\": [{\"label\": \"Estado\", \"value\": \"documentado en el proyecto; no ratificado automáticamente por el autor.\"}, {\"label\": \"Fuente\", \"value\": \"docs/wiki_lore/personajes/Silvan.md\"}]}",
+    "image_path": null,
+    "tags": "personaje,lore,documentado",
+    "views": 0,
+    "updated_at": "2026-11-27 09:11:44"
+   }
   }
  ],
  "fusiones": []

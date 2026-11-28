@@ -1,0 +1,5 @@
+# Copias de seguridad locales de la base: se conservan en disco, no viajan al repositorio.
+data/backups/
+server.log
+__pycache__/
+*.pyc
