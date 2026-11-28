@@ -9,7 +9,7 @@ Los artículos que ya son largos (>= 500) no son tocados.
 
 import sqlite3, json, os
 
-DB = '/home/gerardo/Desktop/braviestale-wiki/data/braviestale_wiki.db'
+DB = 'data/braviestale_wiki.db'
 
 def slugify(title):
     # simple slug from title (title case Spanish, removed accents)

@@ -15,9 +15,9 @@ import json
 import shutil
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "./braviestale-wiki"
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
-SCRATCH = "/home/gerardo/.hermes/cache/scratch"
+SCRATCH = "scratch"
 NOTA = ("## Nota de procedencia\n\n"
         "> Esta ilustración fue **generada por IA** para completar la ficha; "
         "no pertenece al arte canónico del juego.\n")

@@ -18,9 +18,9 @@ import json
 import shutil
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "."
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
-JH = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh"
+JH = "repositorio-btm/jh"
 
 DIRS_ENEMY = [os.path.join(JH, "game/images/enemigos") + s
               for s in ["", "/catalogo120", "/historias"]]

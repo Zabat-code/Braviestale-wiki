@@ -14,7 +14,7 @@ Datos extraídos de:
 import sqlite3, json, re, sys
 from pathlib import Path
 
-DB_PATH = Path("/home/gerardo/Desktop/braviestale-wiki/data/braviestale_wiki.db")
+DB_PATH = Path("data/braviestale_wiki.db")
 
 # ── Personaje → (don, familia_arma) ──────────────────────────────────────────
 ARMAS_PERSONAJE = {

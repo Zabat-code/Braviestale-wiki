@@ -11,7 +11,7 @@ Salida:  scratch/prompts_imgs.json con {slug, archivo_sugerido, prompt}
 import json
 import os
 
-SCRATCH = "/home/gerardo/.hermes/cache/scratch"
+SCRATCH = "scratch"
 
 BASE_ENEMIGO = (
     "Bestiary creature illustration for a fantasy RPG, anime watercolor storybook style: "

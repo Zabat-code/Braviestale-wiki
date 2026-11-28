@@ -26,13 +26,13 @@ import re
 import shutil
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "."
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
 BACKUP_DIR = os.path.join(BASE_DIR, "data", "backups")
 BACKUP = os.path.join(BACKUP_DIR, "braviestale_wiki.db.pre-fichas-20261125")
 
-CANON = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/docs/arte/canon_personajes"
-PROGRESION = "/home/gerardo/Desktop/btm/jh/game/data/progresion_ff4_jh.json"
+CANON = "repositorio-btm/jh/docs/arte/canon_personajes"
+PROGRESION = "jh/game/data/progresion_ff4_jh.json"
 
 # (slug del artículo, ficha canónica, perfil en curvas o None)
 PERSONAJES = [

@@ -4,11 +4,11 @@ import json
 import sqlite3
 import shutil
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "./braviestale-wiki"
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
 AVATARS_DIR = os.path.join(BASE_DIR, "public", "assets", "avatars")
 
-BRAVIESTALE_ROOT = "/media/gerardo/1C02208A02206ACA2/Braviestale"
+BRAVIESTALE_ROOT = "proyecto-Braviestale"
 CANON_DIR = os.path.join(BRAVIESTALE_ROOT, "01-proyecto", "btm-completo", "jh", "docs", "arte", "canon_personajes")
 LORE_FILE = os.path.join(BRAVIESTALE_ROOT, "jh_worldbuilding_lore_enemigos.md")
 REGIONS_FILE = os.path.join(BRAVIESTALE_ROOT, "01-proyecto", "btm-completo", "jh", "docs", "arte", "BRAVIESTALE_IDENTIDAD_VISUAL_REGIONAL_v1.md")
@@ -122,7 +122,7 @@ def find_avatar(char_id, char_name):
                 return f"/assets/avatars/{f}"
 
     # 3. Check desktop artisans
-    desktop = "/home/gerardo/Desktop"
+    desktop = "."
     if "artisan" in name_clean or "artesana" in name_clean:
         art_src = os.path.join(desktop, "artisan_red_1.png")
         if os.path.exists(art_src):

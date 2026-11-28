@@ -11,9 +11,9 @@ import os
 import json
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "."
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
-JH = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh"
+JH = "repositorio-btm/jh"
 JSON_POSTDEMO = os.path.join(JH, "game", "data", "enemigos_postdemo.json")
 CATEGORY = "bestiario-enemigos"
 
