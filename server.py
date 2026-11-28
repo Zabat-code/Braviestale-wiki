@@ -6,7 +6,10 @@ Zero-dependency Python HTTP Server & REST API with SQLite
 
 import os
 import sys
+import re
 import json
+import zlib
+import unicodedata
 import sqlite3
 import mimetypes
 from urllib.parse import urlparse, parse_qs, unquote
@@ -26,6 +29,29 @@ def get_db():
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
     return con
+
+
+def _norm_biblia(s):
+    return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower()
+
+
+def _biblia_snippet(blob, query):
+    """Recorta el texto alrededor del primer término buscado."""
+    text = zlib.decompress(blob).decode("utf-8", "replace")
+    words = [_norm_biblia(w) for w in re.findall(r"\w+", query, re.UNICODE) if len(w) > 2]
+    flat = _norm_biblia(text)
+    pos = min((flat.find(w) for w in words if flat.find(w) >= 0), default=-1)
+    if pos < 0:
+        return text[:220]
+    start = max(0, pos - 70)
+    end = min(len(text), start + 220)
+    return ("…" if start else "") + text[start:end].replace("\n", " ") + ("…" if end < len(text) else "")
+
+
+def _biblia_fts_query(q):
+    words = re.findall(r"\w+", q, re.UNICODE)
+    return " AND ".join(f"{w}*" for w in words[:8])
+
 
 class WikiHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
@@ -125,6 +151,73 @@ class WikiHandler(SimpleHTTPRequestHandler):
                     self.send_json(data)
                 else:
                     self.send_error(404, "Article not found")
+
+            elif path == "/api/biblia/stats":
+                total = cur.execute("SELECT COUNT(*) FROM bible_items").fetchone()[0]
+                sources = cur.execute("SELECT COUNT(*) FROM bible_sources").fetchone()[0]
+                by_status = [dict(r) for r in cur.execute(
+                    "SELECT status, COUNT(*) AS n FROM bible_items GROUP BY status ORDER BY n DESC"
+                )]
+                by_authority = [dict(r) for r in cur.execute(
+                    "SELECT authority, COUNT(*) AS n FROM bible_items GROUP BY authority ORDER BY n DESC"
+                )]
+                meta = {r["key"]: r["value"] for r in cur.execute("SELECT key, value FROM bible_meta")}
+                self.send_json({
+                    "items": total, "sources": sources,
+                    "by_status": by_status, "by_authority": by_authority, "meta": meta,
+                })
+
+            elif path == "/api/biblia/search":
+                q = query.get("q", [""])[0].strip()
+                if not q:
+                    self.send_json([])
+                    return
+                limit = min(int(query.get("limit", [12])[0]), 50)
+                status = query.get("status", [None])[0]
+                fts_query = _biblia_fts_query(q)
+                if not fts_query:
+                    self.send_json([])
+                    return
+                con.create_function("biblia_snippet", 2, _biblia_snippet)
+                sql = """
+                    SELECT b.id, b.title, b.kind, b.status, b.authority,
+                           b.content_hash, s.source_uri,
+                           biblia_snippet(b.content_zlib, ?) AS snippet
+                    FROM bible_fts
+                    JOIN bible_items b ON b.id = bible_fts.rowid
+                    JOIN bible_sources s ON s.item_id = b.id
+                    WHERE bible_fts MATCH ?
+                """
+                params = [q, fts_query]
+                if status:
+                    sql += " AND b.status = ?"
+                    params.append(status.upper())
+                sql += " ORDER BY rank LIMIT ?"
+                params.append(limit * 4)
+                seen = set()
+                results = []
+                for r in cur.execute(sql, params):
+                    if r["id"] in seen:
+                        continue
+                    seen.add(r["id"])
+                    results.append(dict(r))
+                    if len(results) >= limit:
+                        break
+                self.send_json(results)
+
+            elif path == "/api/biblia/item":
+                item_id = int(query.get("id", [0])[0])
+                row = cur.execute("SELECT * FROM bible_items WHERE id = ?", (item_id,)).fetchone()
+                if not row:
+                    self.send_error(404, "Item de la biblia no encontrado")
+                    return
+                data = dict(row)
+                data["content"] = zlib.decompress(row["content_zlib"]).decode("utf-8", "replace")
+                data.pop("content_zlib", None)
+                data["sources"] = [r[0] for r in cur.execute(
+                    "SELECT source_uri FROM bible_sources WHERE item_id = ? ORDER BY source_uri", (item_id,)
+                )]
+                self.send_json(data)
 
             elif path == "/api/search":
                 q = query.get("q", [""])[0].strip()

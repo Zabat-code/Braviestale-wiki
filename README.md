@@ -225,3 +225,30 @@ Si estás retomando este trabajo:
    - **Grafo visual de relaciones:** El índice `relaciones-entre-personajes` ya es parseable; un grafo D3/vis.js sobre esas tablas sería el siguiente paso.
    - **Sistema de Combate e Ítems:** Ya cubierto por `add_game_enemies.py` (botín, jobs, afinidades); faltaría un índice de objetos de `game/data/enemigos.json → items`.
    - **Modo sin internet:** Tailwind, Lucide y Marked se cargan hoy desde CDN; vendorizarlos en `public/vendor/` dejaría la wiki totalmente funcional sin red. El HTML generado se sanea con una lista blanca antes de insertarse.
+
+## 📚 Biblia única (consolidación y publicación)
+
+La biblia es un conjunto de tablas `bible_*` dentro de `data/braviestale_wiki.db`. No sustituye a los 432 artículos: indexa también el lore de JH, `AGENTS.md`, el código del juego, los archivos verificados, `story.sqlite`, el índice histórico de Hermes, los borradores de sesión y las referencias de skills. No introduce canon nuevo: conserva el estado de cada fuente (`CONFIRMADO`, `DOCUMENTADO`, `HISTÓRICO`, `PROPUESTA`, `PENDIENTE`, `NO CANON`) y su procedencia como URI relativa. Antes de guardar, se redactan rutas locales, correos y credenciales; el contenido se guarda comprimido y el índice FTS permite una sola búsqueda.
+
+**Ingesta.** Las rutas de entrada no están escritas en el código; se pasan por entorno:
+
+```bash
+BRAVIESTALE_ROOT="/ruta/al/arbol/maestro" \
+BRAVIESTALE_SESIONES="/ruta/a/borradores/publicos" \
+BRAVIESTALE_SKILLS="/ruta/a/referencias/skills" \
+python3 scripts/biblia.py ingest
+```
+
+Cualquiera de las tres variables puede omitirse; solo se indexan las fuentes disponibles. La ingesta reconstruye las tablas, fusiona duplicados por hash y hace `VACUUM` al terminar.
+
+**Consulta:**
+
+```bash
+python3 scripts/biblia.py stats
+python3 scripts/biblia.py search "deidad de la luz" --status CONFIRMADO
+python3 scripts/biblia.py get 2
+```
+
+En la interfaz, la pestaña **Biblia** (`#/biblia`) ofrece la misma búsqueda con filtro de estado. La API expone `/api/biblia/stats`, `/api/biblia/search?q=…&status=…` y `/api/biblia/item?id=…`. Las lecturas de la biblia no incrementan el contador `views` de los artículos.
+
+**Publicación.** `python3 scripts/biblia.py export --out data/biblia-publica.sqlite` genera una copia íntegra y sanitizada; aborta si detecta datos privados. El archivo está ignorado por Git: publícase como artefacto o descarga, no como archivo versionado. Tras cualquier cambio, vuelve a ejecutarse el escáner de secretos antes de `git push`.

@@ -9,8 +9,9 @@
 
 - Proyecto: wiki local estilo Fandom para el juego **Braviestale** (`btm/jh`).
 - Ruta: `.`
-- Base: `data/braviestale_wiki.db` (SQLite + FTS5) · **430 artículos**, 7 categorías (2026-11-27).
+- Base: `data/braviestale_wiki.db` (SQLite + FTS5) · **432 artículos**, 7 categorías, más las tablas `bible_*` de la biblia única (2026-11-28).
 - Levantar: `./start.sh` o `python3 server.py` → `http://localhost:8080`.
+- Biblia única: `scripts/biblia.py` (ingesta, búsqueda, exportación) y la ruta `#/biblia`. Ver §README «Biblia única».
 - Fuente canónica del juego (solo **lectura**): `repositorio-btm/jh`
 - Historial detallado de la expansión: `~/.hermes/documentacion/braviestale-wiki/EXPANSION-20261124.md`
 - Convención: **no inventar canon**. Todo dato nuevo debe venir de un archivo del juego
@@ -22,8 +23,9 @@
 
 ```
 braviestale-wiki/
-├── data/braviestale_wiki.db        # SQLite: categories, articles, articles_fts (FTS5)
+├── data/braviestale_wiki.db        # SQLite: articles + articles_fts + bible_items/sources/fts
 ├── data/borrados-manifiesto.json   # filas eliminadas (recuperables)
+├── data/biblia-publica.sqlite      # exportación generada, ignorada por Git
 ├── public/                         # frontend (Tailwind + Lucide + Marked.js)
 │   ├── index.html  js/app.js  css/wiki.css
 │   └── assets/avatars/{personajes,enemies}/   # retratos y sprites (.webp/.png)
@@ -36,7 +38,8 @@ braviestale-wiki/
 
 ### API
 `GET /api/stats` · `GET /api/categories` · `GET /api/articles?category=&limit=` ·
-`GET /api/articles/{slug}` · `GET /api/search?q=` · `POST /api/articles`
+`GET /api/articles/{slug}` · `GET /api/search?q=` · `POST /api/articles` ·
+`GET /api/biblia/stats` · `GET /api/biblia/search?q=&status=` · `GET /api/biblia/item?id=`
 
 Rutas front: `#/` , `#/wiki/<slug>` , `#/category/<slug>` , `#/indice`.
 
