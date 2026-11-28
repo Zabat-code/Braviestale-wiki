@@ -2,7 +2,7 @@
 """Corrige capitalizacion, tildes y titulos duplicados en las fichas de enemigos."""
 import sqlite3, json
 
-DB = "/home/gerardo/Desktop/braviestale-wiki/data/braviestale_wiki.db"
+DB = "data/braviestale_wiki.db"
 
 TILDES = {"ladron": "Ladrón", "guerrero": "Guerrero", "berserker": "Berserker",
           "arquero": "Arquero", "mago": "Mago", "curandero": "Curandero",

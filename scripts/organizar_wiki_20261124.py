@@ -23,13 +23,13 @@ import shutil
 import sqlite3
 from datetime import datetime
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "./braviestale-wiki"
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
 BACKUP_DIR = os.path.join(BASE_DIR, "data", "backups")
 
 # Fuente vigente del juego (copia principal de trabajo); la externa queda como respaldo.
-JH = "/home/gerardo/Desktop/btm/jh"
-JH_EXTERNO = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh"
+JH = "jh"
+JH_EXTERNO = "proyecto-Braviestale/01-proyecto/btm-completo/jh"
 
 
 def ruta_jh(rel):

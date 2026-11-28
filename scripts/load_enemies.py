@@ -9,8 +9,8 @@ import sqlite3
 import os
 import re
 
-DB_PATH = "/home/gerardo/Desktop/braviestale-wiki/data/braviestale_wiki.db"
-SPRITES_DIR = "/home/gerardo/Desktop/braviestale-wiki/public/assets/avatars/enemies/"
+DB_PATH = "data/braviestale_wiki.db"
+SPRITES_DIR = "public/assets/avatars/enemies/"
 
 # ─── Datos de flavor / lore (13_bestiario.rpy) ───────────────────────────────
 BESTIARIO_FLAVOR = {
@@ -314,7 +314,7 @@ def slug_from_name(nombre):
 
 def main():
     # Cargar enemigos.json
-    json_path = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/game/data/enemigos.json"
+    json_path = "repositorio-btm/jh/game/data/enemigos.json"
     with open(json_path, encoding="utf-8") as f:
         catalogo = json.load(f)
 

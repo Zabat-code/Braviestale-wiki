@@ -4,7 +4,7 @@
 import json
 import os
 
-SCRATCH = "/home/gerardo/.hermes/cache/scratch"
+SCRATCH = "scratch"
 prompts = json.load(open(os.path.join(SCRATCH, "prompts_imgs.json"), encoding="utf-8"))
 
 # la arpia ya fue generada en la prueba
@@ -18,7 +18,7 @@ json.dump(lista, open(os.path.join(SCRATCH, "lote_actual.json"), "w", encoding="
 
 JS = r"""
 const LOT = __LISTA__;
-const OUT = "/home/gerardo/.hermes/cache/scratch/generadas";
+const OUT = "scratch/generadas";
 const fs = require("fs");
 if (!fs.existsSync(OUT)) fs.mkdirSync(OUT, { recursive: true });
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -104,7 +104,7 @@ async function generarUno(item, idx) {
     } catch (e) {
       log(i+1, LOT[i].slug, "ERROR", String(e).slice(0,200));
     }
-    fs.writeFileSync("/home/gerardo/.hermes/cache/scratch/progreso_gen.json",
+    fs.writeFileSync("scratch/progreso_gen.json",
       JSON.stringify(progreso, null, 1));
     await sleep(3000);
   }

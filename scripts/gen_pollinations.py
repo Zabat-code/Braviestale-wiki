@@ -8,7 +8,7 @@ listas para la wiki: sin marca de agua y con fondo transparente.
 - Post-proceso PIL/numpy: recorte de bordes, clave de color blanco -> alfa,
   recorte al contenido.
 
-Salida: /home/gerardo/.hermes/cache/scratch/generadas/<slug>.png
+Salida: scratch/generadas/<slug>.png
 """
 
 import os
@@ -21,7 +21,7 @@ import subprocess
 import numpy as np
 from PIL import Image
 
-SCRATCH = "/home/gerardo/.hermes/cache/scratch"
+SCRATCH = "scratch"
 OUT = os.path.join(SCRATCH, "generadas")
 URL_BASE = "https://image.pollinations.ai/prompt/"
 

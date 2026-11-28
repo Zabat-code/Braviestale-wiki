@@ -10,12 +10,12 @@ Solo adopta el resultado si la transparencia total no empeora.
 import os
 import sys
 
-sys.path.insert(0, "/home/gerardo/Desktop/braviestale-wiki/scripts")
+sys.path.insert(0, "./braviestale-wiki/scripts")
 import numpy as np
 from PIL import Image
 import postproceso_imagenes as PP
 
-OUT = "/home/gerardo/.hermes/cache/scratch/generadas"
+OUT = "scratch/generadas"
 
 
 def fraccion(ruta):

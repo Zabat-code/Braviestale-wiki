@@ -6,7 +6,7 @@ import sys
 import json
 import time
 
-sys.path.insert(0, "/home/gerardo/Desktop/braviestale-wiki/scripts")
+sys.path.insert(0, "scripts")
 import gen_pollinations as G
 import postproceso_imagenes as PP
 

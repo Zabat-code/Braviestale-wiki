@@ -20,7 +20,7 @@ import os
 import json
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "."
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
 CATEGORY = "lore-mundo"
 

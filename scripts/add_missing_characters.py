@@ -16,10 +16,10 @@ import re
 import json
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "."
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
 VERIFIED_DIR = (
-    "/media/gerardo/1C02208A02206ACA2/Braviestale/07-archivo/versiones/"
+    "proyecto-Braviestale/07-archivo/versiones/"
     "Braviestale-unificado/wiki/verificada/personajes"
 )
 AVATARS_DIR = os.path.join(BASE_DIR, "public", "assets", "avatars")
