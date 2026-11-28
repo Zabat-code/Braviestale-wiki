@@ -24,7 +24,7 @@ import re
 import shutil
 import sqlite3
 
-BASE_DIR = "/home/gerardo/Desktop/braviestale-wiki"
+BASE_DIR = "."
 DB_PATH = os.path.join(BASE_DIR, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(BASE_DIR, "data", "backups",
                       "braviestale_wiki.db.pre-guia-companeros-20261125")

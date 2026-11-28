@@ -21,7 +21,7 @@ import re
 import shutil
 import sqlite3
 
-BASE = "/home/gerardo/Desktop/braviestale-wiki"
+BASE = "."
 DB = os.path.join(BASE, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(BASE, "data", "backups", "braviestale_wiki.db.pre-fusion-wiki-lore-20261127")
 MANIFIESTO = os.path.join(BASE, "data", "borrados-manifiesto.json")

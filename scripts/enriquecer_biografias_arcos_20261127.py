@@ -17,13 +17,13 @@ import re
 import shutil
 import sqlite3
 
-BASE = "/home/gerardo/Desktop/braviestale-wiki"
+BASE = "."
 DB = os.path.join(BASE, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(BASE, "data", "backups", "braviestale_wiki.db.pre-biografias-20261127")
-JHDIR = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh"
+JHDIR = "repositorio-btm/jh"
 POSTDEMO = os.path.join(JHDIR, "game", "data", "historias_postdemo.json")
 CANON = os.path.join(JHDIR, "docs", "arte", "canon_personajes")
-VERIF = "/media/gerardo/1C02208A02206ACA2/Braviestale/07-archivo/versiones/Braviestale-unificado/wiki/verificada/personajes"
+VERIF = "proyecto-Braviestale/07-archivo/versiones/Braviestale-unificado/wiki/verificada/personajes"
 
 MARK = "<!-- BIO-ARCOS-20261127 -->"
 GUSTOS = re.compile(r"\b(quiero|prefiero|me gusta|me encanta|odio|no me gusta|necesito|no soporto)\b", re.I)

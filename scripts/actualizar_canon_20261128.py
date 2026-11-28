@@ -53,7 +53,7 @@ DOCUMENTOS = {
     "docs/wiki_lore/propuestas_20261031/14_ysolda_cantando_refugio.md": "Propuesta (Ysolda cantando en el refugio)",
     "docs/wiki_lore/registro_autoral_20261127_ysolda_sombra.md": "Registro autoral del 27-11-2026 (Ysolda y Sombra)",
     "docs/arcos_autor_20261011/RESOLUCIONES.txt": "Resoluciones de arcos",
-    "/home/gerardo/Desktop/SESION_AUTONOMA_20261127/INVENTARIO_PENDIENTES_CANON.md": "Inventario de pendientes de canon",
+    "SESION_AUTONOMA_20261127/INVENTARIO_PENDIENTES_CANON.md": "Inventario de pendientes de canon",
     "game/02_personajes.rpy": "Definición de personajes",
     "game/03_tiempo.rpy": "Sistema de tiempo",
     "game/17_magia.rpy": "Sistema de magia",

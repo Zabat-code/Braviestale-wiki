@@ -12,10 +12,10 @@ import re
 import shutil
 import sqlite3
 
-BASE = "/home/gerardo/Desktop/braviestale-wiki"
+BASE = "."
 DB = os.path.join(BASE, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(BASE, "data", "backups", "braviestale_wiki.db.pre-wiki-lore-20261127")
-LORE = ("/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/"
+LORE = ("repositorio-btm/jh/"
         "docs/wiki_lore/personajes")
 EXCLUIR = {"README.md", "relaciones.md"}
 # Claves normalizadas de docs/wiki_lore/personajes -> slug canónico de la wiki.

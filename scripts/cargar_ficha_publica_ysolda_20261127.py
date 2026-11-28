@@ -12,7 +12,7 @@ import sqlite3
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(BASE, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(BASE, "data", "backups", "braviestale_wiki.db.bak-20261127-antes-ficha-publica-ysolda")
-MD = "/home/gerardo/Desktop/SESION_AUTONOMA_20261127/WIKI_PUBLICA_YSOLDA.md"
+MD = "SESION_AUTONOMA_20261127/WIKI_PUBLICA_YSOLDA.md"
 SLUG = "ysolda"
 
 
