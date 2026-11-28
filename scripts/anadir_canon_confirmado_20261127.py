@@ -23,7 +23,7 @@ import os
 import shutil
 import sqlite3
 
-BASE = "/home/gerardo/Desktop/braviestale-wiki"
+BASE = "."
 DB = os.path.join(BASE, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(BASE, "data", "backups", "braviestale_wiki.db.pre-canon-confirmado-20261127")
 MARK = "<!-- CANON-CONFIRMADO-20261127 -->"

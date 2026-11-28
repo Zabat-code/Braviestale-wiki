@@ -8,10 +8,10 @@
 ## 0. TL;DR
 
 - Proyecto: wiki local estilo Fandom para el juego **Braviestale** (`btm/jh`).
-- Ruta: `/home/gerardo/Desktop/braviestale-wiki`
+- Ruta: `.`
 - Base: `data/braviestale_wiki.db` (SQLite + FTS5) · **430 artículos**, 7 categorías (2026-11-27).
 - Levantar: `./start.sh` o `python3 server.py` → `http://localhost:8080`.
-- Fuente canónica del juego (solo **lectura**): `/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh`
+- Fuente canónica del juego (solo **lectura**): `repositorio-btm/jh`
 - Historial detallado de la expansión: `~/.hermes/documentacion/braviestale-wiki/EXPANSION-20261124.md`
 - Convención: **no inventar canon**. Todo dato nuevo debe venir de un archivo del juego
   y citarse. Ver §4.
@@ -173,7 +173,7 @@ añadieron 4 fichas citadas: el total bajó de 431 a 425 y luego subió a 430.
 ## 5. Scripts y orden de ejecución
 
 ```bash
-cd /home/gerardo/Desktop/braviestale-wiki/scripts
+cd scripts
 python3 extract_braviestale.py        # SOLO recreación inicial (destruye)
 python3 enrich_characters.py         # citas/colores
 python3 load_regions.py              # regiones y facciones
@@ -218,7 +218,7 @@ Imágenes (post-proceso): `postproceso_imagenes.py` (flood fill + islas), `limpi
   piden login/pago) y ChatGPT para dibujos. La línea de cron quedó **comentada**. No
   reactivar ningún backend sin autorización nueva. La cola `cola_imagenes.txt` (149
   personajes con marcador) sigue en
-  `/home/gerardo/Desktop/Arte_Nuevo_Mira_Kael/`; el orden acordado es personajes →
+  `Arte_Nuevo_Mira_Kael/`; el orden acordado es personajes →
   enemigos → ojos. No instalar nada en `game/`.
 - **Wiki**: seguir en bucle con arcos/gustos/detalles citables, consistencia FTS e
   imágenes ya existentes; sin commit, push ni publicación sin permiso explícito.
@@ -247,7 +247,7 @@ Imágenes (post-proceso): `postproceso_imagenes.py` (flood fill + islas), `limpi
 ## 8. Verificación rápida post-trabajo
 
 ```bash
-cd /home/gerardo/Desktop/braviestale-wiki && python3 - <<'EOF'
+cd . && python3 - <<'EOF'
 import sqlite3, os
 con=sqlite3.connect('data/braviestale_wiki.db'); cur=con.cursor()
 tot=cur.execute("SELECT COUNT(*) FROM articles").fetchone()[0]

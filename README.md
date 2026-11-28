@@ -9,14 +9,14 @@ Enciclopedia interactiva local inspirada en el formato y experiencia de usuario 
 Para iniciar la Wiki en cualquier momento:
 
 ```bash
-cd /home/gerardo/Desktop/braviestale-wiki
+cd .
 ./start.sh
 ```
 
 O bien directamente con Python (sin dependencias externas ni `npm`, usa la librería estándar):
 
 ```bash
-cd /home/gerardo/Desktop/braviestale-wiki
+cd .
 python3 server.py
 ```
 
@@ -34,7 +34,7 @@ En el Escritorio también tienes el acceso directo:
 ## 📂 Estructura del Proyecto
 
 ```text
-/home/gerardo/Desktop/braviestale-wiki/
+
 ├── data/
 │   ├── braviestale_wiki.db          # Base SQLite con 430 artículos y FTS5 (2026-11-27)
 │   └── backups/                     # Respaldos antes de reordenar la base
@@ -140,17 +140,17 @@ Tabla virtual de búsqueda de texto completo con soporte de autocompletado y sni
 Si otra IA o desarrollador necesita sincronizar o extraer más datos del juego:
 
 1. **Fichas Canónicas de Personajes:**
-   `/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/docs/arte/canon_personajes/`
+   `repositorio-btm/jh/docs/arte/canon_personajes/`
    *(50+ documentos `.md` con personalidad, armas, dones, relaciones y subtexto).*
 2. **Wiki Verificada y Citas de Ren'Py:**
-   `/media/gerardo/1C02208A02206ACA2/Braviestale/07-archivo/versiones/Braviestale-unificado/wiki/verificada/personajes/`
+   `wiki-verificada/personajes/`
    *(84 fichas con diálogos textuales del juego y colores hex de cada personaje).*
 3. **Worldbuilding, Bestiario y Mitología:**
-   `/media/gerardo/1C02208A02206ACA2/Braviestale/jh_worldbuilding_lore_enemigos.md`
+   `proyecto-Braviestale/jh_worldbuilding_lore_enemigos.md`
 4. **Identidad Visual y Regional (Heráldica y Banderas):**
-   `/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/docs/arte/BRAVIESTALE_IDENTIDAD_VISUAL_REGIONAL_v1.md`
+   `repositorio-btm/jh/docs/arte/BRAVIESTALE_IDENTIDAD_VISUAL_REGIONAL_v1.md`
 5. **Retratos y Sprites del Juego:**
-   `/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/game/images/gui/retratos_grupo/` y `game/images/sprites/`
+   `repositorio-btm/jh/game/images/gui/retratos_grupo/` y `game/images/sprites/`
 6. **Catálogo real de enemigos (stats, drops, zona):**
    `game/data/enemigos.json` (44) + `game/data/enemigos_postdemo.json` (41, con `arte[*].nota_kael`)
    + `game/13_bestiario.rpy` (`BESTIARIO_FLAVOR`, `ZONA_BESTIARIO`, `JOB_BESTIARIO`, `AFIN_BESTIARIO`)
@@ -161,7 +161,7 @@ Si otra IA o desarrollador necesita sincronizar o extraer más datos del juego:
    `game/70_postgame_veltes.rpy` (Quazelia/búnker Veltes), `game/84_encargos_enanos_cueva.rpy` (mina),
    `game/60_secta_morwena.rpy` (Karmilla/Morwena/Forastero), `docs/ajustes_objetos_dones_20261013/CAMBIOS.md`.
 10. **Dataweb de Hermes (Referencia de Dominios):**
-   `/home/gerardo/.hermes/data/dataweb.db`
+   `~/.hermes/data/dataweb.db`
 
 ---
 
@@ -172,7 +172,7 @@ Si otra IA o desarrollador necesita sincronizar o extraer más datos del juego:
 
 Si estás retomando este trabajo:
 1. **Verificar estado:** Comprueba el número de artículos ejecutando `python3 -c "import sqlite3; con=sqlite3.connect('data/braviestale_wiki.db'); print(con.execute('SELECT count(*) FROM articles').fetchone())"` (430 tras la fusión de duplicados, el canon confirmado y el cumpleaños, 2026-11-27).
-2. **Re-ejecutar extractores:** Si se añaden nuevos archivos en `/media/gerardo/1C02208A02206ACA2/Braviestale/`, puedes ejecutar en orden:
+2. **Re-ejecutar extractores:** Si se añaden nuevos archivos en `proyecto-Braviestale/`, puedes ejecutar en orden:
    - `python3 scripts/extract_braviestale.py`
    - `python3 scripts/enrich_characters.py`
    - `python3 scripts/load_regions.py`
@@ -221,7 +221,7 @@ Si estás retomando este trabajo:
    `scripts/normalizar_estructura_20261128.py` migra todo el corpus y quita de
    los infoboxes `ID en Código`, `Fuentes` y `Arco de desarrollo`.
 5. **Nuevas mejoras sugeridas:**
-   - **Música/Audio:** Los archivos `.mid` de batalla y composición en `/media/gerardo/1C02208A02206ACA2/Braviestale/` pueden añadirse a una sección de "Banda Sonora / Temas".
+   - **Música/Audio:** Los archivos `.mid` de batalla y composición en `proyecto-Braviestale/` pueden añadirse a una sección de "Banda Sonora / Temas".
    - **Grafo visual de relaciones:** El índice `relaciones-entre-personajes` ya es parseable; un grafo D3/vis.js sobre esas tablas sería el siguiente paso.
    - **Sistema de Combate e Ítems:** Ya cubierto por `add_game_enemies.py` (botín, jobs, afinidades); faltaría un índice de objetos de `game/data/enemigos.json → items`.
    - **Modo sin internet:** Tailwind, Lucide y Marked se cargan hoy desde CDN; vendorizarlos en `public/vendor/` dejaría la wiki totalmente funcional sin red. El HTML generado se sanea con una lista blanca antes de insertarse.

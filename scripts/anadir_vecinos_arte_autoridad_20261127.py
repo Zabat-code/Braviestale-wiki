@@ -21,14 +21,14 @@ import shutil
 import sqlite3
 from collections import defaultdict
 
-BASE = "/home/gerardo/Desktop/braviestale-wiki"
+BASE = "."
 DB = os.path.join(BASE, "data", "braviestale_wiki.db")
 BACKUP = os.path.join(
     BASE, "data", "backups", "braviestale_wiki.db.pre-vecinos-autoridad-20261127"
 )
 MARK = "<!-- VECINOS-AUTORIDAD-20261127 -->"
 
-LORE = "/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/docs/wiki_lore"
+LORE = "repositorio-btm/jh/docs/wiki_lore"
 ARTE = "docs/wiki_lore/sistemas/vecinos_arte_20261031.md"
 GUARD = "docs/wiki_lore/sistemas/guardias_y_arte_20261031.md"
 MATRIZ = "docs/wiki_lore/analisis/matriz_npc_y_dialogos_20261031.md"
