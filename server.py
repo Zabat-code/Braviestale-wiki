@@ -12,7 +12,11 @@ import mimetypes
 from urllib.parse import urlparse, parse_qs, unquote
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 
-PORT = 8080
+PORT = int(os.environ.get("WIKI_PORT", "8080"))
+# Por defecto solo local: el editor de la wiki no necesita exponerse a la red.
+HOST = os.environ.get("WIKI_HOST", "127.0.0.1")
+# Si se define, las escrituras exigen esta cabecera (X-Wiki-Token).
+WRITE_TOKEN = os.environ.get("WIKI_WRITE_TOKEN", "")
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 PUBLIC_DIR = os.path.join(BASE_DIR, "public")
@@ -159,6 +163,9 @@ class WikiHandler(SimpleHTTPRequestHandler):
             self.send_error(500, f"Internal Error: {str(e)}")
 
     def handle_api_post(self, path):
+        if WRITE_TOKEN and self.headers.get("X-Wiki-Token") != WRITE_TOKEN:
+            self.send_error(403, "Token de escritura no válido")
+            return
         try:
             length = int(self.headers.get("Content-Length", 0))
             body = self.rfile.read(length).decode("utf-8")
@@ -234,7 +241,7 @@ class WikiHandler(SimpleHTTPRequestHandler):
             self.send_error(404, f"File not found: {str(e)}")
 
 def run_server():
-    server_address = ("", PORT)
+    server_address = (HOST, PORT)
     httpd = HTTPServer(server_address, WikiHandler)
     print("=" * 60)
     print(f"🗡️  Braviestale Wiki Server running on http://localhost:{PORT}")

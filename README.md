@@ -22,6 +22,10 @@ python3 server.py
 
 Abre tu navegador en: **`http://localhost:8080`**
 
+El servidor escucha solo en `127.0.0.1` por defecto (`WIKI_HOST` y `WIKI_PORT`
+permiten cambiarlo). Si se define `WIKI_WRITE_TOKEN`, las escrituras por
+`POST /api/articles` exigen la cabecera `X-Wiki-Token`.
+
 En el Escritorio también tienes el acceso directo:
 - **`Iniciar_Wiki_Braviestale.sh`**
 
@@ -32,7 +36,7 @@ En el Escritorio también tienes el acceso directo:
 ```text
 /home/gerardo/Desktop/braviestale-wiki/
 ├── data/
-│   ├── braviestale_wiki.db          # Base de datos SQLite principal con 431 artículos y FTS5
+│   ├── braviestale_wiki.db          # Base SQLite con 430 artículos y FTS5 (2026-11-27)
 │   └── backups/                     # Respaldos antes de reordenar la base
 │   └── extracted_regions_lore.json  # Backup estructurado en JSON de regiones y facciones
 ├── public/                          # Frontend servido por el servidor local
@@ -63,14 +67,20 @@ En el Escritorio también tienes el acceso directo:
 │   ├── link_images.py                # Vincula sprites del juego a fichas sin retrato
 │   ├── descripciones_imgs.py         # Descripciones por criatura para prompts
 │   ├── gen_image_prompts.py          # Construye prompts (estilo Biblia de arte)
-│   ├── gen_pollinations.py           # Genera imagenes gratis (Pollinations) + cupo/retry
+│   ├── gen_pollinations.py           # DESACTIVADO: Pollinations rechazado por baja calidad
 │   ├── postproceso_imagenes.py       # Fondo transparente (flood fill) y limpieza de marcas
 │   ├── limpiar_final.py              # Pasada final de bordes y halos
 │   ├── reintentar_imgs.py            # Reintento anti-cupo de pendientes
 │   ├── assign_generated_images.py    # Monta las imagenes y marca "generado por IA"
 │   ├── organizar_wiki_20261124.py    # Organiza categorías y agrega progresión/música
 │   ├── enriquecer_fichas_20261125.py # Tema, arco, padres, arma y crecimiento de los 8 compañeros
-│   └── anadir_guia_companeros_20261125.py # Guía de desbloqueo, afinidad y arcos de los 6 reclutables
+│   ├── anadir_guia_companeros_20261125.py # Guía de desbloqueo, afinidad y arcos de los 6 reclutables
+│   ├── enriquecer_biografias_arcos_20261127.py # Biografías, gustos y arcos de las 259 fichas de personaje
+│   ├── anadir_personajes_wiki_lore_20261127.py  # Alta desde wiki_lore/personajes (idempotente)
+│   ├── fusionar_duplicados_wiki_lore_20261127.py # Consolida 29 slugs duplicados y enlaces
+│   ├── anadir_canon_confirmado_20261127.py      # Canon/propuesta/histórico citados + 4 fichas
+│   ├── anadir_convivencia_cumpleanos_20261127.py # Convivencia, atuendos y cumpleaños 19
+│   └── anadir_vecinos_arte_autoridad_20261127.py # Vecinos, arte y charla: CONFIRMADO/PROPUESTA/HISTÓRICO/NO CANON citados (90 fichas)
 ├── server.py                        # Servidor HTTP y API REST en Python estándar (puerto 8080)
 ├── start.sh                         # Script de arranque automático y apertura de navegador
 └── README.md                        # Documentación técnica completa para ti y futuras IAs
@@ -161,7 +171,7 @@ Si otra IA o desarrollador necesita sincronizar o extraer más datos del juego:
 > convención de contenido, scripts, pendientes y trampas. Léelo primero.
 
 Si estás retomando este trabajo:
-1. **Verificar estado:** Comprueba el número de artículos ejecutando `python3 -c "import sqlite3; con=sqlite3.connect('data/braviestale_wiki.db'); print(con.execute('SELECT count(*) FROM articles').fetchone())"` (431 tras la guía de compañeros de 2026-11-25).
+1. **Verificar estado:** Comprueba el número de artículos ejecutando `python3 -c "import sqlite3; con=sqlite3.connect('data/braviestale_wiki.db'); print(con.execute('SELECT count(*) FROM articles').fetchone())"` (430 tras la fusión de duplicados, el canon confirmado y el cumpleaños, 2026-11-27).
 2. **Re-ejecutar extractores:** Si se añaden nuevos archivos en `/media/gerardo/1C02208A02206ACA2/Braviestale/`, puedes ejecutar en orden:
    - `python3 scripts/extract_braviestale.py`
    - `python3 scripts/enrich_characters.py`
@@ -181,16 +191,37 @@ Si estás retomando este trabajo:
    - `python3 scripts/enrich_postdemo.py`          # escenas, compañeros y sprites postdemo
    - `python3 scripts/link_images.py`              # sprites del juego en fichas sin retrato
    - `python3 scripts/gen_image_prompts.py`        # prompts (estilo de la Biblia de arte)
-   - `python3 scripts/gen_pollinations.py`         # genera las pendientes (gratis, con retry)
+   - `python3 scripts/gen_pollinations.py`         # DESACTIVADO: Pollinations rechazado por baja calidad
    - `python3 scripts/reintentar_imgs.py`          # reintenta fallos de cupo
    - `python3 scripts/assign_generated_images.py`  # monta y marca "generado por IA"
+   - `python3 scripts/enriquecer_biografias_arcos_20261127.py`  # biografías citadas
+   - `python3 scripts/anadir_personajes_wiki_lore_20261127.py`  # alta desde wiki_lore
+   - `python3 scripts/fusionar_duplicados_wiki_lore_20261127.py` # consolida duplicados
+   - `python3 scripts/anadir_canon_confirmado_20261127.py`      # canon/propuesto/histórico
+   - `python3 scripts/anadir_convivencia_cumpleanos_20261127.py` # convivencia y cumpleaños
+   - `python3 scripts/anadir_vecinos_arte_autoridad_20261127.py` # vecinos/arte/charla con autoridades separadas
+   - `python3 scripts/deduplicar_biografias_vecinos_20261127.py` # quita bloques de biografía triplicados (166 fichas)
 
    Todos son idempotentes (INSERT OR REPLACE + reconstrucción de FTS) salvo `extract_braviestale.py`, que recrea la base.
-3. **Solapamientos pendientes de decisión (NO borrados sin confirmación):**
-   - `sabio-aldous` y `aldous`: mismo personaje. Se recomienda conservar `sabio-aldous` y fusionarle las citas verificadas.
-   - `el-miasma` y `el-miasma-y-la-corrupcion`: mismo tema; `el-miasma` es más completo.
-4. **Convención de contenido:** los artículos generados desde datos reales llevan la fuente (`game/…`) y distinguen **canon confirmado en código** de **propuesta de worldbuilding**. No rellenar huecos con invención.
+3. **Solapamientos resueltos (2026-11-27):** `aldous` → `sabio-aldous`,
+   `el-miasma-y-la-corrupcion` → `el-miasma`, y 29 slugs de personaje fusionados
+   (`adela` → `vecina-cueva`, `capitana-ree` → `ree`, etc.). Todo queda registrado en
+   `data/borrados-manifiesto.json`; los enlaces `#/wiki/<slug>` se reescribieron.
+4. **Convención de contenido:** cada dato lleva su fuente (`game/…`, `docs/…` o
+   `dataweb.db`) y su autoridad: **CONFIRMADO POR EL AUTOR**, **PROPUESTA**,
+   **HISTÓRICO** o **NO CANON**. Lo implementado no se convierte automáticamente en
+   canon. «Mira/dulces», «Sable/sushi» y «Wren/fantasmas» son ejemplos declarados
+   explícitamente no canon. No rellenar huecos con invención.
+   Desde el 27-11-2026 las fichas de vecinos llevan además
+   `<!-- VECINOS-AUTORIDAD-20261127 -->`: cuatro apartados separados
+   (CONFIRMADO / PROPUESTA / HISTÓRICO / NO CANON), sin mezclar arte provisional,
+   charla implementada y canon ratificado. Desde el 28-11-2026 la procedencia
+   se cita con **nombre de documento legible**, nunca con `archivo:línea` ni
+   nombres de imagen en el cuerpo; el script
+   `scripts/normalizar_estructura_20261128.py` migra todo el corpus y quita de
+   los infoboxes `ID en Código`, `Fuentes` y `Arco de desarrollo`.
 5. **Nuevas mejoras sugeridas:**
    - **Música/Audio:** Los archivos `.mid` de batalla y composición en `/media/gerardo/1C02208A02206ACA2/Braviestale/` pueden añadirse a una sección de "Banda Sonora / Temas".
    - **Grafo visual de relaciones:** El índice `relaciones-entre-personajes` ya es parseable; un grafo D3/vis.js sobre esas tablas sería el siguiente paso.
    - **Sistema de Combate e Ítems:** Ya cubierto por `add_game_enemies.py` (botín, jobs, afinidades); faltaría un índice de objetos de `game/data/enemigos.json → items`.
+   - **Modo sin internet:** Tailwind, Lucide y Marked se cargan hoy desde CDN; vendorizarlos en `public/vendor/` dejaría la wiki totalmente funcional sin red. El HTML generado se sanea con una lista blanca antes de insertarse.

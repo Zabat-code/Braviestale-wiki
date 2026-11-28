@@ -201,6 +201,13 @@ header {
   margin-top: 0.6rem;
 }
 
+/* Nota al pie alcanzada desde su número en el texto */
+.wiki-footnote-target {
+  background: rgba(216, 195, 154, 0.16);
+  outline: 1px solid rgba(216, 195, 154, 0.45);
+  border-radius: 0.25rem;
+}
+
 /* Evita duplicar el H1 cuando el Markdown empieza con "# Título" */
 .article-intro > h1:first-child {
   display: none;

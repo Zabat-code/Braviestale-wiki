@@ -135,32 +135,13 @@
         </nav>
       </div>
 
-      <!-- Quick Characters Spotlight -->
-      <div class="bg-wiki-card border border-wiki-border rounded-lg p-4 shadow-lg">
+      <!-- Elementos relevantes para el artículo que se está leyendo -->
+      <div class="bg-wiki-card border border-wiki-border rounded-lg p-4 shadow-lg hidden" id="relevantBox">
         <h3 class="text-xs font-bold uppercase tracking-wider text-wiki-accent mb-3 flex items-center gap-1.5">
-          <i data-lucide="sparkles" class="w-4 h-4"></i> Grupo Principal
+          <i data-lucide="users" class="w-4 h-4"></i> Personajes mencionados
         </h3>
-        <div class="grid grid-cols-2 gap-2 text-xs" id="quickPartyList">
-          <!-- Populated by JS -->
-        </div>
-      </div>
-
-      <!-- Database Stats -->
-      <div class="bg-wiki-card/70 border border-wiki-border/70 rounded-lg p-3.5 text-xs text-wiki-muted space-y-1.5">
-        <div class="flex justify-between">
-          <span>Artículos totales:</span>
-          <span id="statArticles" class="font-bold text-wiki-accentLight">--</span>
-        </div>
-        <div class="flex justify-between">
-          <span>Personajes:</span>
-          <span id="statCharacters" class="font-bold text-wiki-accent">--</span>
-        </div>
-        <div class="flex justify-between">
-          <span>Bestiario:</span>
-          <span id="statEnemies" class="font-bold text-rose-400">--</span>
-        </div>
-        <div class="pt-2 border-t border-wiki-border/60 text-[11px] text-wiki-muted/80">
-          Base de datos: <span class="text-wiki-accent">SQLite local</span>
+        <div class="space-y-1.5 text-xs" id="relevantList">
+          <!-- Lo rellena la ficha del personaje -->
         </div>
       </div>
     </aside>

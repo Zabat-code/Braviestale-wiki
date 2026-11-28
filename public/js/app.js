@@ -13,7 +13,6 @@ let allArticleIndex = [];
 const mainContent = document.getElementById('mainContent');
 const categoryList = document.getElementById('categoryList');
 const mobileCategoryList = document.getElementById('mobileCategoryList');
-const quickPartyList = document.getElementById('quickPartyList');
 const searchInput = document.getElementById('searchInput');
 const searchResults = document.getElementById('searchResults');
 const editorModal = document.getElementById('editorModal');
@@ -22,13 +21,12 @@ const mobileDrawer = document.getElementById('mobileDrawer');
 
 // Initialize
 document.addEventListener('DOMContentLoaded', async () => {
-  await loadStats();
   await loadArticleIndex();
   await loadCategories();
-  loadQuickParty();
   setupSearch();
   setupEditor();
   setupMobileMenu();
+  setupFootnoteAnchors();
   window.addEventListener('hashchange', handleRoute);
   handleRoute();
 });
@@ -98,15 +96,6 @@ async function fetchJSON(url) {
     console.error('Fetch error:', err);
     return null;
   }
-}
-
-// STATS
-async function loadStats() {
-  const stats = await fetchJSON(`${API_BASE}/stats`);
-  if (!stats) return;
-  document.getElementById('statArticles').textContent = stats.total_articles;
-  document.getElementById('statCharacters').textContent = stats.total_characters;
-  document.getElementById('statEnemies').textContent = stats.total_enemies;
 }
 
 // CACHE ALL ARTICLES FOR CROSS-LINKING
@@ -190,8 +179,47 @@ function linkifyWikiLinks(html, currentTitle) {
   return doc.body.innerHTML;
 }
 
+// Utilidades de presentación: escapar texto, sanear HTML generado y dar ids a cabeceras.
+function escapeHtml(texto) {
+  return String(texto ?? '').replace(/[&<>"']/g, ch => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[ch]));
+}
+
+const HTML_TAG_PERMITIDO = new Set([
+  'P', 'A', 'CODE', 'PRE', 'EM', 'STRONG', 'B', 'I', 'UL', 'OL', 'LI',
+  'BLOCKQUOTE', 'H3', 'H4', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD',
+  'SUP', 'SUB', 'BR', 'HR', 'DIV', 'SPAN'
+]);
+const HTML_ATTR_PERMITIDO = new Set(['id', 'href', 'class', 'title', 'colspan', 'rowspan']);
+
+function sanitizeRendered(html) {
+  const doc = new DOMParser().parseFromString(`<div id="wiki-sanitize-root">${html}</div>`, 'text/html');
+  const root = doc.getElementById('wiki-sanitize-root');
+  if (!root) return '';
+  root.querySelectorAll('*').forEach(el => {
+    if (!HTML_TAG_PERMITIDO.has(el.tagName)) {
+      el.replaceWith(...el.childNodes);
+      return;
+    }
+    [...el.attributes].forEach(attr => {
+      const nombre = attr.name.toLowerCase();
+      if (!HTML_ATTR_PERMITIDO.has(nombre) || (nombre === 'href' && /^\s*javascript:/i.test(attr.value))) {
+        el.removeAttribute(attr.name);
+      }
+    });
+  });
+  return root.innerHTML;
+}
+
+function slugifyHeading(texto) {
+  return String(texto || '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'seccion';
+}
+
 // SECTION PARSER FOR ACCORDIONS
-function parseMarkdownIntoTabs(markdown) {
+function parseMarkdownIntoTabs(markdown, categorySlug = '') {
   const lines = markdown.split('\n');
 
   const introLines = [];
@@ -213,14 +241,22 @@ function parseMarkdownIntoTabs(markdown) {
   }
   if (currentSection) sections.push(currentSection);
 
-  const groupKeywords = {
+  const esLore = !String(categorySlug).startsWith('personajes');
+  const groupKeywords = esLore ? {
+    estado: ['estado del canon', 'estado y fuentes'],
+    biografia: ['historia', 'origen', 'ciclo', 'desenlace', 'contexto'],
+    referencias: ['referencia', 'referencias', 'notas', 'citas'],
+    detalles: ['deidad', 'dones', 'sombra', 'fases', 'regla', 'equipo', 'habilidad', 'datos'],
+  } : {
+    estado: ['estado del canon', 'estado y fuentes'],
     biografia: ['función', 'funcion', 'arco', 'historia', 'origen', 'rol', 'edad', 'lugar', 'trayectoria', 'pasado'],
-    personalidad: ['personalidad', 'voz', 'diálogo', 'dialogo', 'subtexto', 'carácter', 'caracter', 'rasgo'],
+    personalidad: ['personalidad', 'voz', 'diálogo', 'dialogo', 'subtexto', 'carácter', 'caracter', 'rasgo', 'amorosa', 'amor'],
     curiosidades: ['curiosidad', 'anécdota', 'anecdota', 'trivia'],
+    referencias: ['referencia', 'referencias', 'notas', 'citas'],
     detalles: ['relaciones', 'aliados', 'enemigos', 'canon', 'regla', 'equipo', 'don', 'habilidad', 'datos'],
   };
 
-  const tabs = { biografia: [], personalidad: [], detalles: [], curiosidades: [] };
+  const tabs = { biografia: [], estado: [], personalidad: [], detalles: [], curiosidades: [], referencias: [] };
 
   for (const section of sections) {
     const h = section.heading.toLowerCase();
@@ -237,14 +273,14 @@ function parseMarkdownIntoTabs(markdown) {
     }
   }
 
-  return { introLines, tabs };
+  return { introLines, tabs, sections };
 }
 
-function renderSections(sections) {
+function renderSections(sections, idsPorSeccion) {
   if (sections.length === 0) return '';
   return sections.map(sec => {
-    const body = marked.parse(sec.lines.join('\n'));
-    return `<h2>${sec.heading}</h2>\n${body}`;
+    const body = sanitizeRendered(marked.parse(sec.lines.join('\n')));
+    return `<h2 id="${idsPorSeccion?.get(sec) || slugifyHeading(sec.heading)}">${escapeHtml(sec.heading)}</h2>\n${body}`;
   }).join('\n');
 }
 
@@ -278,27 +314,6 @@ async function loadCategories() {
       `<option value="${c.slug}">${c.name}</option>`).join('');
   }
   if (window.lucide) lucide.createIcons();
-}
-
-// QUICK PARTY LIST
-function loadQuickParty() {
-  const party = [
-    { name: 'Kael', slug: 'kael', role: 'Protagonista' },
-    { name: 'Mira', slug: 'mira', role: 'Sanadora (Agua)' },
-    { name: 'Theron', slug: 'theron', role: 'Erudito e inventor' },
-    { name: 'Sable', slug: 'sable', role: 'Duelista' },
-    { name: 'Wren', slug: 'wren', role: 'Médica de campo' },
-    { name: 'Ysolda', slug: 'ysolda', role: 'Figura recurrente' },
-    { name: 'Dorian', slug: 'dorian', role: 'Protector del grupo' },
-    { name: 'Elyra', slug: 'elyra', role: 'Aventurera' },
-  ];
-
-  quickPartyList.innerHTML = party.map(p => `
-    <a href="#/wiki/${p.slug}" class="p-2 rounded bg-wiki-deep/80 hover:bg-wiki-surface/70 border border-wiki-border/60 hover:border-wiki-accent/60 transition block group">
-      <div class="font-bold text-wiki-accentLight group-hover:text-wiki-accent">${p.name}</div>
-      <div class="text-[10px] text-wiki-muted truncate">${p.role}</div>
-    </a>
-  `).join('');
 }
 
 // HOME PAGE
@@ -605,6 +620,69 @@ async function loadIndexPage() {
   if (window.lucide) lucide.createIcons();
 }
 
+// LISTA CONTEXTUAL: hasta cinco personajes con ficha mencionados en el texto.
+// Solo entidades de personaje principal/secundario; las que no tienen artículo no aparecen.
+function renderRelevantLinks(article) {
+  const box = document.getElementById('relevantBox');
+  const list = document.getElementById('relevantList');
+  if (!box || !list) return;
+
+  const mencionados = [];
+  if (article && article.content_markdown) {
+    // Las notas y las URLs no cuentan como menciones del cuerpo.
+    const texto = article.content_markdown
+      .replace(/<p id="fn[^"]*">[\s\S]*?<\/p>/g, ' ')
+      .replace(/https?:\/\/\S+/g, ' ');
+    for (const a of allArticleIndex || []) {
+      if (!a.slug || !a.title || a.slug === article.slug) continue;
+      if (a.category_slug !== 'personajes-principales' && a.category_slug !== 'personajes-secundarios') continue;
+      const nombre = a.title.trim();
+      const escaped = nombre.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const coincidencias = texto.match(new RegExp(`\\b${escaped}\\b`, 'g'));
+      if (coincidencias && coincidencias.length) {
+        mencionados.push({
+          slug: a.slug,
+          title: nombre,
+          rol: (a.subtitle || '').split(/[·;]/)[0].trim(),
+          n: coincidencias.length
+        });
+      }
+    }
+  }
+  mencionados.sort((a, b) => b.n - a.n || a.title.localeCompare(b.title));
+  const elegidos = mencionados.slice(0, 5);
+
+  if (!elegidos.length) {
+    box.classList.add('hidden');
+    list.innerHTML = '';
+    return;
+  }
+  box.classList.remove('hidden');
+  list.innerHTML = elegidos.map(p => `
+    <a href="#/wiki/${p.slug}" class="block p-2 rounded bg-wiki-deep/80 hover:bg-wiki-surface/70 border border-wiki-border/60 hover:border-wiki-accent/60 transition group">
+      <span class="font-bold text-wiki-accentLight group-hover:text-wiki-accent">${p.title}</span>
+      <span class="block text-[10px] text-wiki-muted truncate">${p.rol || 'Personaje'}</span>
+    </a>
+  `).join('');
+}
+
+// Índice, números de nota y volver: abren su acordeón sin cambiar la ruta SPA.
+function setupFootnoteAnchors() {
+  mainContent.addEventListener('click', (event) => {
+    const enlace = event.target.closest('a[href^="#fn"], a[href^="#ref"], a[href^="#acordeon-"], a[href^="#sec-"]');
+    if (!enlace) return;
+    const id = enlace.getAttribute('href').slice(1);
+    const destino = document.getElementById(id);
+    if (!destino) return;
+    event.preventDefault();
+    const acordeon = destino.tagName === 'DETAILS' ? destino : destino.closest('details.wiki-accordion');
+    if (acordeon && !acordeon.open) acordeon.open = true;
+    destino.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    document.querySelectorAll('.wiki-footnote-target').forEach(el => el.classList.remove('wiki-footnote-target'));
+    if (id.startsWith('fn') || id.startsWith('ref')) destino.classList.add('wiki-footnote-target');
+  });
+}
+
 // ARTICLE VIEW
 async function loadArticle(slug) {
   mainContent.innerHTML = `
@@ -627,21 +705,47 @@ async function loadArticle(slug) {
         </button>
       </div>
     `;
+    renderRelevantLinks(null);
     if (window.lucide) lucide.createIcons();
     return;
   }
 
   currentArticle = article;
+  renderRelevantLinks(article);
 
-  const { introLines, tabs } = parseMarkdownIntoTabs(article.content_markdown);
-  const introHtml = linkifyWikiLinks(marked.parse(introLines.join('\n')), article.title);
+  const { introLines, tabs, sections } = parseMarkdownIntoTabs(article.content_markdown, article.category_slug);
+  const introHtml = linkifyWikiLinks(sanitizeRendered(marked.parse(introLines.join('\n'))), article.title);
 
+  // Ids estables por cabecera: el índice baja a la sección exacta, no al acordeón.
+  const idsPorSeccion = new Map();
+  const usados = new Set();
+  for (const sec of sections) {
+    const base = `sec-${slugifyHeading(sec.heading)}`;
+    let id = base;
+    let n = 2;
+    while (usados.has(id)) id = `${base}-${n++}`;
+    usados.add(id);
+    idsPorSeccion.set(sec, id);
+  }
+
+  const render = lista => linkifyWikiLinks(renderSections(lista, idsPorSeccion), article.title);
   const tabHtmls = {
-    biografia: linkifyWikiLinks(renderSections(tabs.biografia), article.title),
-    personalidad: linkifyWikiLinks(renderSections(tabs.personalidad), article.title),
-    detalles: linkifyWikiLinks(renderSections(tabs.detalles), article.title),
-    curiosidades: linkifyWikiLinks(renderSections(tabs.curiosidades), article.title),
+    biografia: render(tabs.biografia),
+    estado: render(tabs.estado),
+    personalidad: render(tabs.personalidad),
+    detalles: render(tabs.detalles),
+    curiosidades: render(tabs.curiosidades),
+    referencias: render(tabs.referencias),
   };
+
+  const tocHtml = sections.length ? `
+    <nav class="wiki-toc mb-6 p-4 rounded border border-wiki-border bg-wiki-card/60" aria-label="Índice de esta ficha">
+      <p class="text-[11px] font-bold uppercase tracking-wider text-wiki-muted mb-2">Índice de esta ficha</p>
+      <div class="flex flex-wrap gap-x-4 gap-y-1">
+        ${sections.map(sec => `<a href="#${idsPorSeccion.get(sec)}" class="text-xs text-wiki-accent hover:text-wiki-accentLight hover:underline">${escapeHtml(sec.heading)}</a>`).join('')}
+      </div>
+    </nav>
+  ` : '';
 
   let infoboxHtml = '';
   if (article.infobox) {
@@ -658,8 +762,8 @@ async function loadArticle(slug) {
         <div class="fandom-infobox-data">
           ${(info.attributes || []).map(attr => `
             <div class="fandom-infobox-row">
-              <div class="fandom-infobox-label">${attr.label}</div>
-              <div class="fandom-infobox-value">${attr.value}</div>
+              <div class="fandom-infobox-label">${escapeHtml(attr.label)}</div>
+              <div class="fandom-infobox-value">${escapeHtml(attr.value)}</div>
             </div>
           `).join('')}
         </div>
@@ -667,14 +771,30 @@ async function loadArticle(slug) {
     `;
   }
 
+  const esLore = !String(article.category_slug).startsWith('personajes');
   const accordionDefs = [
-    { id: 'biografia', label: 'Biografía e historia', icon: 'book-open', open: false,
-      note: 'Abre para leer la historia (puede contener spoilers)', html: tabHtmls.biografia },
-    { id: 'personalidad', label: 'Personalidad', icon: 'smile', open: true, html: tabHtmls.personalidad },
-    { id: 'detalles', label: 'Detalles relevantes', icon: 'list', open: true, html: tabHtmls.detalles },
+    {
+      id: 'biografia',
+      label: esLore ? 'Historia y contexto' : 'Biografía e historia',
+      icon: 'book-open',
+      open: esLore, // En lore el contenido principal no debe empezar oculto.
+      html: tabHtmls.biografia,
+    },
   ];
+  if (tabs.estado.length) {
+    accordionDefs.push({ id: 'estado', label: 'Estado del canon', icon: 'shield', open: true, html: tabHtmls.estado });
+  }
+  if (tabs.personalidad.length) {
+    accordionDefs.push({ id: 'personalidad', label: 'Personalidad', icon: 'smile', open: true, html: tabHtmls.personalidad });
+  }
+  if (tabs.detalles.length) {
+    accordionDefs.push({ id: 'detalles', label: 'Detalles relevantes', icon: 'list', open: true, html: tabHtmls.detalles });
+  }
   if (tabs.curiosidades.length) {
     accordionDefs.push({ id: 'curiosidades', label: 'Curiosidades', icon: 'sparkles', open: false, html: tabHtmls.curiosidades });
+  }
+  if (tabs.referencias.length) {
+    accordionDefs.push({ id: 'referencias', label: 'Referencias y decisiones', icon: 'library', open: false, html: tabHtmls.referencias });
   }
 
   const accordionHtml = accordionDefs.filter(def => def.html && def.html.trim()).map(def => `
@@ -720,6 +840,7 @@ async function loadArticle(slug) {
         <div class="wiki-prose article-intro leading-relaxed mb-6">
           ${introHtml}
         </div>
+        ${tocHtml}
         <!-- Accordions -->
         ${accordionHtml}
       </div>
@@ -789,10 +910,10 @@ function renderSearchResults(results) {
         </div>
       `}
       <div class="min-w-0 flex-1">
-        <div class="font-bold text-sm text-wiki-accentLight group-hover:text-wiki-accent transition truncate">${r.title}</div>
-        <div class="text-[11px] text-wiki-muted truncate">${r.subtitle || r.snippet || ''}</div>
+        <div class="font-bold text-sm text-wiki-accentLight group-hover:text-wiki-accent transition truncate">${escapeHtml(r.title)}</div>
+        <div class="text-[11px] text-wiki-muted truncate">${escapeHtml(r.subtitle || r.snippet || '')}</div>
       </div>
-      <span class="text-[10px] bg-wiki-deep border border-wiki-border/60 text-wiki-muted px-2 py-0.5 rounded uppercase flex-shrink-0">${r.category_slug.replace(/-/g, ' ')}</span>
+      <span class="text-[10px] bg-wiki-deep border border-wiki-border/60 text-wiki-muted px-2 py-0.5 rounded uppercase flex-shrink-0">${escapeHtml((r.category_slug || '').replace(/-/g, ' '))}</span>
     </a>
   `).join('');
 
