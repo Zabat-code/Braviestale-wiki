@@ -1,0 +1,1867 @@
+{
+  "compartidas_aprobadas": [
+    "/assets/avatars/enemies/alraune1.webp",
+    "/assets/avatars/enemies/ciclope_mutado1.webp",
+    "/assets/avatars/enemies/goblin1.webp",
+    "/assets/avatars/enemies/manticora_costera1.webp",
+    "/assets/avatars/enemies/sirena_errante1.webp"
+  ],
+  "convertidas": {
+    "/assets/avatars/aldous1.png": "/assets/avatars/aldous1.webp",
+    "/assets/avatars/aldric1.png": "/assets/avatars/aldric1.webp",
+    "/assets/avatars/alindras1.png": "/assets/avatars/alindras1.webp",
+    "/assets/avatars/borin-v1.png": "/assets/avatars/borin-v1.webp",
+    "/assets/avatars/bram_joven1.png": "/assets/avatars/bram_joven1.webp",
+    "/assets/avatars/cedric1.png": "/assets/avatars/cedric1.webp",
+    "/assets/avatars/celia-v1.png": "/assets/avatars/celia-v1.webp",
+    "/assets/avatars/coral1.png": "/assets/avatars/coral1.webp",
+    "/assets/avatars/destigio-asalto-v1.png": "/assets/avatars/destigio-asalto-v1.webp",
+    "/assets/avatars/dorian.png": "/assets/avatars/dorian.webp",
+    "/assets/avatars/elric1.png": "/assets/avatars/elric1.webp",
+    "/assets/avatars/elyra.png": "/assets/avatars/elyra.webp",
+    "/assets/avatars/enemies/alraune1.png": "/assets/avatars/enemies/alraune1.webp",
+    "/assets/avatars/enemies/arpia_negra1.png": "/assets/avatars/enemies/arpia_negra1.webp",
+    "/assets/avatars/enemies/automata_guardia1.png": "/assets/avatars/enemies/automata_guardia1.webp",
+    "/assets/avatars/enemies/bandido_costero1.png": "/assets/avatars/enemies/bandido_costero1.webp",
+    "/assets/avatars/enemies/basilisco_ceniza1.png": "/assets/avatars/enemies/basilisco_ceniza1.webp",
+    "/assets/avatars/enemies/caballero_extenia1.png": "/assets/avatars/enemies/caballero_extenia1.webp",
+    "/assets/avatars/enemies/cangrejo_colosal1.png": "/assets/avatars/enemies/cangrejo_colosal1.webp",
+    "/assets/avatars/enemies/centauro_bosque1.png": "/assets/avatars/enemies/centauro_bosque1.webp",
+    "/assets/avatars/enemies/ciclope_mutado1.png": "/assets/avatars/enemies/ciclope_mutado1.webp",
+    "/assets/avatars/enemies/cuervo-bosque-v1.png": "/assets/avatars/enemies/cuervo-bosque-v1.webp",
+    "/assets/avatars/enemies/dragontino_militar1.png": "/assets/avatars/enemies/dragontino_militar1.webp",
+    "/assets/avatars/enemies/dron_quazelia1.png": "/assets/avatars/enemies/dron_quazelia1.webp",
+    "/assets/avatars/enemies/enemigo-arpia.png": "/assets/avatars/enemies/enemigo-arpia.webp",
+    "/assets/avatars/enemies/enemigo-asaltantes-asesinos.png": "/assets/avatars/enemies/enemigo-asaltantes-asesinos.webp",
+    "/assets/avatars/enemies/enemigo-asesinos-sectarios.png": "/assets/avatars/enemies/enemigo-asesinos-sectarios.webp",
+    "/assets/avatars/enemies/enemigo-aspirante-del-coliseo.png": "/assets/avatars/enemies/enemigo-aspirante-del-coliseo.webp",
+    "/assets/avatars/enemies/enemigo-banshee-bruja-erratica.png": "/assets/avatars/enemies/enemigo-banshee-bruja-erratica.webp",
+    "/assets/avatars/enemies/enemigo-basilisco.png": "/assets/avatars/enemies/enemigo-basilisco.webp",
+    "/assets/avatars/enemies/enemigo-buitre-rapaz.png": "/assets/avatars/enemies/enemigo-buitre-rapaz.webp",
+    "/assets/avatars/enemies/enemigo-cuervo-de-karmilla.png": "/assets/avatars/enemies/enemigo-cuervo-de-karmilla.webp",
+    "/assets/avatars/enemies/enemigo-demonio.png": "/assets/avatars/enemies/enemigo-demonio.webp",
+    "/assets/avatars/enemies/enemigo-destigio-ascendido.png": "/assets/avatars/enemies/enemigo-destigio-ascendido.webp",
+    "/assets/avatars/enemies/enemigo-dolor.png": "/assets/avatars/enemies/enemigo-dolor.webp",
+    "/assets/avatars/enemies/enemigo-echidna.png": "/assets/avatars/enemies/enemigo-echidna.webp",
+    "/assets/avatars/enemies/enemigo-fantasma-errante.png": "/assets/avatars/enemies/enemigo-fantasma-errante.webp",
+    "/assets/avatars/enemies/enemigo-fauna-mutada.png": "/assets/avatars/enemies/enemigo-fauna-mutada.webp",
+    "/assets/avatars/enemies/enemigo-ghoul.png": "/assets/avatars/enemies/enemigo-ghoul.webp",
+    "/assets/avatars/enemies/enemigo-goblin.png": "/assets/avatars/enemies/enemigo-goblin.webp",
+    "/assets/avatars/enemies/enemigo-guardi-n-de-arena.png": "/assets/avatars/enemies/enemigo-guardi-n-de-arena.webp",
+    "/assets/avatars/enemies/enemigo-guerrero-del-coliseo.png": "/assets/avatars/enemies/enemigo-guerrero-del-coliseo.webp",
+    "/assets/avatars/enemies/enemigo-gusano-de-arena.png": "/assets/avatars/enemies/enemigo-gusano-de-arena.webp",
+    "/assets/avatars/enemies/enemigo-karmilla-arp-a.png": "/assets/avatars/enemies/enemigo-karmilla-arp-a.webp",
+    "/assets/avatars/enemies/enemigo-lich.png": "/assets/avatars/enemies/enemigo-lich.webp",
+    "/assets/avatars/enemies/enemigo-lobo-l-der-del-huerto.png": "/assets/avatars/enemies/enemigo-lobo-l-der-del-huerto.webp",
+    "/assets/avatars/enemies/enemigo-lobo.png": "/assets/avatars/enemies/enemigo-lobo.webp",
+    "/assets/avatars/enemies/enemigo-lothar-quimera.png": "/assets/avatars/enemies/enemigo-lothar-quimera.webp",
+    "/assets/avatars/enemies/enemigo-manticora-menor.png": "/assets/avatars/enemies/enemigo-manticora-menor.webp",
+    "/assets/avatars/enemies/enemigo-minotauro.png": "/assets/avatars/enemies/enemigo-minotauro.webp",
+    "/assets/avatars/enemies/enemigo-morwena-grifo.png": "/assets/avatars/enemies/enemigo-morwena-grifo.webp",
+    "/assets/avatars/enemies/enemigo-murcielago-de-obsidiana.png": "/assets/avatars/enemies/enemigo-murcielago-de-obsidiana.webp",
+    "/assets/avatars/enemies/enemigo-oso-de-montanas.png": "/assets/avatars/enemies/enemigo-oso-de-montanas.webp",
+    "/assets/avatars/enemies/enemigo-perro-de-hueso-inspiracion-tipo-cubone.png": "/assets/avatars/enemies/enemigo-perro-de-hueso-inspiracion-tipo-cubone.webp",
+    "/assets/avatars/enemies/enemigo-pie-grande-criptido.png": "/assets/avatars/enemies/enemigo-pie-grande-criptido.webp",
+    "/assets/avatars/enemies/enemigo-piratas.png": "/assets/avatars/enemies/enemigo-piratas.webp",
+    "/assets/avatars/enemies/enemigo-quimera-del-laboratorio.png": "/assets/avatars/enemies/enemigo-quimera-del-laboratorio.webp",
+    "/assets/avatars/enemies/enemigo-quimera.png": "/assets/avatars/enemies/enemigo-quimera.webp",
+    "/assets/avatars/enemies/enemigo-robot-centinela.png": "/assets/avatars/enemies/enemigo-robot-centinela.webp",
+    "/assets/avatars/enemies/enemigo-robot-guardia.png": "/assets/avatars/enemies/enemigo-robot-guardia.webp",
+    "/assets/avatars/enemies/enemigo-robot-jefe.png": "/assets/avatars/enemies/enemigo-robot-jefe.webp",
+    "/assets/avatars/enemies/enemigo-sectarios-clandestinos.png": "/assets/avatars/enemies/enemigo-sectarios-clandestinos.webp",
+    "/assets/avatars/enemies/enemigo-sirena.png": "/assets/avatars/enemies/enemigo-sirena.webp",
+    "/assets/avatars/enemies/enemigo-slime-negro.png": "/assets/avatars/enemies/enemigo-slime-negro.webp",
+    "/assets/avatars/enemies/enemigo-tibur-n-de-arena.png": "/assets/avatars/enemies/enemigo-tibur-n-de-arena.webp",
+    "/assets/avatars/enemies/enemigo-tristeza.png": "/assets/avatars/enemies/enemigo-tristeza.webp",
+    "/assets/avatars/enemies/enemigo-troll.png": "/assets/avatars/enemies/enemigo-troll.webp",
+    "/assets/avatars/enemies/enemigo-vampiro.png": "/assets/avatars/enemies/enemigo-vampiro.webp",
+    "/assets/avatars/enemies/enemigo-veterano-del-coliseo.png": "/assets/avatars/enemies/enemigo-veterano-del-coliseo.webp",
+    "/assets/avatars/enemies/enemigo-ysolda-pose-da.png": "/assets/avatars/enemies/enemigo-ysolda-pose-da.webp",
+    "/assets/avatars/enemies/ent_joven1.png": "/assets/avatars/enemies/ent_joven1.webp",
+    "/assets/avatars/enemies/espiritu_raiz1.png": "/assets/avatars/enemies/espiritu_raiz1.webp",
+    "/assets/avatars/enemies/goblin1.png": "/assets/avatars/enemies/goblin1.webp",
+    "/assets/avatars/enemies/harpia_salina1.png": "/assets/avatars/enemies/harpia_salina1.webp",
+    "/assets/avatars/enemies/jabali_acorazado1.png": "/assets/avatars/enemies/jabali_acorazado1.webp",
+    "/assets/avatars/enemies/ladron_muelle1.png": "/assets/avatars/enemies/ladron_muelle1.webp",
+    "/assets/avatars/enemies/lobo_salvaje1.png": "/assets/avatars/enemies/lobo_salvaje1.webp",
+    "/assets/avatars/enemies/lucyfer-fase3.png": "/assets/avatars/enemies/lucyfer-fase3.webp",
+    "/assets/avatars/enemies/mago_corte1.png": "/assets/avatars/enemies/mago_corte1.webp",
+    "/assets/avatars/enemies/manticora_costera1.png": "/assets/avatars/enemies/manticora_costera1.webp",
+    "/assets/avatars/enemies/orco_pescador1.png": "/assets/avatars/enemies/orco_pescador1.webp",
+    "/assets/avatars/enemies/quimera_miasma1.png": "/assets/avatars/enemies/quimera_miasma1.webp",
+    "/assets/avatars/enemies/satiro_errante1.png": "/assets/avatars/enemies/satiro_errante1.webp",
+    "/assets/avatars/enemies/sectario_sombra1.png": "/assets/avatars/enemies/sectario_sombra1.webp",
+    "/assets/avatars/enemies/sirena_errante1.png": "/assets/avatars/enemies/sirena_errante1.webp",
+    "/assets/avatars/enemies/soldado_extenia1.png": "/assets/avatars/enemies/soldado_extenia1.webp",
+    "/assets/avatars/enemies/sombra_humana1.png": "/assets/avatars/enemies/sombra_humana1.webp",
+    "/assets/avatars/enemies/tiburon_arena_menor1.png": "/assets/avatars/enemies/tiburon_arena_menor1.webp",
+    "/assets/avatars/enemies/torreta_veltes1.png": "/assets/avatars/enemies/torreta_veltes1.webp",
+    "/assets/avatars/enemies/triton_costero1.png": "/assets/avatars/enemies/triton_costero1.webp",
+    "/assets/avatars/enemies/troll1.png": "/assets/avatars/enemies/troll1.webp",
+    "/assets/avatars/forastero1.png": "/assets/avatars/forastero1.webp",
+    "/assets/avatars/geras1.png": "/assets/avatars/geras1.webp",
+    "/assets/avatars/granjero1.png": "/assets/avatars/granjero1.webp",
+    "/assets/avatars/greta1.png": "/assets/avatars/greta1.webp",
+    "/assets/avatars/hector_medieval.png": "/assets/avatars/hector_medieval.webp",
+    "/assets/avatars/ivo1.png": "/assets/avatars/ivo1.webp",
+    "/assets/avatars/kael.png": "/assets/avatars/kael.webp",
+    "/assets/avatars/karmilla_civil.png": "/assets/avatars/karmilla_civil.webp",
+    "/assets/avatars/lothar1.png": "/assets/avatars/lothar1.webp",
+    "/assets/avatars/lyanwe1.png": "/assets/avatars/lyanwe1.webp",
+    "/assets/avatars/maese_ferro1.png": "/assets/avatars/maese_ferro1.webp",
+    "/assets/avatars/marek1.png": "/assets/avatars/marek1.webp",
+    "/assets/avatars/marta1.png": "/assets/avatars/marta1.webp",
+    "/assets/avatars/milo-orfanato-v1.png": "/assets/avatars/milo-orfanato-v1.webp",
+    "/assets/avatars/mira.png": "/assets/avatars/mira.webp",
+    "/assets/avatars/miranda1.png": "/assets/avatars/miranda1.webp",
+    "/assets/avatars/miro1.png": "/assets/avatars/miro1.webp",
+    "/assets/avatars/nadia1.png": "/assets/avatars/nadia1.webp",
+    "/assets/avatars/nadia_loba_regreso.png": "/assets/avatars/nadia_loba_regreso.webp",
+    "/assets/avatars/nico-orfanato-v1.png": "/assets/avatars/nico-orfanato-v1.webp",
+    "/assets/avatars/old_nessa1.png": "/assets/avatars/old_nessa1.webp",
+    "/assets/avatars/perrin1.png": "/assets/avatars/perrin1.webp",
+    "/assets/avatars/personajes/belios.png": "/assets/avatars/personajes/belios.webp",
+    "/assets/avatars/personajes/diara.png": "/assets/avatars/personajes/diara.webp",
+    "/assets/avatars/personajes/hernes.png": "/assets/avatars/personajes/hernes.webp",
+    "/assets/avatars/predicadora1.png": "/assets/avatars/predicadora1.webp",
+    "/assets/avatars/ralf1.png": "/assets/avatars/ralf1.webp",
+    "/assets/avatars/ree1.png": "/assets/avatars/ree1.webp",
+    "/assets/avatars/sable.png": "/assets/avatars/sable.webp",
+    "/assets/avatars/sacerdote_ciudadela-v1.png": "/assets/avatars/sacerdote_ciudadela-v1.webp",
+    "/assets/avatars/soldado1.png": "/assets/avatars/soldado1.webp",
+    "/assets/avatars/theron.png": "/assets/avatars/theron.webp",
+    "/assets/avatars/thrain1.png": "/assets/avatars/thrain1.webp",
+    "/assets/avatars/tobbin1.png": "/assets/avatars/tobbin1.webp",
+    "/assets/avatars/tomas1.png": "/assets/avatars/tomas1.webp",
+    "/assets/avatars/varin1.png": "/assets/avatars/varin1.webp",
+    "/assets/avatars/veltes1.png": "/assets/avatars/veltes1.webp",
+    "/assets/avatars/wren.png": "/assets/avatars/wren.webp",
+    "/assets/avatars/ysolda1.png": "/assets/avatars/ysolda1.webp"
+  },
+  "descartadas": {
+    "/assets/avatars/aldous1.png": {
+      "motivo": "convertida",
+      "sha256": "3fbcdffcc31e79e31a58cdd553e01315e99919fb4bfc0efd060fb29f1854fd7d"
+    },
+    "/assets/avatars/aldric1.png": {
+      "motivo": "convertida",
+      "sha256": "6bca6110afce1849fbee990109a8e46042761330f6851c9d3d0d8fcb638a1385"
+    },
+    "/assets/avatars/alindras1.png": {
+      "motivo": "convertida",
+      "sha256": "50f660e8f0219ad1f3bcce7e895de5a12cee4246a6d6248a25f2438e93e2d6dc"
+    },
+    "/assets/avatars/borin-v1.png": {
+      "motivo": "convertida",
+      "sha256": "e10f220223ed39d120283507e4f0101ffc885bf72deaa7be8fa53a875c7309eb"
+    },
+    "/assets/avatars/bram_joven1.png": {
+      "motivo": "convertida",
+      "sha256": "fd16f4835b420feabfd5a765542db51f3e848fe0978a9e37a181e2b3a99538d9"
+    },
+    "/assets/avatars/cedric1.png": {
+      "motivo": "convertida",
+      "sha256": "545ed25dbcc690f5bf28beb1ad6f8cdc2261cc05d31bb95c51bedb10d46a87ce"
+    },
+    "/assets/avatars/celia-v1.png": {
+      "motivo": "convertida",
+      "sha256": "dd96d9785b394bd8cb2ce68f17d70837b84a3f7de369168da85cce89f05f5bfb"
+    },
+    "/assets/avatars/coral1.png": {
+      "motivo": "convertida",
+      "sha256": "415e3b248043d02174fbc8c1525ff0d17eca9d0408366e53aa93566f0573e194"
+    },
+    "/assets/avatars/destigio-asalto-v1.png": {
+      "motivo": "convertida",
+      "sha256": "b44097ab7cb5ead6fdfaf26f57ded777b9710ec247d98e84e67bf58375fa21a4"
+    },
+    "/assets/avatars/dorian.png": {
+      "motivo": "convertida",
+      "sha256": "b6c0eb2fc17ee0cf804cbce399d5206a0f30ec4a10810fe7bdc423ebc1ced6b0"
+    },
+    "/assets/avatars/elric1.png": {
+      "motivo": "convertida",
+      "sha256": "c499bafdaed5b97ea605a9f1682b485fc05c05b9a62ef098d7d248134ec324cc"
+    },
+    "/assets/avatars/elyra.png": {
+      "motivo": "convertida",
+      "sha256": "0071e83fd7d97e06d1592e1f3d180cf1c57ae8333da8f8b58af0d0814aba27e4"
+    },
+    "/assets/avatars/enemies/alraune1.png": {
+      "motivo": "convertida",
+      "sha256": "fc09228cc6543af0992ecf8b56895454b85bd3e810e6ecc125717c4c44def266"
+    },
+    "/assets/avatars/enemies/arpia_negra1.png": {
+      "motivo": "convertida",
+      "sha256": "191a62f3d43fbda720be35ab150af55b4844cd2dfb879b22d6ed7d1af17ab2a3"
+    },
+    "/assets/avatars/enemies/asalto-coloso-v1.png": {
+      "motivo": "huérfana",
+      "sha256": "8761bc12647c409b2b31ce5944e7e5c679fd0b149b2c39e01e04914d55fc278d"
+    },
+    "/assets/avatars/enemies/asalto-dragon-jinete-v1.png": {
+      "motivo": "huérfana",
+      "sha256": "a88210d27b52d5b5f8c547ae39d9f053d815e79b086755399d18054fef983f05"
+    },
+    "/assets/avatars/enemies/asalto-dragon-v1.png": {
+      "motivo": "huérfana",
+      "sha256": "ce7253cef8ac973913a3a4ad7d742917b11afad232ffbcd10528ae3e3e100a29"
+    },
+    "/assets/avatars/enemies/asalto-grifo-v1.png": {
+      "motivo": "huérfana",
+      "sha256": "b1d29a6b8228292ecc4d5cc35243cd634c372b553934bebb2b1f633377cdb231"
+    },
+    "/assets/avatars/enemies/asalto-sabueso-v1.png": {
+      "motivo": "huérfana",
+      "sha256": "8856f6acc87ae8df96be0cf890477a11410dcb1016b546600249475edf9dea0a"
+    },
+    "/assets/avatars/enemies/asalto-serpiente-v1.png": {
+      "motivo": "huérfana",
+      "sha256": "281a74bb1bd349a00a8adaf42728426756649d3a437739e42f88d813da136c78"
+    },
+    "/assets/avatars/enemies/automata_guardia1.png": {
+      "motivo": "convertida",
+      "sha256": "34b289aebb06385123b494716b6740695cd56e899f80979fbd9eb0f4f35af306"
+    },
+    "/assets/avatars/enemies/bandido_costero1.png": {
+      "motivo": "convertida",
+      "sha256": "e80fdd737b117b34959a6fae78bb71362e1536246b83ae0121cfe18ef0e38df6"
+    },
+    "/assets/avatars/enemies/basilisco_ceniza1.png": {
+      "motivo": "convertida",
+      "sha256": "1a96dcb4656e98a9bb33c651510adc43d38ef4d695fc0d1621a691d8d2150c27"
+    },
+    "/assets/avatars/enemies/caballero_extenia1.png": {
+      "motivo": "convertida",
+      "sha256": "39be1d20a7c9e18b13578ebcc890412cd5c410faad0112802e4ad267a6756e7a"
+    },
+    "/assets/avatars/enemies/cangrejo_colosal1.png": {
+      "motivo": "convertida",
+      "sha256": "c2f7f50e712facaf0e015277126c8137618b871ff11cdab1f935048319ea84e9"
+    },
+    "/assets/avatars/enemies/centauro_bosque1.png": {
+      "motivo": "convertida",
+      "sha256": "4766521fbbc656c66b1fee02e11dfff1fd9dd643ad4217f201396c2573cc8c1d"
+    },
+    "/assets/avatars/enemies/ciclope_mutado1.png": {
+      "motivo": "convertida",
+      "sha256": "959685f4db7d5f21188f58bcd17c09fd2bb069b2343b566f791b2a64c273cfdc"
+    },
+    "/assets/avatars/enemies/cuervo-bosque-v1.png": {
+      "motivo": "convertida",
+      "sha256": "9ade7836628dd1685937f96b8710fe8e4e2e3fc3a7e7442585042662c32a9e9d"
+    },
+    "/assets/avatars/enemies/destigio1.png": {
+      "motivo": "huérfana",
+      "sha256": "e5797b4177f5848c23e38201ba3b10e200f41bd8454d4eaedc65ce75e768337a"
+    },
+    "/assets/avatars/enemies/dragontino_militar1.png": {
+      "motivo": "convertida",
+      "sha256": "8321e5905597aaa8be07c98a32dafc33c3a5fd3055b1067e0cc6a6649ceefc81"
+    },
+    "/assets/avatars/enemies/dron_quazelia1.png": {
+      "motivo": "convertida",
+      "sha256": "669ea45d19e8b307ebbfda23a2d2eaae7415fced7f3520c3e027ac880f9d4cc5"
+    },
+    "/assets/avatars/enemies/enemigo-arpia.png": {
+      "motivo": "convertida",
+      "sha256": "3c38e2409890713d03e7a10c72d78cb4c4e355cc038cf775b68f5795a1baa9a1"
+    },
+    "/assets/avatars/enemies/enemigo-asaltantes-asesinos.png": {
+      "motivo": "convertida",
+      "sha256": "1145e183051fd89f2c9a23cbe9e966a357beb539f925a6f7e194d91d589fc744"
+    },
+    "/assets/avatars/enemies/enemigo-asesinos-sectarios.png": {
+      "motivo": "convertida",
+      "sha256": "ead36dc5543c3f647d453996ab13f8b59c5c8740659a655f344a0e3fea79a86d"
+    },
+    "/assets/avatars/enemies/enemigo-aspirante-del-coliseo.png": {
+      "motivo": "convertida",
+      "sha256": "162cff1affa68bdcc912a2caf6fcc2ad28a32b31540595f45940f24005b7c591"
+    },
+    "/assets/avatars/enemies/enemigo-banshee-bruja-erratica.png": {
+      "motivo": "convertida",
+      "sha256": "0d027b39a463a160b26868d8e346b2fb9fb274398dca6ebf4375ea99337f7753"
+    },
+    "/assets/avatars/enemies/enemigo-basilisco.png": {
+      "motivo": "convertida",
+      "sha256": "fde5ba0356324f1c15b66bf79ecb585045cd19a33447ff6c6e8101fb7a17d4c7"
+    },
+    "/assets/avatars/enemies/enemigo-buitre-rapaz.png": {
+      "motivo": "convertida",
+      "sha256": "c7354728bd21af43b12098f88bcb6de00b52f5836f547d8bfa775f32d087c3cf"
+    },
+    "/assets/avatars/enemies/enemigo-cuervo-de-karmilla.png": {
+      "motivo": "convertida",
+      "sha256": "8e61515bbe55a86813f74798042f8d56def1eec73ad5e4398974471a00a1b3da"
+    },
+    "/assets/avatars/enemies/enemigo-demonio.png": {
+      "motivo": "convertida",
+      "sha256": "836847fc56ffefcece6088792e2c673cac986ef75a2d0013dba4ea33eea9bfa9"
+    },
+    "/assets/avatars/enemies/enemigo-destigio-ascendido.png": {
+      "motivo": "convertida",
+      "sha256": "fb2cf6321cc4dcbd2313c37f26b6baac4c54acbf09736457cb7243c86b59dfcd"
+    },
+    "/assets/avatars/enemies/enemigo-dolor.png": {
+      "motivo": "convertida",
+      "sha256": "33a35c826cbe478a0fe1916483b4f36cc186b051f42c69d0db87c2e413c6499f"
+    },
+    "/assets/avatars/enemies/enemigo-echidna.png": {
+      "motivo": "convertida",
+      "sha256": "e639dbf5d12765dc7cf8b9107987f0027cec68e25dfb16952d1026c708a88205"
+    },
+    "/assets/avatars/enemies/enemigo-fantasma-errante.png": {
+      "motivo": "convertida",
+      "sha256": "375eb23f520b28c515f813c5fe58c16e6318af2be61502038159570bd13f527f"
+    },
+    "/assets/avatars/enemies/enemigo-fauna-mutada.png": {
+      "motivo": "convertida",
+      "sha256": "da0dd9e76fb826fa052a275308a4f075a27ca641fb50a4fe19a57f27235096c3"
+    },
+    "/assets/avatars/enemies/enemigo-ghoul.png": {
+      "motivo": "convertida",
+      "sha256": "743fa803fc3bd036e14d47d358b72fca44552627255749ad8661cf02457c50a7"
+    },
+    "/assets/avatars/enemies/enemigo-goblin.png": {
+      "motivo": "convertida",
+      "sha256": "88f332d1d8e1b51ff6d8cc1b47c58a87de1d2e0e6499f452212b3ce39fe612ad"
+    },
+    "/assets/avatars/enemies/enemigo-guardi-n-de-arena.png": {
+      "motivo": "convertida",
+      "sha256": "e0271c85ebcb9b6a4b11277a50718bea3d751823b9c6ef172b1e844146c33bc8"
+    },
+    "/assets/avatars/enemies/enemigo-guerrero-del-coliseo.png": {
+      "motivo": "convertida",
+      "sha256": "598ce1c1c0ef6a5eef2946613f4a469ace449b6e2df1bc5f67267f6a7deef74e"
+    },
+    "/assets/avatars/enemies/enemigo-gusano-de-arena.png": {
+      "motivo": "convertida",
+      "sha256": "59e32da6cb638f204dfb1989ae7fd3a25f73edb65467221d6e37aaa2b60f2cb8"
+    },
+    "/assets/avatars/enemies/enemigo-karmilla-arp-a.png": {
+      "motivo": "convertida",
+      "sha256": "a44e344f40db240130f9999885531ea64e3192a485e13ee951d84098d9cc3ffa"
+    },
+    "/assets/avatars/enemies/enemigo-lich.png": {
+      "motivo": "convertida",
+      "sha256": "096b713c210298cd36765aa0ee7d6cb716d0a12ea1e605818065a94712a1ffa0"
+    },
+    "/assets/avatars/enemies/enemigo-lobo-l-der-del-huerto.png": {
+      "motivo": "convertida",
+      "sha256": "1bcc24a4e2ec8193c2ab905aebd2a420dbe2775de9d04641315f636f963cf737"
+    },
+    "/assets/avatars/enemies/enemigo-lobo.png": {
+      "motivo": "convertida",
+      "sha256": "2ba7c20624444fe52c8b3434d50cc767d4ce431ed0b241b17c7e797e1c15d758"
+    },
+    "/assets/avatars/enemies/enemigo-lothar-quimera.png": {
+      "motivo": "convertida",
+      "sha256": "11e7b5f7ef61c15a75d8bf120fc4338d45f12f9bebc10a6189bc696b0b7fb609"
+    },
+    "/assets/avatars/enemies/enemigo-manticora-menor.png": {
+      "motivo": "convertida",
+      "sha256": "6873374b070a79a47378bd0d2d106b68b06508e3e5be781eaabc2cc1ad8d9df9"
+    },
+    "/assets/avatars/enemies/enemigo-minotauro.png": {
+      "motivo": "convertida",
+      "sha256": "864795af710f37ed50b1210277481d508fb63b5c68273b786decfca10934bd1d"
+    },
+    "/assets/avatars/enemies/enemigo-morwena-grifo.png": {
+      "motivo": "convertida",
+      "sha256": "fc94aa846d12670b7adbdd681d27b19725442f73236dbf63d17e94a25531ecc0"
+    },
+    "/assets/avatars/enemies/enemigo-murcielago-de-obsidiana.png": {
+      "motivo": "convertida",
+      "sha256": "1a54e013f9d42ea95912642dc70367f8d378a55c48753d9d5fefd4e0f4174229"
+    },
+    "/assets/avatars/enemies/enemigo-oso-de-montanas.png": {
+      "motivo": "convertida",
+      "sha256": "539fcb665e4419a9e18c42053431e534de53ef465589db6462812228f67e9331"
+    },
+    "/assets/avatars/enemies/enemigo-perro-de-hueso-inspiracion-tipo-cubone.png": {
+      "motivo": "convertida",
+      "sha256": "8e3d190818a867a16896f2c070e7ad6d7f2e8b0bc4332d821330f5ed66ea87eb"
+    },
+    "/assets/avatars/enemies/enemigo-pie-grande-criptido.png": {
+      "motivo": "convertida",
+      "sha256": "f53bca96db2817b04d95885966fd2c937ec59fe62f30e2d2061a4df9f34bd20e"
+    },
+    "/assets/avatars/enemies/enemigo-piratas.png": {
+      "motivo": "convertida",
+      "sha256": "8b300f393f29eab04d5d617479126d4526a3abeb56628cf1d3b2be20efec64b5"
+    },
+    "/assets/avatars/enemies/enemigo-quimera-del-laboratorio.png": {
+      "motivo": "convertida",
+      "sha256": "f92bd97a4656b909c588636b5360a6244c303ce28690c17c9758bb9f9d9fbc44"
+    },
+    "/assets/avatars/enemies/enemigo-quimera.png": {
+      "motivo": "convertida",
+      "sha256": "6fd46ea68d51ba5e19febb85d701c22760350acdd2ec125921d1dc3ae0e48f93"
+    },
+    "/assets/avatars/enemies/enemigo-robot-centinela.png": {
+      "motivo": "convertida",
+      "sha256": "171d46e78fa92297ea57e1a600d467bba21207b0478ece14e7cdf4a023b245de"
+    },
+    "/assets/avatars/enemies/enemigo-robot-guardia.png": {
+      "motivo": "convertida",
+      "sha256": "9e2d24f130f44a8b3de930148312e2071913068ee35352ca97eda060165fd88a"
+    },
+    "/assets/avatars/enemies/enemigo-robot-jefe.png": {
+      "motivo": "convertida",
+      "sha256": "9424d898dd0a2e1ea7807004ef4a2d92ac2790053b3ab89c15bcf7a2b8ac51ba"
+    },
+    "/assets/avatars/enemies/enemigo-sectarios-clandestinos.png": {
+      "motivo": "convertida",
+      "sha256": "fe0042c38e19abe897b6bea3a996297d654f5b02e06de5f997d0d0962407df1e"
+    },
+    "/assets/avatars/enemies/enemigo-sirena.png": {
+      "motivo": "convertida",
+      "sha256": "26f53e960d58eb202930caaab347d05309639b836eefd3b3186d95942abc3583"
+    },
+    "/assets/avatars/enemies/enemigo-slime-negro.png": {
+      "motivo": "convertida",
+      "sha256": "a87fc00802a0c81763f2cb64cc9bf65300e0e818f833537f3e2a329ffb66cd50"
+    },
+    "/assets/avatars/enemies/enemigo-tibur-n-de-arena.png": {
+      "motivo": "convertida",
+      "sha256": "67165015805274cfe49a3cf7a88f912a7f87061219a7897cce57c99b8e67d241"
+    },
+    "/assets/avatars/enemies/enemigo-tristeza.png": {
+      "motivo": "convertida",
+      "sha256": "91ad896225e9e945737d12bc21d05b6171b20a548a7b5ed06d2d71d51639f21e"
+    },
+    "/assets/avatars/enemies/enemigo-troll.png": {
+      "motivo": "convertida",
+      "sha256": "ed1ac9bf029faa446c1d6c22151b062b99b0ecb3e39a4b814e62bc8534ba6071"
+    },
+    "/assets/avatars/enemies/enemigo-vampiro.png": {
+      "motivo": "convertida",
+      "sha256": "acd64ac1aad713c78eae7926fd8e13df8ea267f9e3cd3e5d589eba65f0f1a036"
+    },
+    "/assets/avatars/enemies/enemigo-veterano-del-coliseo.png": {
+      "motivo": "convertida",
+      "sha256": "01ceaf92494165c8d6fe02c9bb809f70490162f9b2887c9eb14ea6392b699a56"
+    },
+    "/assets/avatars/enemies/enemigo-ysolda-pose-da.png": {
+      "motivo": "convertida",
+      "sha256": "d5290a38119170afae6a6f505059d92a031ffa2d7531a77b8a3ba0044174496d"
+    },
+    "/assets/avatars/enemies/ent_joven1.png": {
+      "motivo": "convertida",
+      "sha256": "a34d22204230713c749c6a3b34175346fa618d082668604a8db205756a71cad1"
+    },
+    "/assets/avatars/enemies/espiritu_raiz1.png": {
+      "motivo": "convertida",
+      "sha256": "f80c26aba8f3b36edbfac2566dbd1081fa2aac277fe4f4cb2b854e690318ae1f"
+    },
+    "/assets/avatars/enemies/goblin1.png": {
+      "motivo": "convertida",
+      "sha256": "a9693d5631ef36c19043b35f6de3d8d1715a69413dedb67d62a3e89675f5fa50"
+    },
+    "/assets/avatars/enemies/goblin_arquero1.png": {
+      "motivo": "huérfana",
+      "sha256": "525444011378afc02dcb5a53d4c8a08f6db3d914888696c89229e27e942ab346"
+    },
+    "/assets/avatars/enemies/gorrak1.png": {
+      "motivo": "huérfana",
+      "sha256": "4944e13fff4e9183ba6c63e75a2577cdb15a625df7e5bc239a83585308b0ba86"
+    },
+    "/assets/avatars/enemies/harpia_salina1.png": {
+      "motivo": "convertida",
+      "sha256": "7bb30de4eb0078428d5db9d23b6c34e4db426767ef37d0403683e8c6d96d9dc4"
+    },
+    "/assets/avatars/enemies/jabali_acorazado1.png": {
+      "motivo": "convertida",
+      "sha256": "57c9366bcf1045328f2e60a268a5231b47d718471a07623284db486fd9a83b2d"
+    },
+    "/assets/avatars/enemies/karmilla1.png": {
+      "motivo": "huérfana",
+      "sha256": "dfdbaa6adccb4a31e1c442bce3fd93ccf9af22cf66e95097b6bc1e75bca15a85"
+    },
+    "/assets/avatars/enemies/karmilla_alterada.png": {
+      "motivo": "huérfana",
+      "sha256": "9993e09b51ef450ec6270d1edf0e86fe4a2aefa0a21aecdbfa0899b8937095e1"
+    },
+    "/assets/avatars/enemies/ladron-anime-v2.png": {
+      "motivo": "huérfana",
+      "sha256": "ae9bcd1ce2bd9cc43f8ff51ea95599bff06373ca43e52caa03615fc941065826"
+    },
+    "/assets/avatars/enemies/ladron_muelle1.png": {
+      "motivo": "convertida",
+      "sha256": "956a4077f07ef62161dbd10ab59df781722d3982471c1d093b31f4373e3b4c60"
+    },
+    "/assets/avatars/enemies/loba1.png": {
+      "motivo": "huérfana",
+      "sha256": "21187181dc0a567b1d6ad71235451f5dd8d85dc6204b06d0bd2a13119f6b3edf"
+    },
+    "/assets/avatars/enemies/lobo_salvaje1-nocturno.png": {
+      "motivo": "huérfana",
+      "sha256": "18dd1c2b7d5381f2f5520d8ba148c07ad3c3116404fdad24b5994896678ba96c"
+    },
+    "/assets/avatars/enemies/lobo_salvaje1.png": {
+      "motivo": "convertida",
+      "sha256": "05ca9fa06329c39c3436ca2c62564678bab8bd24377030111aaba4248c676d24"
+    },
+    "/assets/avatars/enemies/lucyfer-fase3.png": {
+      "motivo": "convertida",
+      "sha256": "db179a4665bf89824971d459c87e1ef14fe942f8b4043a5f79ad6cf05fd41ccf"
+    },
+    "/assets/avatars/enemies/mago_corte1.png": {
+      "motivo": "convertida",
+      "sha256": "e56377d7590e5a64cc3ebff19594bdfdb160fffc9f856762a2eae31fad18c135"
+    },
+    "/assets/avatars/enemies/manticora_costera1.png": {
+      "motivo": "convertida",
+      "sha256": "4dd4b3f3be63810738fe81d692831b9844c8f79b86e3a3eec33b90e451e74f75"
+    },
+    "/assets/avatars/enemies/morwena1.png": {
+      "motivo": "huérfana",
+      "sha256": "35d21843d2f094016bccb12bea3af5e066fc9f7de2be328f2979a665a5242ef5"
+    },
+    "/assets/avatars/enemies/occam1.png": {
+      "motivo": "huérfana",
+      "sha256": "fca4918dc448aa8e0f8b42cd8f70bcefea4c4a8ef172139aa9c4d5485929a599"
+    },
+    "/assets/avatars/enemies/orco_pescador1.png": {
+      "motivo": "convertida",
+      "sha256": "a17c0d673bfad30bd958a46bd8f78c470890aad6a161a5a0a304ce1871e36d19"
+    },
+    "/assets/avatars/enemies/quimera_miasma1.png": {
+      "motivo": "convertida",
+      "sha256": "ac741cab68bd5b80ca2fb04c474ef35a750d13f26423be36cc02bdb0fac8fe00"
+    },
+    "/assets/avatars/enemies/quimera_miasma1.webp": {
+      "motivo": "ilegible",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/assets/avatars/enemies/satiro_errante1.png": {
+      "motivo": "convertida",
+      "sha256": "127146a97df67a581aacf0737c53b648ed08a6276f437594926384b78196dc09"
+    },
+    "/assets/avatars/enemies/sectario_sombra1.png": {
+      "motivo": "convertida",
+      "sha256": "3e7620de068213d4a45fa11918600c55347b8bac2e46c8634b5b5b5bc185fed8"
+    },
+    "/assets/avatars/enemies/sirena_errante1.png": {
+      "motivo": "convertida",
+      "sha256": "9a7cac2a8f4a8e43ce69f2462a938c20044fb67e0cc14dc511134681d8fa8d3c"
+    },
+    "/assets/avatars/enemies/soldado_extenia1.png": {
+      "motivo": "convertida",
+      "sha256": "47544732f34a2ce59ab51f1d22295a3fa9dab631e3aeb9ede06e01fee3209664"
+    },
+    "/assets/avatars/enemies/soldado_extenia1_original.png": {
+      "motivo": "huérfana",
+      "sha256": "95a368cbf6aeb3d805393a8d27148137f4208efe78727445f530cab8ceaf028d"
+    },
+    "/assets/avatars/enemies/sombra_humana1.png": {
+      "motivo": "convertida",
+      "sha256": "2531165828e059a39fb92b5ec3c6e477edd70a65c8adfba2666e9d8a08209317"
+    },
+    "/assets/avatars/enemies/tiburon_arena_menor1.png": {
+      "motivo": "convertida",
+      "sha256": "d50f4252af93518ede8ddac0d83c14c8401a27e45f3ce40ef4094e840ffdff84"
+    },
+    "/assets/avatars/enemies/torreta_veltes1.png": {
+      "motivo": "convertida",
+      "sha256": "f49b0de989b2ac1f9246d782805a1fd07db300f32de1b869e49b4638dcd8e7f0"
+    },
+    "/assets/avatars/enemies/triton_costero1.png": {
+      "motivo": "convertida",
+      "sha256": "91e964e97109dca8c02c04d229f8b06ec6817b2eb3c1b0321ce367511f517243"
+    },
+    "/assets/avatars/enemies/troll1.png": {
+      "motivo": "convertida",
+      "sha256": "eef40b89fdc9a40f857db74708cb73b7e1280cc7c38db79804274b133b684c8f"
+    },
+    "/assets/avatars/forastero1.png": {
+      "motivo": "convertida",
+      "sha256": "e5797b4177f5848c23e38201ba3b10e200f41bd8454d4eaedc65ce75e768337a"
+    },
+    "/assets/avatars/geras1.png": {
+      "motivo": "convertida",
+      "sha256": "f5543477763e28bc193fdbf54c6ff529e5250e430ef9c92c1f7a7c95b49b80d8"
+    },
+    "/assets/avatars/granjero1.png": {
+      "motivo": "convertida",
+      "sha256": "f17f26faf6ac5de10f01eea1680fe7c5c5ed9cbf44760332f44d98ccef0e9950"
+    },
+    "/assets/avatars/greta1.png": {
+      "motivo": "convertida",
+      "sha256": "ff4f80978aabb5e0ed3e4a6fe4bbffd3301c8e351f8c5cd0ac150ff6f3918b15"
+    },
+    "/assets/avatars/hector_medieval.png": {
+      "motivo": "convertida",
+      "sha256": "f704cc8fe57549810d7e1e687c207f002455bdfbdd3b9a00fe7fc04326cd7264"
+    },
+    "/assets/avatars/ivo1.png": {
+      "motivo": "convertida",
+      "sha256": "0f25f0e558eb687c0eaafa4ee05e6f71ac24cc129d8d081a006ec700f4f8e44e"
+    },
+    "/assets/avatars/kael.png": {
+      "motivo": "convertida",
+      "sha256": "1f9219bced44c49733f70a0ce11956abfc447f20d98a80d1e4deb40acbdfbab5"
+    },
+    "/assets/avatars/karmilla_civil.png": {
+      "motivo": "convertida",
+      "sha256": "1bda547288652e8e24302b4e4d28ff9a74a9ee5e20e46f135924986079f3bf06"
+    },
+    "/assets/avatars/lia_quazelia1.png": {
+      "motivo": "huérfana",
+      "sha256": "219c977bdb3f1fe9dbf46a077ad979922012716f8c39d1be2a6621939560cd43"
+    },
+    "/assets/avatars/lothar1.png": {
+      "motivo": "convertida",
+      "sha256": "491477ecea8446e7f3467637ceaab809507c534ce4f5e7d815a5ac7a4e68cf4b"
+    },
+    "/assets/avatars/lyanwe1.png": {
+      "motivo": "convertida",
+      "sha256": "85bc86a93e44aad2f9f2600cc47eaffa76a6a20d0974bfb5bef59f7f33972acc"
+    },
+    "/assets/avatars/maese_ferro1.png": {
+      "motivo": "convertida",
+      "sha256": "b0f6aa290e1a6960a6597a68d25e8ac71d24b4e1fe4e956dfd19381a9e5dcf4c"
+    },
+    "/assets/avatars/marek1.png": {
+      "motivo": "convertida",
+      "sha256": "399c87b8f125d0e0f109f9a233f8f03d74de964fe8c65f6b166f0f7390bb9f78"
+    },
+    "/assets/avatars/marta1.png": {
+      "motivo": "convertida",
+      "sha256": "7e0b502072e890d71d473676d37debcfbd23c9ed9eeab98733c1fcf0febeee10"
+    },
+    "/assets/avatars/milo-orfanato-v1.png": {
+      "motivo": "convertida",
+      "sha256": "dad54fd8a3e2ed8cac6d5410b66ac3b47fe7b4d9361f3631096f6411b4db8d64"
+    },
+    "/assets/avatars/mira.png": {
+      "motivo": "convertida",
+      "sha256": "6c64d8204607829239005c859ca5c01d1917f2ece92527b795279accc58985d9"
+    },
+    "/assets/avatars/miranda1.png": {
+      "motivo": "convertida",
+      "sha256": "6ab755774313e7fdb619fdb3c4b61985cf418b3127b18cb9ceb654181bb9c7de"
+    },
+    "/assets/avatars/miro1.png": {
+      "motivo": "convertida",
+      "sha256": "99e3bc6da25961f9e2334b3e0f4f9a083f785d87c0a9a75d952f796015cb1dac"
+    },
+    "/assets/avatars/nadia1.png": {
+      "motivo": "convertida",
+      "sha256": "f6bc11cc850c8f7079bf406573c2613f48f8378110bf5bf643f6b707dc98dc09"
+    },
+    "/assets/avatars/nadia_loba_regreso.png": {
+      "motivo": "convertida",
+      "sha256": "a7b4b5feda13f31fda9c39d23a54f00f6f74f65de6ae06f431eb084c9dcf81b6"
+    },
+    "/assets/avatars/nico-orfanato-v1.png": {
+      "motivo": "convertida",
+      "sha256": "6ae1c6efbf29244e219742578bd2232a82e7ccf786316ab13a5be98ba2e818f8"
+    },
+    "/assets/avatars/old_nessa1.png": {
+      "motivo": "convertida",
+      "sha256": "29e27871986c186a0f1d53178568f9a313ea6c59102b26c89b4e1bcfc44b40a4"
+    },
+    "/assets/avatars/perrin1.png": {
+      "motivo": "convertida",
+      "sha256": "049badae4a6c9bc629ac4e44a3dd04725792de4e8128d132496ea14fc83bb734"
+    },
+    "/assets/avatars/personajes/aeren_slevferia.webp": {
+      "motivo": "placeholder",
+      "sha256": "2e3c3a3f25f14959a9c925741f3e3025442d9fc6f3927edef9af9abbcfd221e3"
+    },
+    "/assets/avatars/personajes/amaro_ballenar.webp": {
+      "motivo": "placeholder",
+      "sha256": "148b524a88eb045b5e7eb7c16471192dd3ef976e8aea3420950da373208de5d2"
+    },
+    "/assets/avatars/personajes/arven_rovena.webp": {
+      "motivo": "placeholder",
+      "sha256": "633d16e4c3b8a1cc6c571d76fa77f7b5cafff6fb5860b023fff64fe15e94553e"
+    },
+    "/assets/avatars/personajes/asani_quazelia.webp": {
+      "motivo": "placeholder",
+      "sha256": "f5440ec91fa42291b010b257d72e86ec5ad78cc340a47cc22704c240fca9a423"
+    },
+    "/assets/avatars/personajes/belios.png": {
+      "motivo": "convertida",
+      "sha256": "ff22f6c38bd3ee80fccca92230ecc47232d618ba799ff77b1a04e04785f195e3"
+    },
+    "/assets/avatars/personajes/bruna_wyndmere.webp": {
+      "motivo": "placeholder",
+      "sha256": "a1ffb8ac50b4ee05cb975b58fe6b2c21d413a71f3ad8dd53738d660ccbf0869c"
+    },
+    "/assets/avatars/personajes/celin_lumensia.webp": {
+      "motivo": "placeholder",
+      "sha256": "da05e96752d024c0da78785572bfaa76d95058b5d29306888a1a93decfe6bb6c"
+    },
+    "/assets/avatars/personajes/darel_extenia.webp": {
+      "motivo": "placeholder",
+      "sha256": "18a3b5eae8cceecde286c6511cd226d4e45a3c67f6936be04c63cacf2498cfe6"
+    },
+    "/assets/avatars/personajes/denko_quazelia.webp": {
+      "motivo": "placeholder",
+      "sha256": "bcc8d4c3fbfc9bcbd462a62e63c9354ebf5a296f8dbbb07e757d45c2d2c9e815"
+    },
+    "/assets/avatars/personajes/diara.png": {
+      "motivo": "convertida",
+      "sha256": "b8354bfde973b2d96615962fa8f33283ef7529005a32ba794b1236adf4847abc"
+    },
+    "/assets/avatars/personajes/dima_wyndmere.webp": {
+      "motivo": "placeholder",
+      "sha256": "46b762fffc98261c431387ab39678571c42c1beb47f93fbb32f6bfa1486b79f4"
+    },
+    "/assets/avatars/personajes/eiran_lumensia.webp": {
+      "motivo": "placeholder",
+      "sha256": "25dd6281e589eea0175bc307e2aea0ce608977891958dbf50766a4247af968d2"
+    },
+    "/assets/avatars/personajes/eldan_rovena.webp": {
+      "motivo": "placeholder",
+      "sha256": "0b0061148d4da7375e99bee23222cdd7d7791812e992728a633639586b41e3e6"
+    },
+    "/assets/avatars/personajes/fael_wyndmere.webp": {
+      "motivo": "placeholder",
+      "sha256": "1dda31817cfa1a468f7275ab0ddd411218c1ded2147af639163aa1b590e79487"
+    },
+    "/assets/avatars/personajes/gisel_rovena.webp": {
+      "motivo": "placeholder",
+      "sha256": "fe7219879df75f86cd69e700cc89897da6963c01d8d4366deb20a3158315ee6c"
+    },
+    "/assets/avatars/personajes/hernes.png": {
+      "motivo": "convertida",
+      "sha256": "8ca27b71dbf8665e6599994ff3af083562e01a29e95f9999b9fd618bd79620ff"
+    },
+    "/assets/avatars/personajes/ilis_rovena.webp": {
+      "motivo": "placeholder",
+      "sha256": "3502914fda889c94fce4b85984ae7ba200d8ce889eb1bfc3890d4ae560e9f7d0"
+    },
+    "/assets/avatars/personajes/leda_ballenar.webp": {
+      "motivo": "placeholder",
+      "sha256": "79b2e8c3c3479790d076e530fa94d4e12531a1f161d5251cda0e7a7ce4d7f8c6"
+    },
+    "/assets/avatars/personajes/lurea_slevferia.webp": {
+      "motivo": "placeholder",
+      "sha256": "9d62c1c8440bf46977fa0dab4bfd1650617340e5bf5ae2dbc2f4e39e89fef509"
+    },
+    "/assets/avatars/personajes/maura_rovena.webp": {
+      "motivo": "placeholder",
+      "sha256": "17092aaafb64454741e5ee80a31ff5e40bb66aada94b398327dffea47ab37904"
+    },
+    "/assets/avatars/personajes/nela_wyndmere.webp": {
+      "motivo": "placeholder",
+      "sha256": "b44540b9c1165da739c7ac07141aa30ed3b139787b012736839671bd48bb0e4a"
+    },
+    "/assets/avatars/personajes/nima_extenia.webp": {
+      "motivo": "placeholder",
+      "sha256": "67785e29dc53b40d71e9ef2216434313e931b0e88592cd2eb64b0b2cbd54cdad"
+    },
+    "/assets/avatars/personajes/osa_lumensia.webp": {
+      "motivo": "placeholder",
+      "sha256": "86fa009e566c839f36c4934084073e77ecb55328bbb29cfd0436b23228b6e3b4"
+    },
+    "/assets/avatars/personajes/rema_rovena.webp": {
+      "motivo": "placeholder",
+      "sha256": "f84dcf23b4acbecd30520b8e26c21cd809548a4a153428fb390c2f65d48aef3c"
+    },
+    "/assets/avatars/personajes/safira_quazelia.webp": {
+      "motivo": "placeholder",
+      "sha256": "854c6df8dabbda4f6b1ce4833b909ab3c795e53bf65b7a1d46f10c921feb790f"
+    },
+    "/assets/avatars/personajes/selme_slevferia.webp": {
+      "motivo": "placeholder",
+      "sha256": "89760f7276d0944250e36cf78d3b88dca784b77f1cf5b4653c8a9a8ab43d7f4c"
+    },
+    "/assets/avatars/personajes/soren_wyndmere.webp": {
+      "motivo": "placeholder",
+      "sha256": "178b430f62efc997a0a84da32fb7bcfef118275d77c2d113f6987f10cda418de"
+    },
+    "/assets/avatars/personajes/temba_quazelia.webp": {
+      "motivo": "placeholder",
+      "sha256": "8e62a4ef86a8a2c99fe9086be5a991b78633f012e59dc0f5f7c410fed927bcbe"
+    },
+    "/assets/avatars/personajes/tessa_ballenar.webp": {
+      "motivo": "placeholder",
+      "sha256": "2412605da85b1e69c64518d646b189a69a318fa800cc5003d28293e3e7edc3e8"
+    },
+    "/assets/avatars/personajes/torven_extenia.webp": {
+      "motivo": "placeholder",
+      "sha256": "07a2522c798e3140bae928c8fb704afe1ce8919230f9c46822d2d5e1cba3aa3f"
+    },
+    "/assets/avatars/personajes/ulda_extenia.webp": {
+      "motivo": "placeholder",
+      "sha256": "676fb9614c04d1fd4bf7c7cede159cf8a014716f8ed9c772654cb34d06f45089"
+    },
+    "/assets/avatars/personajes/varek_slevferia.webp": {
+      "motivo": "placeholder",
+      "sha256": "3c9498e0f3e23bf765bdb25e3a76de0ab32115ece56d3fc2ef26297a16f01b2c"
+    },
+    "/assets/avatars/personajes/vec_bal_bela.webp": {
+      "motivo": "placeholder",
+      "sha256": "67c3cf2c1701f7bdc802cfbe1879e41b44b41dcc6126ed0d01b238118fd88170"
+    },
+    "/assets/avatars/personajes/vec_bal_bento.webp": {
+      "motivo": "placeholder",
+      "sha256": "97b55cc6d43418d5c1da6a02531db81b670c85de9787e4baa31e9a6985ba6c8e"
+    },
+    "/assets/avatars/personajes/vec_bal_calen.webp": {
+      "motivo": "placeholder",
+      "sha256": "218d0abd118e11ad1024f86193b9aff4bce3e374b0d3ebdde34fa98fe242e303"
+    },
+    "/assets/avatars/personajes/vec_bal_eume.webp": {
+      "motivo": "placeholder",
+      "sha256": "81259aedf69aae8d52d9b7b74dd29c26793534361507a292d07714fc4851483d"
+    },
+    "/assets/avatars/personajes/vec_bal_falen.webp": {
+      "motivo": "placeholder",
+      "sha256": "e4bda37aa85b0e61a5a9655c3fc6fe04908e218d739af9efee20f4083f31aa5b"
+    },
+    "/assets/avatars/personajes/vec_bal_iria.webp": {
+      "motivo": "placeholder",
+      "sha256": "9760263915775d883e25555835454782245a79f2a7ff7814c4d464df4b7507ab"
+    },
+    "/assets/avatars/personajes/vec_bal_isen.webp": {
+      "motivo": "placeholder",
+      "sha256": "03ff0c6e66c8697fa2cef020f8fd77c248064d4ed1e8165a3a70049d230f610a"
+    },
+    "/assets/avatars/personajes/vec_bal_juna.webp": {
+      "motivo": "placeholder",
+      "sha256": "fd0f5be7398f47d0452e07746a4cda0b3d40f5b2320582c9711a8dce4128e122"
+    },
+    "/assets/avatars/personajes/vec_bal_leris.webp": {
+      "motivo": "placeholder",
+      "sha256": "2bd499a3eca0bc2d38a50613657034c49f014d2965f1be4be3de17860d98e5f9"
+    },
+    "/assets/avatars/personajes/vec_bal_lisel.webp": {
+      "motivo": "placeholder",
+      "sha256": "8e9190fa0081e5ac10914f14ff701ea9140d684ae9cae621608a722fbf27e33d"
+    },
+    "/assets/avatars/personajes/vec_bal_naldo.webp": {
+      "motivo": "placeholder",
+      "sha256": "bbb1d6e0661965c89a4da6e5190ff24b574da6dabfbd6e0a491bdb5a026bb2cd"
+    },
+    "/assets/avatars/personajes/vec_bal_nay.webp": {
+      "motivo": "placeholder",
+      "sha256": "c5b1e3111b03b38386474e4d2b3f868254e66b55cf330694ef7113a55ccf0035"
+    },
+    "/assets/avatars/personajes/vec_bal_neris.webp": {
+      "motivo": "placeholder",
+      "sha256": "8fa5b0a770c1c1da7ec987d9350d018946c13114972e2ab4441e6edf3cf1040d"
+    },
+    "/assets/avatars/personajes/vec_bal_nuban.webp": {
+      "motivo": "placeholder",
+      "sha256": "4a63f39ba6e48d766d3de7f52832b88baa2685f9ffd80b8a80dfd2fd6d7b1196"
+    },
+    "/assets/avatars/personajes/vec_bal_odel.webp": {
+      "motivo": "placeholder",
+      "sha256": "efa5341d03b970f189add043496588afb5bf5a08ebb341b84d807ea97431b25e"
+    },
+    "/assets/avatars/personajes/vec_bal_otil.webp": {
+      "motivo": "placeholder",
+      "sha256": "41eecfe9a4d59226cf8989e2dd8310f3fbf8b6122afff5ca65cccfc8bb2deed8"
+    },
+    "/assets/avatars/personajes/vec_bal_runa.webp": {
+      "motivo": "placeholder",
+      "sha256": "cf3c0e02a97586194806fcfbd893d8236db7dc74d000889346db625cffa08c0e"
+    },
+    "/assets/avatars/personajes/vec_bal_selda.webp": {
+      "motivo": "placeholder",
+      "sha256": "841b43af08f7ff425af5457510658ed8e303da501de852efb3f0ef5f1a022317"
+    },
+    "/assets/avatars/personajes/vec_bal_senae.webp": {
+      "motivo": "placeholder",
+      "sha256": "c9d6e6234562d22806fe3271e62ffd8477e8ba714f1bf8c32a3c8c1568aeb828"
+    },
+    "/assets/avatars/personajes/vec_bal_toria.webp": {
+      "motivo": "placeholder",
+      "sha256": "f71844b76f347e09ba72e9c65567d4ad277f38b37d109a32d109bbd63436938f"
+    },
+    "/assets/avatars/personajes/vec_ext_anira.webp": {
+      "motivo": "placeholder",
+      "sha256": "119eb5301452df577148733a12a4b3a6fe0343b7b2dc7b1b4381302b8aec2403"
+    },
+    "/assets/avatars/personajes/vec_ext_asha.webp": {
+      "motivo": "placeholder",
+      "sha256": "1386e15524eb23345a2bfede6727ccf2559520ea85ca1fcee57e39c8b1aef3c5"
+    },
+    "/assets/avatars/personajes/vec_ext_bira.webp": {
+      "motivo": "placeholder",
+      "sha256": "aca2b8af04882271f30b66d0e95682c06bdebdeada1ae17a453b323da90e44e0"
+    },
+    "/assets/avatars/personajes/vec_ext_eira.webp": {
+      "motivo": "placeholder",
+      "sha256": "b0a31dbf754c8fed1413229812db8e14c687289c4e49e946bbe125ab1543ea5f"
+    },
+    "/assets/avatars/personajes/vec_ext_ilven.webp": {
+      "motivo": "placeholder",
+      "sha256": "bc436d238c06f0eb98ba49591d7979d3e0fee825796499e6750fd90a6b5debef"
+    },
+    "/assets/avatars/personajes/vec_ext_kalen.webp": {
+      "motivo": "placeholder",
+      "sha256": "4e75c3c9359817cbdc682ac074fcd8854e07f5e9b1c6a7118c2c2169b0477a77"
+    },
+    "/assets/avatars/personajes/vec_ext_kera.webp": {
+      "motivo": "placeholder",
+      "sha256": "7182606dbba8ca7d361b7a6b8852270f0e49aee9ebb0c4e4b366eb5364d03625"
+    },
+    "/assets/avatars/personajes/vec_ext_kor.webp": {
+      "motivo": "placeholder",
+      "sha256": "88319d51678f6e7c81ec5d04ec6a0515a73478d9f2ca3fb662aa80748f018194"
+    },
+    "/assets/avatars/personajes/vec_ext_orven.webp": {
+      "motivo": "placeholder",
+      "sha256": "aff726f947010f8f70c9de7ba9dcf83b2ac1af3aedf4175f7c69ea89b8a6e635"
+    },
+    "/assets/avatars/personajes/vec_ext_ova.webp": {
+      "motivo": "placeholder",
+      "sha256": "7ad450489ed596dcdcd0fcbcd3a03621263c4a585c5ed61974fb98143bbc2631"
+    },
+    "/assets/avatars/personajes/vec_ext_ralena.webp": {
+      "motivo": "placeholder",
+      "sha256": "5b852abe55a5b06e07c6dbd3448f3d8d772148dc6cd46655445f8cb983e7bd23"
+    },
+    "/assets/avatars/personajes/vec_ext_rovel.webp": {
+      "motivo": "placeholder",
+      "sha256": "e8e3ca46ae7e4bf562dca2a945609b1ab4c860e2d17d96b619fcb2726569e6a0"
+    },
+    "/assets/avatars/personajes/vec_ext_ruma.webp": {
+      "motivo": "placeholder",
+      "sha256": "1718f86213cb72e0b95d3c93b7656aa180b655b13e2442aaab1dba17aed398f5"
+    },
+    "/assets/avatars/personajes/vec_ext_sen.webp": {
+      "motivo": "placeholder",
+      "sha256": "d3c8e7fd81a2dc712d708b21d70c76f73c7439459eb8c45920bde2cccc406247"
+    },
+    "/assets/avatars/personajes/vec_ext_sena.webp": {
+      "motivo": "placeholder",
+      "sha256": "f68142759488f9308ad370267a6639d6856fdf6f34870cbe22ecda0efa7c030a"
+    },
+    "/assets/avatars/personajes/vec_ext_turen.webp": {
+      "motivo": "placeholder",
+      "sha256": "94de886b4b3d32480e34689ef5a8e1214b855ea50724efe9b2abccb06dbd6f86"
+    },
+    "/assets/avatars/personajes/vec_lum_aneth.webp": {
+      "motivo": "placeholder",
+      "sha256": "4bad42dfaf174714d7c749abc05d6d01e77dc91f0022931340c7f7ab5fdf36e0"
+    },
+    "/assets/avatars/personajes/vec_lum_ceria.webp": {
+      "motivo": "placeholder",
+      "sha256": "4930237839ea1cb5a1bfecb21fc87d757c8c934e6622bddc263ec4d7bd181b2b"
+    },
+    "/assets/avatars/personajes/vec_lum_darelien.webp": {
+      "motivo": "placeholder",
+      "sha256": "8c8d330f7cba27e080f573dfe8f778a6898bb7e30dc83536e83dd3ef72152c1a"
+    },
+    "/assets/avatars/personajes/vec_lum_elenia.webp": {
+      "motivo": "placeholder",
+      "sha256": "c6aa70f5dc2e4ef651e7e9beffbc0e06b87636479a28b287fd85dd93654a5aec"
+    },
+    "/assets/avatars/personajes/vec_lum_feia.webp": {
+      "motivo": "placeholder",
+      "sha256": "787937c59c58362c6dc1d3780d97a64288d460e8959bf1032cb2c43a7358693f"
+    },
+    "/assets/avatars/personajes/vec_lum_galen.webp": {
+      "motivo": "placeholder",
+      "sha256": "3ff11529109c85ca666ef61795142a559398ad79746c64ce59e487ffccb87fc6"
+    },
+    "/assets/avatars/personajes/vec_lum_iriael.webp": {
+      "motivo": "placeholder",
+      "sha256": "f00bcbc80fc51e6a7999e6c5b1ce9442cfbc8495ba933e3d4b4dd2fabd5fcd7a"
+    },
+    "/assets/avatars/personajes/vec_lum_iver.webp": {
+      "motivo": "placeholder",
+      "sha256": "617ae304cb62109118f8178a87008cd214081fcdf6e5f0a8ae90f291250fb6b4"
+    },
+    "/assets/avatars/personajes/vec_lum_lerisna.webp": {
+      "motivo": "placeholder",
+      "sha256": "2e352d90a0da0bbd9ec732c9cabe82e992467e2651c94ee3c0af0ed548ec7e8c"
+    },
+    "/assets/avatars/personajes/vec_lum_naire.webp": {
+      "motivo": "placeholder",
+      "sha256": "7636e97d044d49850d2d60d1c5ac44f437e2d31fef885bf55307c40419610034"
+    },
+    "/assets/avatars/personajes/vec_lum_narel.webp": {
+      "motivo": "placeholder",
+      "sha256": "f4d262f0fc5e07f092e0fca5c1d151aadd31f28d43c79c63416a200638b7f9ce"
+    },
+    "/assets/avatars/personajes/vec_lum_oden.webp": {
+      "motivo": "placeholder",
+      "sha256": "73c5f08836daab39b5bb5752a63c59c3610a1572ccdd0f102ec452516f6ddbf1"
+    },
+    "/assets/avatars/personajes/vec_lum_orian.webp": {
+      "motivo": "placeholder",
+      "sha256": "d5f381d034bf4c8fc234b18434e68d83e05879fd0bfffc29f93be1881bc9849e"
+    },
+    "/assets/avatars/personajes/vec_lum_risel.webp": {
+      "motivo": "placeholder",
+      "sha256": "a39989fe0f59cbe879418f39d9ef192abd1cfe5b3ef8a846bbf95161baff808b"
+    },
+    "/assets/avatars/personajes/vec_lum_sela.webp": {
+      "motivo": "placeholder",
+      "sha256": "d5dc3929a9ef309a9c964bccac2aac5888b41331d89fefce50d0daee3ac674fb"
+    },
+    "/assets/avatars/personajes/vec_lum_taren.webp": {
+      "motivo": "placeholder",
+      "sha256": "32f4f7be0b73362792215665b575c045728ca1b96ca4b1e83ed550609ec69bd3"
+    },
+    "/assets/avatars/personajes/vec_lum_tiria.webp": {
+      "motivo": "placeholder",
+      "sha256": "84b771bcfb707865124f4ed968aa68d4d270d5c219ae59bea2dc5a54a006a2c6"
+    },
+    "/assets/avatars/personajes/vec_lum_uren.webp": {
+      "motivo": "placeholder",
+      "sha256": "96d1c07afda44c68c8da8629c2b40a5107d12c7b45423bb8bbde030eb4ff0587"
+    },
+    "/assets/avatars/personajes/vec_lum_uria.webp": {
+      "motivo": "placeholder",
+      "sha256": "76bc3723ec1367e25310ee7b47eaf66c9fc1e3931cc8c2c531cb3ffa6a6b64ba"
+    },
+    "/assets/avatars/personajes/vec_lum_yuren.webp": {
+      "motivo": "placeholder",
+      "sha256": "cbb5d12acb1a505a04049cd8cfcd8ca8e0d118f3c5ddd62f323a2b06ccde255a"
+    },
+    "/assets/avatars/personajes/vec_qaz_amali.webp": {
+      "motivo": "placeholder",
+      "sha256": "9823c824d176f5e84dd0c598547196572820fa3d4694187e726ee3561f543692"
+    },
+    "/assets/avatars/personajes/vec_qaz_badu.webp": {
+      "motivo": "placeholder",
+      "sha256": "be6dd792be83ebac055a4c081f7e5966d63b9bbc25f758c0c95a060f71ee1c53"
+    },
+    "/assets/avatars/personajes/vec_qaz_beni.webp": {
+      "motivo": "placeholder",
+      "sha256": "f2539cbea7c1925eee4745afbeec1e0f0c875463be089c4ef605a13f74b80333"
+    },
+    "/assets/avatars/personajes/vec_qaz_kena.webp": {
+      "motivo": "placeholder",
+      "sha256": "8be5f7d227e43f09260aaac18ed864b9f38000b516ea499c250782dba4999070"
+    },
+    "/assets/avatars/personajes/vec_qaz_kesi.webp": {
+      "motivo": "placeholder",
+      "sha256": "a470ca1cd0f63c610e7cf15c4d8fe439ee21773b9a0addf3dceb1c4f11c5597c"
+    },
+    "/assets/avatars/personajes/vec_qaz_kito.webp": {
+      "motivo": "placeholder",
+      "sha256": "69b7c03de3de2b5c8d827e74ba769592479cf722ff6d19c0df266fc8319d9248"
+    },
+    "/assets/avatars/personajes/vec_qaz_lumo.webp": {
+      "motivo": "placeholder",
+      "sha256": "83dd0309d8f6fac333843b4f5ec01168dec78bdd24dc07bf577af8b94be74180"
+    },
+    "/assets/avatars/personajes/vec_qaz_makena.webp": {
+      "motivo": "placeholder",
+      "sha256": "17a07bce681ae95a1a51558c277bf2c010b4103d1c3ac7026d66559969e83ebb"
+    },
+    "/assets/avatars/personajes/vec_qaz_mosi.webp": {
+      "motivo": "placeholder",
+      "sha256": "56d95ee83c68c6ef819d26eb2d040bf552805d6da8742547b80579fce7441eef"
+    },
+    "/assets/avatars/personajes/vec_qaz_nessae.webp": {
+      "motivo": "placeholder",
+      "sha256": "a9cc020fb80aad556e7352feeea92102890c21ac44322b9b0127f81ddfc72451"
+    },
+    "/assets/avatars/personajes/vec_qaz_nia.webp": {
+      "motivo": "placeholder",
+      "sha256": "b93127a06071eeba622ffa75d6f519bc68cad0ccd01d4f812b3ae42a67561a0e"
+    },
+    "/assets/avatars/personajes/vec_qaz_nuru.webp": {
+      "motivo": "placeholder",
+      "sha256": "46bc7f6bf923d2f0b51852a073f502950e0570619f49125fa5c22c2eb1e3568e"
+    },
+    "/assets/avatars/personajes/vec_qaz_oba.webp": {
+      "motivo": "placeholder",
+      "sha256": "adf96772a89451a9f4bc95e34845beaaeef40623059b2aca617155df42f48246"
+    },
+    "/assets/avatars/personajes/vec_qaz_sani.webp": {
+      "motivo": "placeholder",
+      "sha256": "2cfa5e1fbe3c7254ef32a56fc6a0627343b9a102d64e725a5bd505b7daf8f4b4"
+    },
+    "/assets/avatars/personajes/vec_qaz_sefu.webp": {
+      "motivo": "placeholder",
+      "sha256": "4e8633ad5c1e98c7843f4c6c7a0ed1801b81c905c250a895ecd04f38b6d96b1a"
+    },
+    "/assets/avatars/personajes/vec_qaz_suli.webp": {
+      "motivo": "placeholder",
+      "sha256": "46dcb74ba2415eb137812cec6ef8edfadeb282002252a2396f8e1426ebd1f734"
+    },
+    "/assets/avatars/personajes/vec_qaz_tavi.webp": {
+      "motivo": "placeholder",
+      "sha256": "4c4450d284efb572eb2ead682be6f3eca0eb5953968afc2fb8138ceb0ed5f938"
+    },
+    "/assets/avatars/personajes/vec_qaz_tayo.webp": {
+      "motivo": "placeholder",
+      "sha256": "c3e459970430cab171b5c8cf4b8a369bf75d8e7513b47b5195808cff006916df"
+    },
+    "/assets/avatars/personajes/vec_qaz_yemi.webp": {
+      "motivo": "placeholder",
+      "sha256": "ed65cab6b190fb51a4c655ecc68f7e520b2c7dbbfef0a145dfe95bdc859cead5"
+    },
+    "/assets/avatars/personajes/vec_qaz_zuri.webp": {
+      "motivo": "placeholder",
+      "sha256": "d6fa84349884155e3d18bf367d3bc9ae823509a1ad3a2e7fc726f4e35a76e5fb"
+    },
+    "/assets/avatars/personajes/vec_rov_ada.webp": {
+      "motivo": "placeholder",
+      "sha256": "4349f0821aa1b4d449a997040c9952f875bcc424a5ac460d9eae5c4c6129d01a"
+    },
+    "/assets/avatars/personajes/vec_rov_belda.webp": {
+      "motivo": "placeholder",
+      "sha256": "8a93046eb98a4b8b45601062d29cb64b8098f618ac5fccf8349baebb2dfc18bd"
+    },
+    "/assets/avatars/personajes/vec_rov_cair.webp": {
+      "motivo": "placeholder",
+      "sha256": "e3266f851cc3cf7ec6d9712dd98f4f18d46135c4dc88acde4f4aac602431a48a"
+    },
+    "/assets/avatars/personajes/vec_rov_dava.webp": {
+      "motivo": "placeholder",
+      "sha256": "f4aa420d6e7ee7c1c60d17e37c798691425d57cb5042152f1af4c892cc915dc1"
+    },
+    "/assets/avatars/personajes/vec_rov_enia.webp": {
+      "motivo": "placeholder",
+      "sha256": "09b01d5e4160f575f3220d3d717b01743c437b7dd52debdedc962e9778790f48"
+    },
+    "/assets/avatars/personajes/vec_rov_fedir.webp": {
+      "motivo": "placeholder",
+      "sha256": "4d1ea964236e5dfa9f0391a5779ecd44fb6d47bbfe45072bb2b415249cb84ec1"
+    },
+    "/assets/avatars/personajes/vec_rov_haden.webp": {
+      "motivo": "placeholder",
+      "sha256": "24c97f8bf56c7e56270ca347d0a54139dc3098762338d4f1b12523c04c99cb69"
+    },
+    "/assets/avatars/personajes/vec_rov_ilan.webp": {
+      "motivo": "placeholder",
+      "sha256": "4ca68caf9abacb57412eec9bf1191b725614027b378d47dee87809f74be60f51"
+    },
+    "/assets/avatars/personajes/vec_rov_irsa.webp": {
+      "motivo": "placeholder",
+      "sha256": "2216e3cbd103b1a73360672b12e1352141996129b0d6e27c5917836a909d5b63"
+    },
+    "/assets/avatars/personajes/vec_rov_len.webp": {
+      "motivo": "placeholder",
+      "sha256": "a4636085b424fc20b1a22cc2879d3f2be3ba34009f4690c319d73f1da5f658e5"
+    },
+    "/assets/avatars/personajes/vec_rov_luria.webp": {
+      "motivo": "placeholder",
+      "sha256": "fc69f06ce4bcce2fe4e454ab1cecebc6a03130bfa6dfcfa6b6553f49c39e1157"
+    },
+    "/assets/avatars/personajes/vec_rov_meva.webp": {
+      "motivo": "placeholder",
+      "sha256": "43b1b51d866536ef1b505fbfacd1d9e8e7b5636ee87fcf4c5d38a880412f186c"
+    },
+    "/assets/avatars/personajes/vec_rov_naro.webp": {
+      "motivo": "placeholder",
+      "sha256": "594ffdedeaa214e5e9ffb70c87c96310071303549188df00daf7d7aeef3a3abf"
+    },
+    "/assets/avatars/personajes/vec_rov_nolen.webp": {
+      "motivo": "placeholder",
+      "sha256": "532efc9494820a72638c58a445a936854aa61b68a1139b66797a50de9e5e2ba3"
+    },
+    "/assets/avatars/personajes/vec_rov_orbel.webp": {
+      "motivo": "placeholder",
+      "sha256": "36b32661643912dad8560a015d628215f4b32c868d297d928122270b1414c7c4"
+    },
+    "/assets/avatars/personajes/vec_rov_orla.webp": {
+      "motivo": "placeholder",
+      "sha256": "1d3a6d35786bcb60577b8fd60bac847797fc2069d028e0b928f1e63ad44ca5a5"
+    },
+    "/assets/avatars/personajes/vec_rov_resta.webp": {
+      "motivo": "placeholder",
+      "sha256": "c5598b5c4c8e8000028d60d6611193886ecab271bb94c48592a1f92688cdf2ab"
+    },
+    "/assets/avatars/personajes/vec_rov_sira.webp": {
+      "motivo": "placeholder",
+      "sha256": "dbe49f06840f446e43fd7ac06d49f1d76971e37040bc1b3b8b52e28bf76924c1"
+    },
+    "/assets/avatars/personajes/vec_rov_taris.webp": {
+      "motivo": "placeholder",
+      "sha256": "33423bc925cf732f26dcef15d1b4ff64e1355e35e207802c9fdb3fd2197f9acc"
+    },
+    "/assets/avatars/personajes/vec_rov_telio.webp": {
+      "motivo": "placeholder",
+      "sha256": "e1ec6f53c182df9c333a412ec01c1fcc4a760d2e08539e13d3f2c823345bee85"
+    },
+    "/assets/avatars/personajes/vec_rov_vena.webp": {
+      "motivo": "placeholder",
+      "sha256": "751a83e3e2910645f664c62883ba6c410f46a4d0e8c7aa34183c8b2f452ff004"
+    },
+    "/assets/avatars/personajes/vec_rov_yara.webp": {
+      "motivo": "placeholder",
+      "sha256": "73ad1139a99278cfbda8e89b4d67cea75eacdf7a3efe420054e48c9e24a4aced"
+    },
+    "/assets/avatars/personajes/vec_slv_aerel.webp": {
+      "motivo": "placeholder",
+      "sha256": "47e0f2821a6dec559aa0575371221d03ad778655765f1235215ff545ad370ad1"
+    },
+    "/assets/avatars/personajes/vec_slv_arel.webp": {
+      "motivo": "placeholder",
+      "sha256": "91f8b19df40e6f7df08c41853d0cf935e1de5554b01c7692bd84f8e9b5e1aaea"
+    },
+    "/assets/avatars/personajes/vec_slv_caeren.webp": {
+      "motivo": "placeholder",
+      "sha256": "55fcf75fcdad53aeaac1f3844d20782f9e04d318ff11cb5ffb4504e76e2e6505"
+    },
+    "/assets/avatars/personajes/vec_slv_calenia.webp": {
+      "motivo": "placeholder",
+      "sha256": "81dfeb7c1fc350979016282bb50ce285b20223b2efe07679704fb2a4eb09ba39"
+    },
+    "/assets/avatars/personajes/vec_slv_doren.webp": {
+      "motivo": "placeholder",
+      "sha256": "4a75b135f014283e326c77e73ec0a447d27582ed2308336684cf9e07deb73f73"
+    },
+    "/assets/avatars/personajes/vec_slv_eleni.webp": {
+      "motivo": "placeholder",
+      "sha256": "5ba28306b06d57fbf0128686335a284e1e877656fae05a2f5fe61a5bc2aa9fa7"
+    },
+    "/assets/avatars/personajes/vec_slv_fenel.webp": {
+      "motivo": "placeholder",
+      "sha256": "f3e489b03c99cf3aed948bf2f52ed34403c0bce847e488b10ac557f79f115293"
+    },
+    "/assets/avatars/personajes/vec_slv_hara.webp": {
+      "motivo": "placeholder",
+      "sha256": "d5c30d61eb17e52bac020fdef8d28fb5478f42e88151eb50f6b00563116b3fe7"
+    },
+    "/assets/avatars/personajes/vec_slv_irel.webp": {
+      "motivo": "placeholder",
+      "sha256": "6eaca556764fff7db631a72a4fff4fe9cbb2eb9a0e6e134249fa505a0612acb1"
+    },
+    "/assets/avatars/personajes/vec_slv_isera.webp": {
+      "motivo": "placeholder",
+      "sha256": "62ed392515f9ac5d851659bd72c81efd0e6e7760033440970bcdedd66fde5c41"
+    },
+    "/assets/avatars/personajes/vec_slv_laeris.webp": {
+      "motivo": "placeholder",
+      "sha256": "e87d6241b9dc8cb5af3cab39ee5ca8f19a4c42896ce0d875da55074fe2d05f7e"
+    },
+    "/assets/avatars/personajes/vec_slv_narea.webp": {
+      "motivo": "placeholder",
+      "sha256": "0f96a62e46448462cdf7906d782ca55ed5f0787d27308ccefcef470a3c31c86b"
+    },
+    "/assets/avatars/personajes/vec_slv_nesel.webp": {
+      "motivo": "placeholder",
+      "sha256": "8afdc2745d3564e02b2bed38d47801755229fa9d91c5c95aed37a305f26b5abb"
+    },
+    "/assets/avatars/personajes/vec_slv_nurelien.webp": {
+      "motivo": "placeholder",
+      "sha256": "a95329dc4fc3d689be33d72daa5a53783469c91c353e3f72c58be4a600fa952a"
+    },
+    "/assets/avatars/personajes/vec_slv_olea.webp": {
+      "motivo": "placeholder",
+      "sha256": "ed276fcdd2a5bccf7994e1b446742ea67a5e98e23589bcefa6b622a023b41004"
+    },
+    "/assets/avatars/personajes/vec_slv_parel.webp": {
+      "motivo": "placeholder",
+      "sha256": "2ed38002afe2a838d37db73a7e06a08438fd7d2638e671174bd13a8f3f643260"
+    },
+    "/assets/avatars/personajes/vec_slv_tinia.webp": {
+      "motivo": "placeholder",
+      "sha256": "352cab3671c6209e59851aff62d8f6985575d7cc38e2b3c414d82a1455944107"
+    },
+    "/assets/avatars/personajes/vec_slv_virel.webp": {
+      "motivo": "placeholder",
+      "sha256": "534388a7e2b8d262add30137c5d8b8f6e28268b3ff48f7f664cde1632e2b51e1"
+    },
+    "/assets/avatars/personajes/vec_wyn_amel.webp": {
+      "motivo": "placeholder",
+      "sha256": "3b658956fe6abf94066b0e504acd1d7541bc219ba4f71b10a38010e8e9d9f313"
+    },
+    "/assets/avatars/personajes/vec_wyn_avel.webp": {
+      "motivo": "placeholder",
+      "sha256": "5a63f98da2094203f96962bcc1cc18bdc6eaa019b1a086161e0e4dfb1333092e"
+    },
+    "/assets/avatars/personajes/vec_wyn_cira.webp": {
+      "motivo": "placeholder",
+      "sha256": "1cfe240663ecd01eba3b8af2902be5727f04c288eaa302d04a643778ea064d58"
+    },
+    "/assets/avatars/personajes/vec_wyn_eda.webp": {
+      "motivo": "placeholder",
+      "sha256": "b4e61a7fbdba6d02e4148849547052e16c8da665a34bff8e9d2127a15a487bcc"
+    },
+    "/assets/avatars/personajes/vec_wyn_feroa.webp": {
+      "motivo": "placeholder",
+      "sha256": "75217d0c6778019ab5c0671e7bb73e51a649f3a602968808e0f6a8a4352f3f82"
+    },
+    "/assets/avatars/personajes/vec_wyn_halen.webp": {
+      "motivo": "placeholder",
+      "sha256": "066348116785630ce0f8c23ed97f147e709ee09f3ae301e9acbf8980f84d166f"
+    },
+    "/assets/avatars/personajes/vec_wyn_lenae.webp": {
+      "motivo": "placeholder",
+      "sha256": "693d5e176bde6dfb844ea6e94c903788a1dcd7d61a20f17f7bbeb3fb8283722d"
+    },
+    "/assets/avatars/personajes/vec_wyn_lera.webp": {
+      "motivo": "placeholder",
+      "sha256": "1149c3c50bd31fb85bf18ed1465d38dd6a7c061fb707f331143d3f1f6f5f2f59"
+    },
+    "/assets/avatars/personajes/vec_wyn_mera.webp": {
+      "motivo": "placeholder",
+      "sha256": "5a4167ae0afbed664c2eb230938788c0b64d3a23b83d0c69992303fd90b6e6ad"
+    },
+    "/assets/avatars/personajes/vec_wyn_nor.webp": {
+      "motivo": "placeholder",
+      "sha256": "1ad9148ae8c5a4d1ae1667c1b63cdb6a200ec00bbd887bc9c0669b157750689c"
+    },
+    "/assets/avatars/personajes/vec_wyn_nurel.webp": {
+      "motivo": "placeholder",
+      "sha256": "e1e9e6142a145e34d0924b62d211d88a3263adbf51e720730ca726e35a02316c"
+    },
+    "/assets/avatars/personajes/vec_wyn_ona.webp": {
+      "motivo": "placeholder",
+      "sha256": "6ac16b9f3357f6b3cf0c8cfa188c3a911c416a7851aa359a7d7598bd212ccfb3"
+    },
+    "/assets/avatars/personajes/vec_wyn_orenna.webp": {
+      "motivo": "placeholder",
+      "sha256": "feb643d1c624dae8094b604e79f524959692125194a3827d0e5b971e25e1325b"
+    },
+    "/assets/avatars/personajes/vec_wyn_ravel.webp": {
+      "motivo": "placeholder",
+      "sha256": "9b363c7c24765eb34940b363985fe69d5af135f20287cc536cc98c7d16882026"
+    },
+    "/assets/avatars/personajes/vec_wyn_saira.webp": {
+      "motivo": "placeholder",
+      "sha256": "1815de3cc58f99ff05b9b727001959515cf56468e40726f965f0c6683b0c114b"
+    },
+    "/assets/avatars/personajes/vec_wyn_sorel.webp": {
+      "motivo": "placeholder",
+      "sha256": "80d578151622182430e9305a94d2eae7ecbb44c70c8f357f536380d2638c8993"
+    },
+    "/assets/avatars/personajes/vec_wyn_tala.webp": {
+      "motivo": "placeholder",
+      "sha256": "bda11879d766a7826b44cc2b3231579cc0e22762da17d85739b8821ae472b073"
+    },
+    "/assets/avatars/personajes/vec_wyn_velaine.webp": {
+      "motivo": "placeholder",
+      "sha256": "1fcc3b3fcfe0356c63752647e93e64845f0029f7ee7270cb6662a314785f104d"
+    },
+    "/assets/avatars/personajes/vec_wyn_vesan.webp": {
+      "motivo": "placeholder",
+      "sha256": "c4f35e10f68345e5262ee582eabe184bdf33fa7bd23de755203c92098662b102"
+    },
+    "/assets/avatars/personajes/vela_lumensia.webp": {
+      "motivo": "placeholder",
+      "sha256": "b88153a56e5e93cc232a38abd6f792b24bd56ed1da9a9dd21da1010946543ed0"
+    },
+    "/assets/avatars/personajes/vico_ballenar.webp": {
+      "motivo": "placeholder",
+      "sha256": "3ee227fdbbecc49a6fd11e9c528008e2ca6a99a511f3be132304e9f930ca7c0e"
+    },
+    "/assets/avatars/predicadora1.png": {
+      "motivo": "convertida",
+      "sha256": "af76673f9d6f73ec1b2f61e3ff6bcd9715d402b56c275938ad5a658cab8e4025"
+    },
+    "/assets/avatars/ralf1.png": {
+      "motivo": "convertida",
+      "sha256": "9173b6eb31ab9769dedde5354dc2d52deb304d0b2896eee490c15130504255c9"
+    },
+    "/assets/avatars/ree1.png": {
+      "motivo": "convertida",
+      "sha256": "eace554c0094c5aebb8e88801505ac3eb49db99b2845d1c17969e2a2866f0a5d"
+    },
+    "/assets/avatars/sable.png": {
+      "motivo": "convertida",
+      "sha256": "47746da302b46df94aaa0865ef899725f55d1392233452a265b4107589a58cbc"
+    },
+    "/assets/avatars/sacerdote_ciudadela-v1.png": {
+      "motivo": "convertida",
+      "sha256": "daf90274a9a95962dddc8ed777b5fd61124504c4fb0cbc926dd6034b305d716e"
+    },
+    "/assets/avatars/soldado1.png": {
+      "motivo": "convertida",
+      "sha256": "c1d63cc1f815d8c06aa2f258daae70e5a5dd1959901f9be83606def000873828"
+    },
+    "/assets/avatars/theron.png": {
+      "motivo": "convertida",
+      "sha256": "78d7a32727831994ecbac2f09929d917cc869c556e9f09b4a4763c7670c31ffb"
+    },
+    "/assets/avatars/thrain1.png": {
+      "motivo": "convertida",
+      "sha256": "b56396c96c2ea9290d7e34c28b0c3b4fecf9471ee30fa3778de5aad93fea2a1a"
+    },
+    "/assets/avatars/tobbin1.png": {
+      "motivo": "convertida",
+      "sha256": "3f73bde6e68b6cea060c7f9ac44884f41937f7dd41a64d820110b9c718329c79"
+    },
+    "/assets/avatars/tomas1.png": {
+      "motivo": "convertida",
+      "sha256": "ade40f3a37ab306ec21d83b3aae09deeee28d5f8051d8ef5b82e2f0053a925eb"
+    },
+    "/assets/avatars/varin1.png": {
+      "motivo": "convertida",
+      "sha256": "bcdfc81f79edd6679f5478ae82b46541e7fa7decf7362ebf66086c64454016ad"
+    },
+    "/assets/avatars/veltes1.png": {
+      "motivo": "convertida",
+      "sha256": "db9a75c2ab02ee2f4d86f1c02f6b30a94e09b365b40f1dae318b199c8a49e476"
+    },
+    "/assets/avatars/wren.png": {
+      "motivo": "convertida",
+      "sha256": "845504b6b376f76312bc79d3926e9c86a7255e13bcef1cd2955a1c622735facf"
+    },
+    "/assets/avatars/ysolda1.png": {
+      "motivo": "convertida",
+      "sha256": "4ee2099e239403288f061fb83b0f1b89d0591c2be3e442a395dfdab0327e66fc"
+    }
+  },
+  "politica": "WebP q85 con alpha real; miniaturas 256px; sin placeholders visibles",
+  "verificadas": [
+    "/assets/avatars/aldous1.webp",
+    "/assets/avatars/aldric1.webp",
+    "/assets/avatars/alindras1.webp",
+    "/assets/avatars/borin-v1.webp",
+    "/assets/avatars/bram_joven1.webp",
+    "/assets/avatars/cedric1.webp",
+    "/assets/avatars/celia-v1.webp",
+    "/assets/avatars/coral1.webp",
+    "/assets/avatars/destigio-asalto-v1.webp",
+    "/assets/avatars/dorian.webp",
+    "/assets/avatars/elric1.webp",
+    "/assets/avatars/elyra.webp",
+    "/assets/avatars/enemies/acechador_pangolin.webp",
+    "/assets/avatars/enemies/alraune1.webp",
+    "/assets/avatars/enemies/anguila_farol.webp",
+    "/assets/avatars/enemies/arana_pedernal.webp",
+    "/assets/avatars/enemies/armadillo_ocre.webp",
+    "/assets/avatars/enemies/arpia_negra1.webp",
+    "/assets/avatars/enemies/automata_guardia1.webp",
+    "/assets/avatars/enemies/automata_libelula.webp",
+    "/assets/avatars/enemies/bandido_costero1.webp",
+    "/assets/avatars/enemies/basilisco_ceniza1.webp",
+    "/assets/avatars/enemies/buho_musgoso.webp",
+    "/assets/avatars/enemies/buitre_risco.webp",
+    "/assets/avatars/enemies/caballero_extenia1.webp",
+    "/assets/avatars/enemies/caballero_zombi.webp",
+    "/assets/avatars/enemies/cabra_pizarra.webp",
+    "/assets/avatars/enemies/camaleon_vitreo.webp",
+    "/assets/avatars/enemies/cangrejo_colosal1.webp",
+    "/assets/avatars/enemies/centauro_bosque1.webp",
+    "/assets/avatars/enemies/centinela_sauce.webp",
+    "/assets/avatars/enemies/ciclope_mutado1.webp",
+    "/assets/avatars/enemies/ciervo_espino.webp",
+    "/assets/avatars/enemies/cuervo-bosque-v1.webp",
+    "/assets/avatars/enemies/dragon_falla.webp",
+    "/assets/avatars/enemies/dragontino_militar1.webp",
+    "/assets/avatars/enemies/dron_quazelia1.webp",
+    "/assets/avatars/enemies/duelista_mantis.webp",
+    "/assets/avatars/enemies/enemigo-arpia.webp",
+    "/assets/avatars/enemies/enemigo-asaltantes-asesinos.webp",
+    "/assets/avatars/enemies/enemigo-asesinos-sectarios.webp",
+    "/assets/avatars/enemies/enemigo-aspirante-del-coliseo.webp",
+    "/assets/avatars/enemies/enemigo-banshee-bruja-erratica.webp",
+    "/assets/avatars/enemies/enemigo-basilisco.webp",
+    "/assets/avatars/enemies/enemigo-buitre-rapaz.webp",
+    "/assets/avatars/enemies/enemigo-cuervo-de-karmilla.webp",
+    "/assets/avatars/enemies/enemigo-demonio.webp",
+    "/assets/avatars/enemies/enemigo-destigio-ascendido.webp",
+    "/assets/avatars/enemies/enemigo-dolor.webp",
+    "/assets/avatars/enemies/enemigo-echidna.webp",
+    "/assets/avatars/enemies/enemigo-fantasma-errante.webp",
+    "/assets/avatars/enemies/enemigo-fauna-mutada.webp",
+    "/assets/avatars/enemies/enemigo-ghoul.webp",
+    "/assets/avatars/enemies/enemigo-goblin.webp",
+    "/assets/avatars/enemies/enemigo-guardi-n-de-arena.webp",
+    "/assets/avatars/enemies/enemigo-guerrero-del-coliseo.webp",
+    "/assets/avatars/enemies/enemigo-gusano-de-arena.webp",
+    "/assets/avatars/enemies/enemigo-karmilla-arp-a.webp",
+    "/assets/avatars/enemies/enemigo-lich.webp",
+    "/assets/avatars/enemies/enemigo-lobo-l-der-del-huerto.webp",
+    "/assets/avatars/enemies/enemigo-lobo.webp",
+    "/assets/avatars/enemies/enemigo-lothar-quimera.webp",
+    "/assets/avatars/enemies/enemigo-manticora-menor.webp",
+    "/assets/avatars/enemies/enemigo-minotauro.webp",
+    "/assets/avatars/enemies/enemigo-morwena-grifo.webp",
+    "/assets/avatars/enemies/enemigo-murcielago-de-obsidiana.webp",
+    "/assets/avatars/enemies/enemigo-oso-de-montanas.webp",
+    "/assets/avatars/enemies/enemigo-perro-de-hueso-inspiracion-tipo-cubone.webp",
+    "/assets/avatars/enemies/enemigo-pie-grande-criptido.webp",
+    "/assets/avatars/enemies/enemigo-piratas.webp",
+    "/assets/avatars/enemies/enemigo-quimera-del-laboratorio.webp",
+    "/assets/avatars/enemies/enemigo-quimera.webp",
+    "/assets/avatars/enemies/enemigo-robot-centinela.webp",
+    "/assets/avatars/enemies/enemigo-robot-guardia.webp",
+    "/assets/avatars/enemies/enemigo-robot-jefe.webp",
+    "/assets/avatars/enemies/enemigo-sectarios-clandestinos.webp",
+    "/assets/avatars/enemies/enemigo-sirena.webp",
+    "/assets/avatars/enemies/enemigo-slime-negro.webp",
+    "/assets/avatars/enemies/enemigo-tibur-n-de-arena.webp",
+    "/assets/avatars/enemies/enemigo-tristeza.webp",
+    "/assets/avatars/enemies/enemigo-troll.webp",
+    "/assets/avatars/enemies/enemigo-vampiro.webp",
+    "/assets/avatars/enemies/enemigo-veterano-del-coliseo.webp",
+    "/assets/avatars/enemies/enemigo-ysolda-pose-da.webp",
+    "/assets/avatars/enemies/ent_joven1.webp",
+    "/assets/avatars/enemies/escarabajo_cuarzo.webp",
+    "/assets/avatars/enemies/escorpion_espejo.webp",
+    "/assets/avatars/enemies/esfinge_marfil.webp",
+    "/assets/avatars/enemies/espiritu_raiz1.webp",
+    "/assets/avatars/enemies/fenix_ceramica.webp",
+    "/assets/avatars/enemies/gargola_carillon.webp",
+    "/assets/avatars/enemies/garza_lancera.webp",
+    "/assets/avatars/enemies/geko_fosil.webp",
+    "/assets/avatars/enemies/goblin1.webp",
+    "/assets/avatars/enemies/gorrak.webp",
+    "/assets/avatars/enemies/harpia_salina1.webp",
+    "/assets/avatars/enemies/hidra_salobre.webp",
+    "/assets/avatars/enemies/hongo_peregrino.webp",
+    "/assets/avatars/enemies/jabali_acorazado1.webp",
+    "/assets/avatars/enemies/ladron_muelle1.webp",
+    "/assets/avatars/enemies/leon_marino_escarcha.webp",
+    "/assets/avatars/enemies/lince_cristal.webp",
+    "/assets/avatars/enemies/lobo_salvaje1.webp",
+    "/assets/avatars/enemies/lucyfer-fase3.webp",
+    "/assets/avatars/enemies/mago_corte1.webp",
+    "/assets/avatars/enemies/mantarraya_veladora.webp",
+    "/assets/avatars/enemies/manticora_costera1.webp",
+    "/assets/avatars/enemies/mantis_orquidea.webp",
+    "/assets/avatars/enemies/medusa_campana.webp",
+    "/assets/avatars/enemies/minotauro_alfarero.webp",
+    "/assets/avatars/enemies/monstruo_marino.webp",
+    "/assets/avatars/enemies/nautilo_baluarte.webp",
+    "/assets/avatars/enemies/orco_pescador1.webp",
+    "/assets/avatars/enemies/oso_colmenar.webp",
+    "/assets/avatars/enemies/pez_espada_abismal.webp",
+    "/assets/avatars/enemies/polilla_oraculo.webp",
+    "/assets/avatars/enemies/pulpo_corsario.webp",
+    "/assets/avatars/enemies/quimera_cuervo.webp",
+    "/assets/avatars/enemies/quimera_miasma1.webp",
+    "/assets/avatars/enemies/salamandra_basalto.webp",
+    "/assets/avatars/enemies/satiro_errante1.png",
+    "/assets/avatars/enemies/satiro_errante1.webp",
+    "/assets/avatars/enemies/sectario_sombra1.png",
+    "/assets/avatars/enemies/sectario_sombra1.webp",
+    "/assets/avatars/enemies/sirena_errante1.png",
+    "/assets/avatars/enemies/sirena_errante1.webp",
+    "/assets/avatars/enemies/soldado_extenia1.png",
+    "/assets/avatars/enemies/soldado_extenia1.webp",
+    "/assets/avatars/enemies/soldado_extenia1_original.png",
+    "/assets/avatars/enemies/sombra_humana1.png",
+    "/assets/avatars/enemies/sombra_humana1.webp",
+    "/assets/avatars/enemies/tejon_ferromante.webp",
+    "/assets/avatars/enemies/tiburon_arena_menor1.png",
+    "/assets/avatars/enemies/tiburon_arena_menor1.webp",
+    "/assets/avatars/enemies/topo_ferreo.webp",
+    "/assets/avatars/enemies/torreta_veltes1.png",
+    "/assets/avatars/enemies/torreta_veltes1.webp",
+    "/assets/avatars/enemies/tortuga_arrecife.webp",
+    "/assets/avatars/enemies/triton_costero1.png",
+    "/assets/avatars/enemies/triton_costero1.webp",
+    "/assets/avatars/enemies/troll1.png",
+    "/assets/avatars/enemies/troll1.webp",
+    "/assets/avatars/enemies/zorro_linternas.webp",
+    "/assets/avatars/forastero1.png",
+    "/assets/avatars/forastero1.webp",
+    "/assets/avatars/geras1.png",
+    "/assets/avatars/geras1.webp",
+    "/assets/avatars/granjero1.png",
+    "/assets/avatars/granjero1.webp",
+    "/assets/avatars/greta1.png",
+    "/assets/avatars/greta1.webp",
+    "/assets/avatars/hector_medieval.png",
+    "/assets/avatars/hector_medieval.webp",
+    "/assets/avatars/ivo1.png",
+    "/assets/avatars/ivo1.webp",
+    "/assets/avatars/kael.png",
+    "/assets/avatars/kael.webp",
+    "/assets/avatars/karmilla_civil.png",
+    "/assets/avatars/karmilla_civil.webp",
+    "/assets/avatars/lia_quazelia1.png",
+    "/assets/avatars/lothar1.png",
+    "/assets/avatars/lothar1.webp",
+    "/assets/avatars/lyanwe1.png",
+    "/assets/avatars/lyanwe1.webp",
+    "/assets/avatars/maese_ferro1.png",
+    "/assets/avatars/maese_ferro1.webp",
+    "/assets/avatars/marek1.png",
+    "/assets/avatars/marek1.webp",
+    "/assets/avatars/marta1.png",
+    "/assets/avatars/marta1.webp",
+    "/assets/avatars/milo-orfanato-v1.png",
+    "/assets/avatars/milo-orfanato-v1.webp",
+    "/assets/avatars/mira.png",
+    "/assets/avatars/mira.webp",
+    "/assets/avatars/miranda1.png",
+    "/assets/avatars/miranda1.webp",
+    "/assets/avatars/miro1.png",
+    "/assets/avatars/miro1.webp",
+    "/assets/avatars/nadia1.png",
+    "/assets/avatars/nadia1.webp",
+    "/assets/avatars/nadia_loba_regreso.png",
+    "/assets/avatars/nadia_loba_regreso.webp",
+    "/assets/avatars/nico-orfanato-v1.png",
+    "/assets/avatars/nico-orfanato-v1.webp",
+    "/assets/avatars/old_nessa1.png",
+    "/assets/avatars/old_nessa1.webp",
+    "/assets/avatars/perrin1.png",
+    "/assets/avatars/perrin1.webp",
+    "/assets/avatars/personajes/aprendiz-sacerdote.webp",
+    "/assets/avatars/personajes/artesano-enano.webp",
+    "/assets/avatars/personajes/bardo-desmemoriado.webp",
+    "/assets/avatars/personajes/belios.png",
+    "/assets/avatars/personajes/belios.webp",
+    "/assets/avatars/personajes/cargador-orco.webp",
+    "/assets/avatars/personajes/diara.png",
+    "/assets/avatars/personajes/diara.webp",
+    "/assets/avatars/personajes/director-teatro.webp",
+    "/assets/avatars/personajes/dueno-apuestas-arcos.webp",
+    "/assets/avatars/personajes/enlace-quazelia.webp",
+    "/assets/avatars/personajes/espiritu-luz-arcos.webp",
+    "/assets/avatars/personajes/fugitivo-ren.webp",
+    "/assets/avatars/personajes/guardia-control-ren.webp",
+    "/assets/avatars/personajes/hernes.png",
+    "/assets/avatars/personajes/hernes.webp",
+    "/assets/avatars/personajes/irene.webp",
+    "/assets/avatars/personajes/jefe-ballenar.webp",
+    "/assets/avatars/personajes/ld-cautivo.webp",
+    "/assets/avatars/personajes/ld-companero.webp",
+    "/assets/avatars/personajes/ld-rey.webp",
+    "/assets/avatars/personajes/ld-sabio.webp",
+    "/assets/avatars/personajes/ld-vigia.webp",
+    "/assets/avatars/personajes/lia-quazelia.webp",
+    "/assets/avatars/personajes/marido-bardo.webp",
+    "/assets/avatars/personajes/mercader-escolta.webp",
+    "/assets/avatars/personajes/minero-galeria.webp",
+    "/assets/avatars/personajes/morwena.webp",
+    "/assets/avatars/personajes/occam.webp",
+    "/assets/avatars/personajes/oficial-mayor-arcos.webp",
+    "/assets/avatars/personajes/payaso-teatro.webp",
+    "/assets/avatars/personajes/refugiada-costurera.webp",
+    "/assets/avatars/personajes/sacerdote-ciudadela.webp",
+    "/assets/avatars/personajes/showman-coliseo.webp",
+    "/assets/avatars/personajes/soldada-coliseo.webp",
+    "/assets/avatars/personajes/thomas.webp",
+    "/assets/avatars/personajes/vecina-cueva.webp",
+    "/assets/avatars/personajes/vecina-elfa.webp",
+    "/assets/avatars/personajes/viajera-coliseo.webp",
+    "/assets/avatars/personajes/viuda-marina.webp",
+    "/assets/avatars/predicadora1.png",
+    "/assets/avatars/predicadora1.webp",
+    "/assets/avatars/ralf1.png",
+    "/assets/avatars/ralf1.webp",
+    "/assets/avatars/ree1.png",
+    "/assets/avatars/ree1.webp",
+    "/assets/avatars/sable.png",
+    "/assets/avatars/sable.webp",
+    "/assets/avatars/sacerdote_ciudadela-v1.png",
+    "/assets/avatars/sacerdote_ciudadela-v1.webp",
+    "/assets/avatars/soldado1.png",
+    "/assets/avatars/soldado1.webp",
+    "/assets/avatars/theron.png",
+    "/assets/avatars/theron.webp",
+    "/assets/avatars/thrain1.png",
+    "/assets/avatars/thrain1.webp",
+    "/assets/avatars/tobbin1.png",
+    "/assets/avatars/tobbin1.webp",
+    "/assets/avatars/tomas1.png",
+    "/assets/avatars/tomas1.webp",
+    "/assets/avatars/varin1.png",
+    "/assets/avatars/varin1.webp",
+    "/assets/avatars/veltes1.png",
+    "/assets/avatars/veltes1.webp",
+    "/assets/avatars/wren.png",
+    "/assets/avatars/wren.webp",
+    "/assets/avatars/ysolda1.png",
+    "/assets/avatars/ysolda1.webp",
+    "/assets/thumbs/avatars/aldous1.webp",
+    "/assets/thumbs/avatars/aldric1.webp",
+    "/assets/thumbs/avatars/alindras1.webp",
+    "/assets/thumbs/avatars/borin-v1.webp",
+    "/assets/thumbs/avatars/bram_joven1.webp",
+    "/assets/thumbs/avatars/cedric1.webp",
+    "/assets/thumbs/avatars/celia-v1.webp",
+    "/assets/thumbs/avatars/coral1.webp",
+    "/assets/thumbs/avatars/destigio-asalto-v1.webp",
+    "/assets/thumbs/avatars/dorian.webp",
+    "/assets/thumbs/avatars/elric1.webp",
+    "/assets/thumbs/avatars/elyra.webp",
+    "/assets/thumbs/avatars/enemies/acechador_pangolin.webp",
+    "/assets/thumbs/avatars/enemies/alraune1.webp",
+    "/assets/thumbs/avatars/enemies/anguila_farol.webp",
+    "/assets/thumbs/avatars/enemies/arana_pedernal.webp",
+    "/assets/thumbs/avatars/enemies/armadillo_ocre.webp",
+    "/assets/thumbs/avatars/enemies/arpia_negra1.webp",
+    "/assets/thumbs/avatars/enemies/automata_guardia1.webp",
+    "/assets/thumbs/avatars/enemies/automata_libelula.webp",
+    "/assets/thumbs/avatars/enemies/bandido_costero1.webp",
+    "/assets/thumbs/avatars/enemies/basilisco_ceniza1.webp",
+    "/assets/thumbs/avatars/enemies/buho_musgoso.webp",
+    "/assets/thumbs/avatars/enemies/buitre_risco.webp",
+    "/assets/thumbs/avatars/enemies/caballero_extenia1.webp",
+    "/assets/thumbs/avatars/enemies/caballero_zombi.webp",
+    "/assets/thumbs/avatars/enemies/cabra_pizarra.webp",
+    "/assets/thumbs/avatars/enemies/camaleon_vitreo.webp",
+    "/assets/thumbs/avatars/enemies/cangrejo_colosal1.webp",
+    "/assets/thumbs/avatars/enemies/centauro_bosque1.webp",
+    "/assets/thumbs/avatars/enemies/centinela_sauce.webp",
+    "/assets/thumbs/avatars/enemies/ciclope_mutado1.webp",
+    "/assets/thumbs/avatars/enemies/ciervo_espino.webp",
+    "/assets/thumbs/avatars/enemies/cuervo-bosque-v1.webp",
+    "/assets/thumbs/avatars/enemies/dragon_falla.webp",
+    "/assets/thumbs/avatars/enemies/dragontino_militar1.webp",
+    "/assets/thumbs/avatars/enemies/dron_quazelia1.webp",
+    "/assets/thumbs/avatars/enemies/duelista_mantis.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-arpia.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-asaltantes-asesinos.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-asesinos-sectarios.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-aspirante-del-coliseo.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-banshee-bruja-erratica.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-basilisco.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-buitre-rapaz.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-cuervo-de-karmilla.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-demonio.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-destigio-ascendido.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-dolor.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-echidna.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-fantasma-errante.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-fauna-mutada.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-ghoul.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-goblin.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-guardi-n-de-arena.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-guerrero-del-coliseo.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-gusano-de-arena.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-karmilla-arp-a.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-lich.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-lobo-l-der-del-huerto.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-lobo.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-lothar-quimera.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-manticora-menor.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-minotauro.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-morwena-grifo.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-murcielago-de-obsidiana.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-oso-de-montanas.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-perro-de-hueso-inspiracion-tipo-cubone.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-pie-grande-criptido.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-piratas.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-quimera-del-laboratorio.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-quimera.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-robot-centinela.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-robot-guardia.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-robot-jefe.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-sectarios-clandestinos.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-sirena.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-slime-negro.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-tibur-n-de-arena.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-tristeza.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-troll.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-vampiro.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-veterano-del-coliseo.webp",
+    "/assets/thumbs/avatars/enemies/enemigo-ysolda-pose-da.webp",
+    "/assets/thumbs/avatars/enemies/ent_joven1.webp",
+    "/assets/thumbs/avatars/enemies/escarabajo_cuarzo.webp",
+    "/assets/thumbs/avatars/enemies/escorpion_espejo.webp",
+    "/assets/thumbs/avatars/enemies/esfinge_marfil.webp",
+    "/assets/thumbs/avatars/enemies/espiritu_raiz1.webp",
+    "/assets/thumbs/avatars/enemies/fenix_ceramica.webp",
+    "/assets/thumbs/avatars/enemies/gargola_carillon.webp",
+    "/assets/thumbs/avatars/enemies/garza_lancera.webp",
+    "/assets/thumbs/avatars/enemies/geko_fosil.webp",
+    "/assets/thumbs/avatars/enemies/goblin1.webp",
+    "/assets/thumbs/avatars/enemies/gorrak.webp",
+    "/assets/thumbs/avatars/enemies/harpia_salina1.webp",
+    "/assets/thumbs/avatars/enemies/hidra_salobre.webp",
+    "/assets/thumbs/avatars/enemies/hongo_peregrino.webp",
+    "/assets/thumbs/avatars/enemies/jabali_acorazado1.webp",
+    "/assets/thumbs/avatars/enemies/ladron_muelle1.webp",
+    "/assets/thumbs/avatars/enemies/leon_marino_escarcha.webp",
+    "/assets/thumbs/avatars/enemies/lince_cristal.webp",
+    "/assets/thumbs/avatars/enemies/lobo_salvaje1.webp",
+    "/assets/thumbs/avatars/enemies/lucyfer-fase3.webp",
+    "/assets/thumbs/avatars/enemies/mago_corte1.webp",
+    "/assets/thumbs/avatars/enemies/mantarraya_veladora.webp",
+    "/assets/thumbs/avatars/enemies/manticora_costera1.webp",
+    "/assets/thumbs/avatars/enemies/mantis_orquidea.webp",
+    "/assets/thumbs/avatars/enemies/medusa_campana.webp",
+    "/assets/thumbs/avatars/enemies/minotauro_alfarero.webp",
+    "/assets/thumbs/avatars/enemies/monstruo_marino.webp",
+    "/assets/thumbs/avatars/enemies/nautilo_baluarte.webp",
+    "/assets/thumbs/avatars/enemies/orco_pescador1.webp",
+    "/assets/thumbs/avatars/enemies/oso_colmenar.webp",
+    "/assets/thumbs/avatars/enemies/pez_espada_abismal.webp",
+    "/assets/thumbs/avatars/enemies/polilla_oraculo.webp",
+    "/assets/thumbs/avatars/enemies/pulpo_corsario.webp",
+    "/assets/thumbs/avatars/enemies/quimera_cuervo.webp",
+    "/assets/thumbs/avatars/enemies/salamandra_basalto.webp",
+    "/assets/thumbs/avatars/enemies/satiro_errante1.webp",
+    "/assets/thumbs/avatars/enemies/sectario_sombra1.webp",
+    "/assets/thumbs/avatars/enemies/sirena_errante1.webp",
+    "/assets/thumbs/avatars/enemies/soldado_extenia1.webp",
+    "/assets/thumbs/avatars/enemies/sombra_humana1.webp",
+    "/assets/thumbs/avatars/enemies/tejon_ferromante.webp",
+    "/assets/thumbs/avatars/enemies/tiburon_arena_menor1.webp",
+    "/assets/thumbs/avatars/enemies/topo_ferreo.webp",
+    "/assets/thumbs/avatars/enemies/torreta_veltes1.webp",
+    "/assets/thumbs/avatars/enemies/tortuga_arrecife.webp",
+    "/assets/thumbs/avatars/enemies/triton_costero1.webp",
+    "/assets/thumbs/avatars/enemies/troll1.webp",
+    "/assets/thumbs/avatars/enemies/zorro_linternas.webp",
+    "/assets/thumbs/avatars/forastero1.webp",
+    "/assets/thumbs/avatars/geras1.webp",
+    "/assets/thumbs/avatars/granjero1.webp",
+    "/assets/thumbs/avatars/greta1.webp",
+    "/assets/thumbs/avatars/hector_medieval.webp",
+    "/assets/thumbs/avatars/ivo1.webp",
+    "/assets/thumbs/avatars/kael.webp",
+    "/assets/thumbs/avatars/karmilla_civil.webp",
+    "/assets/thumbs/avatars/lothar1.webp",
+    "/assets/thumbs/avatars/lyanwe1.webp",
+    "/assets/thumbs/avatars/maese_ferro1.webp",
+    "/assets/thumbs/avatars/marek1.webp",
+    "/assets/thumbs/avatars/marta1.webp",
+    "/assets/thumbs/avatars/milo-orfanato-v1.webp",
+    "/assets/thumbs/avatars/mira.webp",
+    "/assets/thumbs/avatars/miranda1.webp",
+    "/assets/thumbs/avatars/miro1.webp",
+    "/assets/thumbs/avatars/nadia1.webp",
+    "/assets/thumbs/avatars/nadia_loba_regreso.webp",
+    "/assets/thumbs/avatars/nico-orfanato-v1.webp",
+    "/assets/thumbs/avatars/old_nessa1.webp",
+    "/assets/thumbs/avatars/perrin1.webp",
+    "/assets/thumbs/avatars/personajes/aprendiz-sacerdote.webp",
+    "/assets/thumbs/avatars/personajes/artesano-enano.webp",
+    "/assets/thumbs/avatars/personajes/bardo-desmemoriado.webp",
+    "/assets/thumbs/avatars/personajes/belios.webp",
+    "/assets/thumbs/avatars/personajes/cargador-orco.webp",
+    "/assets/thumbs/avatars/personajes/diara.webp",
+    "/assets/thumbs/avatars/personajes/director-teatro.webp",
+    "/assets/thumbs/avatars/personajes/dueno-apuestas-arcos.webp",
+    "/assets/thumbs/avatars/personajes/enlace-quazelia.webp",
+    "/assets/thumbs/avatars/personajes/espiritu-luz-arcos.webp",
+    "/assets/thumbs/avatars/personajes/fugitivo-ren.webp",
+    "/assets/thumbs/avatars/personajes/guardia-control-ren.webp",
+    "/assets/thumbs/avatars/personajes/hernes.webp",
+    "/assets/thumbs/avatars/personajes/irene.webp",
+    "/assets/thumbs/avatars/personajes/jefe-ballenar.webp",
+    "/assets/thumbs/avatars/personajes/ld-cautivo.webp",
+    "/assets/thumbs/avatars/personajes/ld-companero.webp",
+    "/assets/thumbs/avatars/personajes/ld-rey.webp",
+    "/assets/thumbs/avatars/personajes/ld-sabio.webp",
+    "/assets/thumbs/avatars/personajes/ld-vigia.webp",
+    "/assets/thumbs/avatars/personajes/lia-quazelia.webp",
+    "/assets/thumbs/avatars/personajes/marido-bardo.webp",
+    "/assets/thumbs/avatars/personajes/mercader-escolta.webp",
+    "/assets/thumbs/avatars/personajes/minero-galeria.webp",
+    "/assets/thumbs/avatars/personajes/morwena.webp",
+    "/assets/thumbs/avatars/personajes/occam.webp",
+    "/assets/thumbs/avatars/personajes/oficial-mayor-arcos.webp",
+    "/assets/thumbs/avatars/personajes/payaso-teatro.webp",
+    "/assets/thumbs/avatars/personajes/refugiada-costurera.webp",
+    "/assets/thumbs/avatars/personajes/sacerdote-ciudadela.webp",
+    "/assets/thumbs/avatars/personajes/showman-coliseo.webp",
+    "/assets/thumbs/avatars/personajes/soldada-coliseo.webp",
+    "/assets/thumbs/avatars/personajes/thomas.webp",
+    "/assets/thumbs/avatars/personajes/vecina-cueva.webp",
+    "/assets/thumbs/avatars/personajes/vecina-elfa.webp",
+    "/assets/thumbs/avatars/personajes/viajera-coliseo.webp",
+    "/assets/thumbs/avatars/personajes/viuda-marina.webp",
+    "/assets/thumbs/avatars/predicadora1.webp",
+    "/assets/thumbs/avatars/ralf1.webp",
+    "/assets/thumbs/avatars/ree1.webp",
+    "/assets/thumbs/avatars/sable.webp",
+    "/assets/thumbs/avatars/sacerdote_ciudadela-v1.webp",
+    "/assets/thumbs/avatars/soldado1.webp",
+    "/assets/thumbs/avatars/theron.webp",
+    "/assets/thumbs/avatars/thrain1.webp",
+    "/assets/thumbs/avatars/tobbin1.webp",
+    "/assets/thumbs/avatars/tomas1.webp",
+    "/assets/thumbs/avatars/varin1.webp",
+    "/assets/thumbs/avatars/veltes1.webp",
+    "/assets/thumbs/avatars/wren.webp",
+    "/assets/thumbs/avatars/ysolda1.webp"
+  ]
+}

@@ -29,7 +29,8 @@ from pathlib import Path
 from typing import Any, Iterable, Iterator
 
 REPO = Path(__file__).resolve().parent.parent
-DB_PATH = REPO / "data" / "braviestale_wiki.db"
+DB_PATH = REPO / "data" / "braviestale-biblia.sqlite"
+WIKI_DB_PATH = Path(os.environ.get("WIKI_DB_PATH") or (REPO / "data" / "braviestale_wiki.db"))
 
 # Rutas relativas dentro del árbol maestro indicado por BRAVIESTALE_ROOT.
 REL = {
@@ -173,15 +174,19 @@ CREATE TABLE IF NOT EXISTS bible_meta (
 """
 
 
+def create_fts(con: sqlite3.Connection) -> None:
+    con.execute("DROP TABLE IF EXISTS bible_fts")
+    con.execute(
+        "CREATE VIRTUAL TABLE bible_fts USING fts5("
+        "title, status, authority, source_uri, cuerpo, "
+        "content='', detail=column, tokenize='unicode61 remove_diacritics 2')"
+    )
+
+
 def create_schema(con: sqlite3.Connection, with_fts: bool = True) -> None:
     con.executescript(SCHEMA)
     if with_fts:
-        con.execute("DROP TABLE IF EXISTS bible_fts")
-        con.execute(
-            "CREATE VIRTUAL TABLE bible_fts USING fts5("
-            "title, status, authority, source_uri, cuerpo, "
-            "content='', detail=column, tokenize='unicode61 remove_diacritics 2')"
-        )
+        create_fts(con)
 
 
 def fts_insert(con: sqlite3.Connection, item_id: int, title: str, status: str,
@@ -381,10 +386,10 @@ def iter_extra_dir(env_key: str, prefix: str, authority: str, status: str,
 
 
 def iter_wiki_articles(existing_con: sqlite3.Connection | None = None) -> Iterator[dict[str, Any]]:
-    if not DB_PATH.is_file() and existing_con is None:
+    if not WIKI_DB_PATH.is_file() and existing_con is None:
         return
     own_con = existing_con is None
-    con = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True) if own_con else existing_con
+    con = sqlite3.connect(f"file:{WIKI_DB_PATH}?mode=ro", uri=True) if own_con else existing_con
     con.row_factory = sqlite3.Row
     try:
         for row in con.execute(
@@ -420,8 +425,108 @@ def all_records(wiki_con: sqlite3.Connection | None = None) -> Iterator[dict[str
     yield from iter_wiki_articles(wiki_con)
 
 
+NOTA_CONFLICTO_MIASMA = (
+    "CONFLICTO CANÓNICO 29-11-2026: texto de la wiki publicada el 25-11 que describe seis principios "
+    "con Miasma como Don. El registro autoral 28-11-2026 confirma cinco Dones —Luz, Fuego, Agua, "
+    "Tierra y Viento— y que Miasma no es un Don recibible. Se conserva como HISTÓRICO; no se usa "
+    "para redefinir canon. Ver registro_autoral_20261128_deidades_ciclo_y_fases.md y mundo/cosmologia.md."
+)
+NOTA_CONFLICTO_SOMBRA = (
+    "CONFLICTO CANÓNICO 29-11-2026: la doctrina 'Seis Dones: Fuego, Agua, Tierra, Aire, Luz y Sombra' "
+    "procede del diálogo de juego y de registros de agente. El canon 27-11 confirma que Sombra no "
+    "tiene deidad ni añade sexta afinidad, y el canon 28-11 confirma cinco deidades. Se conserva como "
+    "PENDIENTE; no se usa para redefinir canon. Ver registro_autoral_20261127_ysolda_sombra.md y "
+    "registro_autoral_20261128_deidades_ciclo_y_fases.md."
+)
+SEIS_DONES_RE = re.compile(
+    r"Seis Dones:\s*Fuego,\s*Agua,\s*Tierra,\s*Aire,\s*Luz y Sombra", re.I)
+NOTA_URI = "nota:conflicto-dones-20261129"
+
+
+def annotate_conflictos(con: sqlite3.Connection) -> int:
+    """Marca las fuentes de la doctrina obsoleta sin borrarlas ni reescribir canon."""
+    anotados = 0
+    objetivos: list[tuple[int, str, str, str]] = []
+    viejo = con.execute(
+        "SELECT id,status FROM bible_items WHERE title='Los Dones y Afinidades Elementales'").fetchone()
+    if viejo:
+        objetivos.append((viejo[0], "HISTÓRICO", NOTA_CONFLICTO_MIASMA, viejo[1]))
+    for item_id, estado, blob in con.execute(
+            "SELECT id,status,content_zlib FROM bible_items WHERE status='CONFIRMADO'"):
+        cuerpo = zlib.decompress(blob).decode("utf-8", "replace")
+        if SEIS_DONES_RE.search(cuerpo):
+            objetivos.append((item_id, "PENDIENTE", NOTA_CONFLICTO_SOMBRA, estado))
+    for item_id, estado, nota, anterior in objetivos:
+        con.execute("UPDATE bible_items SET status=? WHERE id=?", (estado, item_id))
+        existe = con.execute(
+            "SELECT 1 FROM bible_sources WHERE item_id=? AND source_uri=?",
+            (item_id, NOTA_URI)).fetchone()
+        if not existe:
+            con.execute(
+                "INSERT INTO bible_sources(item_id,source_uri,authority,status,detail) "
+                "VALUES (?,?,'Auditoría 29-11-2026','PENDIENTE',?)",
+                (item_id, NOTA_URI, nota))
+        anotados += 1
+    # Se reconstruye el FTS: en la copia pública el índice se creó con
+    # source_uri vacío, así que borrar filas sueltas no es fiable.
+    create_fts(con)
+    for item_id, titulo, estado, autoridad, blob, uri in con.execute(
+            "SELECT i.id,i.title,i.status,i.authority,i.content_zlib,"
+            "COALESCE((SELECT s.source_uri FROM bible_sources s WHERE s.item_id=i.id ORDER BY s.id LIMIT 1),'') "
+            "FROM bible_items i ORDER BY i.id"):
+        fts_insert(con, item_id, titulo, estado, autoridad, uri,
+                   zlib.decompress(blob).decode("utf-8", "replace"))
+    total = con.execute(
+        "SELECT COUNT(DISTINCT item_id) FROM bible_sources WHERE source_uri=?", (NOTA_URI,)).fetchone()[0]
+    con.execute(
+        "INSERT OR REPLACE INTO bible_meta(key,value) VALUES ('canon_conflict_20261129',?)",
+        (json.dumps({
+            "conflicto": "Doctrina de seis Dones (Miasma/Sombra) frente al registro autoral 28-11",
+            "canon_vigente": "Cinco Dones: Luz, Fuego, Agua, Tierra y Viento",
+            "items_anotados": total,
+            "reglas": "HISTÓRICO/PENDIENTE; conservado como procedencia, no como canon",
+            "fuentes": [
+                "docs/wiki_lore/registro_autoral_20261128_deidades_ciclo_y_fases.md:11-13",
+                "docs/wiki_lore/mundo/cosmologia.md:56-64",
+                "docs/wiki_lore/registro_autoral_20261127_ysolda_sombra.md:32-47",
+                "game/29_examen_aldric.rpy:5,101,105",
+            ],
+        }, ensure_ascii=False),))
+    con.execute(
+        "INSERT OR REPLACE INTO bible_meta(key,value) VALUES ('decisiones_autor_20261129',?)",
+        (json.dumps({
+            "fuente": "Decisión del autor (Gerardo), 29-11-2026",
+            "alcance": "Precisiones sobre P03, P06, P07, P08, P11, P12 y P13",
+            "decisiones": [
+                "P03: Destigio es una entidad singular colectiva; «destigios» fue error de escritura",
+                "P06: Doran es el nombre anterior de Dorian; no es el protagonista ni transfiere su Don a Kael",
+                "P07: Elyra tiene Viento; Sable es ex-Sombra y no tiene actualmente ese Don",
+                "P08: Héctor está vivo; Dorian lo encuentra en un bar de Extenia",
+                "P11: las apuestas solo tienen interés en Aldenbrock; en la Ciudadela se conservan en el código",
+                "P12: tras Extenia Destigio va al Continente Olvidado; no hay regreso a la Ciudadela para pelear",
+                "P13: Lumensia y Quazelia son continentes bastante pequeños; grafía Lumensia",
+            ],
+            "regla": "Se registran como CONFIRMADO en content/; no se usa esta biblia para redefinir canon",
+        }, ensure_ascii=False),))
+    return anotados
+
+
+def cmd_annotate(args: argparse.Namespace) -> int:
+    con = sqlite3.connect(DB_PATH, isolation_level=None)
+    try:
+        con.execute("BEGIN")
+        n = annotate_conflictos(con)
+        con.commit()
+        print(json.dumps({"items_anotados": n}, ensure_ascii=False))
+    finally:
+        con.close()
+    return 0
+
+
 def cmd_ingest(args: argparse.Namespace) -> int:
     con = sqlite3.connect(DB_PATH, isolation_level=None)
+    wiki_con = sqlite3.connect(f"file:{WIKI_DB_PATH}?mode=ro", uri=True)
+    wiki_con.row_factory = sqlite3.Row
     try:
         create_schema(con)
         con.execute("BEGIN")
@@ -432,7 +537,7 @@ def cmd_ingest(args: argparse.Namespace) -> int:
 
         seen: dict[str, int] = {}
         n_items = n_sources = n_dupes = 0
-        for rec in all_records(con):
+        for rec in all_records(wiki_con):
             digest = hashlib.sha256(rec["body"].encode("utf-8")).hexdigest()
             if digest in seen:
                 item_id = seen[digest]
@@ -470,6 +575,7 @@ def cmd_ingest(args: argparse.Namespace) -> int:
         }
         for k, v in meta.items():
             con.execute("INSERT INTO bible_meta(key,value) VALUES (?,?)", (k, v))
+        meta["conflictos_anotados"] = str(annotate_conflictos(con))
         con.commit()
         con.execute("VACUUM")
         print(json.dumps(meta, ensure_ascii=False, indent=2))
@@ -477,6 +583,7 @@ def cmd_ingest(args: argparse.Namespace) -> int:
         con.rollback()
         raise
     finally:
+        wiki_con.close()
         con.close()
     return 0
 
@@ -600,13 +707,21 @@ def cmd_export(args: argparse.Namespace) -> int:
     try:
         create_schema(dst)
         dst.execute("BEGIN")
+        # La exportación se regenera: no puede acumular filas de una versión previa.
+        dst.execute("DELETE FROM bible_sources")
+        dst.execute("DELETE FROM bible_items")
+        dst.execute("DELETE FROM bible_meta")
+        dst.execute("DELETE FROM sqlite_sequence WHERE name IN ('bible_items','bible_sources')")
         for row in src.execute("SELECT * FROM bible_items ORDER BY id"):
             dst.execute(
                 "INSERT INTO bible_items(id,kind,title,status,authority,content_hash,content_zlib,char_count,source_count,created_at) "
                 "VALUES (?,?,?,?,?,?,?,?,?,?)", row,
             )
             body = zlib.decompress(row[6]).decode("utf-8", "replace")
-            fts_insert(dst, row[0], row[2], row[3], row[4], "", body)
+            uri = src.execute(
+                "SELECT source_uri FROM bible_sources WHERE item_id=? ORDER BY id LIMIT 1",
+                (row[0],)).fetchone()
+            fts_insert(dst, row[0], row[2], row[3], row[4], uri[0] if uri else "", body)
         for row in src.execute("SELECT * FROM bible_sources ORDER BY id"):
             dst.execute(
                 "INSERT INTO bible_sources(id,item_id,source_uri,authority,status,detail) VALUES (?,?,?,?,?,?)", row,
@@ -646,6 +761,7 @@ def main() -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("ingest", help="reconstruye la biblia desde las fuentes")
+    sub.add_parser("annotate", help="anota el conflicto de los Dones sin reingestar")
     sub.add_parser("stats", help="resumen de la biblia")
     s = sub.add_parser("search", help="busca en toda la biblia")
     s.add_argument("query")
@@ -659,7 +775,7 @@ def main() -> int:
 
     args = p.parse_args()
     return {
-        "ingest": cmd_ingest, "stats": cmd_stats, "search": cmd_search,
+        "ingest": cmd_ingest, "annotate": cmd_annotate, "stats": cmd_stats, "search": cmd_search,
         "get": cmd_get, "export": cmd_export,
     }[args.cmd](args)
 
