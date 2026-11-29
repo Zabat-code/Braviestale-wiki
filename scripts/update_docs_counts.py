@@ -3,7 +3,7 @@
 
 Marcadores admitidos (se conserva el resto del archivo)::
 
-    <!-- COUNT:articulos --> **432**
+    <!-- COUNT:articulos --> **433**
     <!-- COUNT:categorias --> **7**
     <!-- COUNT:imagenes --> **376**
 
