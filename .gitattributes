@@ -1,0 +1,2 @@
+# Los saltos duros de Markdown se escriben con dos espacios al final de línea.
+*.md whitespace=-trailing-space

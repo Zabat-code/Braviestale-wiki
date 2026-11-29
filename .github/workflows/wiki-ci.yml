@@ -1,0 +1,20 @@
+name: wiki-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Comprobar que la base coincide con content/
+        run: python3 scripts/build.py --check
+      - name: Integridad de la wiki
+        run: python3 scripts/check_wiki.py
+      - name: Pruebas unitarias (puerto efímero, base temporal)
+        run: python3 -m unittest discover -s tests

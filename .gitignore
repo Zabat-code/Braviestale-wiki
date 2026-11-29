@@ -1,7 +1,17 @@
 # Copias de seguridad locales de la base: se conservan en disco, no viajan al repositorio.
 data/backups/
+data/*.bak-*
+*.db.bak-*
+*.db.bak
+*.bak
+# Archivos volátiles de SQLite y token generado al arrancar en modo edición.
+data/*.db-wal
+data/*.db-shm
+data/.token
 # Exportación pública generada bajo demanda; se publica como artefacto, no se versiona.
 data/biblia-publica.sqlite
 server.log
 __pycache__/
 *.pyc
+# Ojo: data/braviestale_wiki.db (artefacto publicado) y
+# data/braviestale-biblia.sqlite (biblia versionada) NO se ignoran.
