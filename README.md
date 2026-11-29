@@ -76,7 +76,7 @@ CI (`.github/workflows/wiki-ci.yml`) ejecuta `build.py --check`,
 
 `data/biblia-publica.sqlite`/`data/braviestale-biblia.sqlite` y
 `scripts/biblia.py` indexan lore, arte y documentación con sus estados; no
-sustituyen a los 432 artículos ni se mezclan con la base de la wiki. Se
+sustituyen a los 433 artículos ni se mezclan con la base de la wiki. Se
 consulta desde `#/biblia` o con `python3 scripts/biblia.py search "…"`.
 
 ## Licencia
