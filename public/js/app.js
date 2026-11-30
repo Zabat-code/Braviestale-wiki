@@ -165,9 +165,12 @@ function handleRoute() {
 }
 
 function updateActiveNav(route, param) {
+  const destacadas = new Set(['guia', 'historia']);
   const activeKey = route === 'category' ? param : (route === 'indice' || route === 'biblia') ? route : '';
   document.querySelectorAll('[data-nav]').forEach(el => {
-    const isActive = activeKey && el.dataset.nav === activeKey;
+    const clave = el.dataset.nav;
+    const esDestacada = destacadas.has(clave) && route === 'category';
+    const isActive = activeKey && (clave === activeKey || (esDestacada && clave === param));
     el.classList.toggle('nav-link-active', Boolean(isActive));
   });
 }
@@ -416,6 +419,23 @@ function renderSections(sections, idsPorSeccion) {
 // CATEGORIES IN SIDEBAR & MOBILE DRAWER
 async function loadCategories() {
   categories = await fetchJSON(`${API_BASE}/categories`) || [];
+  const porSlug = slug => categories.find(c => c.slug === slug);
+  const destacadasHtml = `
+    <a href="#/category/guia" data-nav="guia" class="flex items-center justify-between px-3 py-2 rounded border border-transparent text-wiki-muted hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition text-xs font-medium group">
+      <div class="flex items-center gap-2">
+        <i data-lucide="compass" class="w-3.5 h-3.5 text-wiki-accent group-hover:scale-110 transition"></i>
+        <span>${escapeHtml(porSlug('guia')?.name || 'Guía')}</span>
+      </div>
+      <span class="bg-wiki-deep border border-wiki-border/60 px-1.5 py-0.5 rounded text-[10px] text-wiki-muted font-mono">${Number(porSlug('guia')?.article_count) || 0}</span>
+    </a>
+    <a href="#/category/historia" data-nav="historia" class="flex items-center justify-between px-3 py-2 rounded border border-transparent text-wiki-muted hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition text-xs font-medium group">
+      <div class="flex items-center gap-2">
+        <i data-lucide="scroll-text" class="w-3.5 h-3.5 text-wiki-accent group-hover:scale-110 transition"></i>
+        <span>${escapeHtml(porSlug('historia')?.name || 'Historia')}</span>
+      </div>
+      <span class="bg-wiki-deep border border-wiki-border/60 px-1.5 py-0.5 rounded text-[10px] text-wiki-muted font-mono">${Number(porSlug('historia')?.article_count) || 0}</span>
+    </a>
+  `;
   const navHtml = `
     <a href="#/indice" data-nav="indice" class="flex items-center justify-between px-3 py-2 rounded border border-transparent text-wiki-accent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition text-xs font-bold group">
       <div class="flex items-center gap-2">
@@ -424,7 +444,8 @@ async function loadCategories() {
       </div>
       <span class="bg-wiki-deep border border-wiki-border/60 px-1.5 py-0.5 rounded text-[10px] text-wiki-muted font-mono">${allArticleIndex.length || ''}</span>
     </a>
-  ` + categories.map(cat => `
+    ${destacadasHtml}
+  ` + categories.filter(cat => cat.slug !== 'guia' && cat.slug !== 'historia').map(cat => `
     <a href="#/category/${encodeURIComponent(cat.slug)}" data-nav="${escapeHtml(cat.slug)}" class="flex items-center justify-between px-3 py-2 rounded border border-transparent text-wiki-muted hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition text-xs font-medium group">
       <div class="flex items-center gap-2">
         <i data-lucide="${/^[a-z0-9-]+$/.test(cat.icon || '') ? escapeHtml(cat.icon) : 'folder'}" class="w-3.5 h-3.5 text-wiki-accent group-hover:scale-110 transition"></i>
@@ -998,9 +1019,19 @@ async function loadArticle(slug) {
   const color = /^#[0-9a-fA-F]{3,8}$/.test(info.color || '') ? info.color : '#d8c39a';
   const img = (info.image || article.image_path || '').startsWith('/assets/') ? info.image || article.image_path : '';
   let filas = '';
+  const gruposRegistro = [];
 
   if (perfil && Array.isArray(perfil.groups)) {
-    filas = perfil.groups.map(grupo => `
+    // CON-01: los campos de `registro` son técnicos; se pliegan al final,
+    // no se repiten en el infobox ni en un segundo acordeón.
+    const gruposVisibles = perfil.groups.filter(grupo => {
+      if (grupo.key === 'registro') {
+        gruposRegistro.push(grupo);
+        return false;
+      }
+      return true;
+    });
+    filas = gruposVisibles.map(grupo => `
       <section class="fandom-infobox-group" data-group="${escapeHtml(grupo.key)}">
         <h3 class="fandom-infobox-group-title">${escapeHtml(grupo.label)}</h3>
         ${(grupo.fields || []).map(campo => {
@@ -1029,12 +1060,18 @@ async function loadArticle(slug) {
   // CON-01: estado y procedencia como metadatos, fuera del texto de lectura.
   const estado = String(article.status || 'documentado').toUpperCase();
   const sources = (() => { try { return JSON.parse(article.sources || '[]'); } catch (_) { return []; } })();
-  const procedenciaHtml = (sources.length || article.internal_id) ? `
-    <details class="wiki-accordion">
+  const filasRegistro = gruposRegistro.map(grupo => `
+    <section class="fandom-infobox-group" data-group="${escapeHtml(grupo.key)}">
+      <h4 class="fandom-infobox-group-title">${escapeHtml(grupo.label)}</h4>
+      ${(grupo.fields || []).map(campo => `<div class="fandom-infobox-row" data-field="${escapeHtml(campo.key)}"><div class="fandom-infobox-label">${escapeHtml(campo.label)}</div><div class="fandom-infobox-value">${escapeHtml(campo.value || SIN_DATOS)}</div></div>`).join('')}
+    </section>`).join('');
+  const procedenciaHtml = (sources.length || article.internal_id || filasRegistro) ? `
+    <details class="wiki-accordion wiki-technical-details">
       <summary><i data-lucide="file-text" class="w-4 h-4 text-wiki-accent"></i><span>Procedencia y datos técnicos</span><i data-lucide="chevron-down" class="wiki-accordion-chevron w-4 h-4"></i></summary>
       <div class="wiki-accordion-body text-xs text-wiki-muted break-words">
         ${article.internal_id ? `<p>Identificador interno: <code>${escapeHtml(article.internal_id)}</code></p>` : ''}
         ${sources.length ? `<ul class="list-disc pl-5 space-y-1">${sources.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ul>` : ''}
+        ${filasRegistro}
       </div>
     </details>` : '';
 
@@ -1047,6 +1084,16 @@ async function loadArticle(slug) {
     </details>` : '';
 
   const spoilerBtns = seccionesSpoiler.length || /class="spoiler-content"/.test(infoboxHtml);
+  // La API expone `category_slug`; `category` se admite para datos ya normalizados.
+  const esHistoria = article.category_slug === 'historia' || article.category === 'historia';
+  const bannerHistoria = esHistoria ? `
+    <aside class="wiki-spoiler-banner" role="note" aria-label="Aviso de spoilers de la historia">
+      <i data-lucide="alert-triangle" class="w-5 h-5 flex-shrink-0" aria-hidden="true"></i>
+      <div class="min-w-0">
+        <p class="font-bold text-wiki-accentLight">Aviso de spoilers: esta ficha narra la historia completa.</p>
+        <p class="text-xs text-wiki-muted">Incluye el desenlace y la suerte de los personajes. Si aún no has jugado, vuelve cuando la hayas terminado o abre la <a href="#/wiki/guia-indice" class="text-wiki-accent hover:underline">guía sin spoilers</a>.</p>
+      </div>
+    </aside>` : '';
   const etiquetas = (article.tags || '').split(',').map(t => t.trim()).filter(Boolean);
 
   mainContent.innerHTML = `
@@ -1071,6 +1118,8 @@ async function loadArticle(slug) {
         ${article.subtitle ? `<p class="text-base text-wiki-accent font-medium mt-1 break-words">${escapeHtml(article.subtitle)}</p>` : ''}
       </header>
 
+      ${bannerHistoria}
+
       <div class="article-layout">
         ${infoboxHtml}
         <div class="article-main min-w-0">
@@ -1078,8 +1127,8 @@ async function loadArticle(slug) {
           ${tocHtml}
           <div class="wiki-prose leading-relaxed break-words">${seccionesNormales.join('\n')}</div>
           ${spoilerHtml}
-          ${procedenciaHtml}
           ${backlinksHtml}
+          ${procedenciaHtml}
         </div>
       </div>
 

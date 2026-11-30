@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Braviestale Wiki — Guía del mundo y sus personajes</title>
   <meta name="description" content="Personajes, lugares, sistemas y canon de Braviestale, con procedencia y estados de cada dato.">
+  <link rel="alternate" hreflang="es" href="?lang=es">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="alternate" hreflang="x-default" href="?lang=es">
   <meta property="og:title" content="Braviestale Wiki">
   <meta property="og:description" content="Personajes, lugares, sistemas y canon de Braviestale.">
   <!-- Tailwind CSS -->
@@ -79,6 +82,12 @@
           <a href="#/category/lore-mundo" data-nav="lore-mundo" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
             <i data-lucide="book-open" class="w-3.5 h-3.5 text-teal-300"></i> Lore
           </a>
+          <a href="#/category/guia" data-nav="guia" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="compass" class="w-3.5 h-3.5 text-wiki-accent"></i> Guía
+          </a>
+          <a href="#/category/historia" data-nav="historia" class="px-2.5 py-1.5 rounded-md border border-transparent hover:bg-wiki-surface/70 hover:text-wiki-accentLight transition flex items-center gap-1.5">
+            <i data-lucide="scroll-text" class="w-3.5 h-3.5 text-rose-300"></i> Historia
+          </a>
         </nav>
       </div>
 
@@ -99,6 +108,9 @@
       </div>
 
       <div class="flex items-center gap-2 flex-shrink-0">
+        <button id="language-toggle" type="button" data-language="es" aria-label="Cambiar idioma a inglés" class="language-toggle flex items-center gap-1 rounded border border-wiki-border/80 px-2 py-1.5 text-xs font-semibold text-wiki-accent hover:bg-wiki-surface transition">
+          <span lang="es">ES</span><span aria-hidden="true"> / </span><span lang="en">EN</span>
+        </button>
         <a href="#/indice" class="hidden sm:flex items-center gap-1.5 bg-wiki-surface/80 hover:bg-wiki-surface text-wiki-accent border border-wiki-border/80 text-xs font-semibold px-3 py-1.5 rounded transition">
           <i data-lucide="list" class="w-3.5 h-3.5"></i> Índice
         </a>
@@ -239,6 +251,7 @@
     </div>
   </footer>
 
+  <script src="/js/i18n.js"></script>
   <script src="/js/app.js"></script>
 </body>
 </html>
