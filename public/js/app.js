@@ -23,7 +23,8 @@ const articleForm = document.getElementById('articleForm');
 const mobileDrawer = document.getElementById('mobileDrawer');
 
 const DEFAULT_DESCRIPTION = 'Personajes, lugares, sistemas y canon de Braviestale, con procedencia y estados de cada dato.';
-const SPOILER_RE = /(muerte|fallec|final|desenlace|secta|postgame|traici|asesin|desapar|derrot)/i;
+const SPOILER_MARKER_RE = /^\s*<!--\s*spoiler\s*-->\s*$/i;
+const SIN_DATOS = 'Información aún no disponible';
 
 // Initialize
 document.addEventListener('DOMContentLoaded', async () => {
@@ -347,13 +348,20 @@ function parseMarkdownIntoTabs(markdown, categorySlug = '') {
   const sections = [];
   let currentSection = null;
   let pastFirstHeading = false;
+  let spoilerPendiente = false;
 
   for (const line of lines) {
+    // CON-02: el spoiler se declara con <!-- spoiler -->, nunca se adivina.
+    if (SPOILER_MARKER_RE.test(line)) {
+      spoilerPendiente = true;
+      continue;
+    }
     const h2Match = line.match(/^##\s+(.+)$/);
     if (h2Match) {
       pastFirstHeading = true;
       if (currentSection) sections.push(currentSection);
-      currentSection = { heading: h2Match[1].trim(), lines: [] };
+      currentSection = { heading: h2Match[1].trim(), lines: [], spoiler: spoilerPendiente };
+      spoilerPendiente = false;
     } else if (!pastFirstHeading) {
       introLines.push(line);
     } else if (currentSection) {
@@ -963,7 +971,7 @@ async function loadArticle(slug) {
   const seccionesSpoiler = [];
   for (const sec of sections) {
     const cuerpo = htmlSeccion(sec);
-    if (SPOILER_RE.test(sec.heading) || SPOILER_RE.test(sec.lines.join(' '))) seccionesSpoiler.push({ sec, cuerpo });
+    if (sec.spoiler) seccionesSpoiler.push({ sec, cuerpo });
     else seccionesNormales.push(cuerpo);
   }
 
@@ -971,7 +979,7 @@ async function loadArticle(slug) {
     <nav class="wiki-toc mb-6 p-4 rounded border border-wiki-border bg-wiki-card/60 max-w-full" aria-label="Índice de esta ficha">
       <p class="text-xs font-bold uppercase tracking-wider text-wiki-muted mb-2">Índice de esta ficha</p>
       <div class="flex flex-wrap gap-x-4 gap-y-1">
-        ${sections.map(sec => `<a href="#${escapeHtml(idsPorSeccion.get(sec))}" class="text-xs text-wiki-accent hover:text-wiki-accentLight hover:underline">${escapeHtml(sec.heading)}</a>`).join('')}
+        ${sections.map(sec => `<a href="#${escapeHtml(idsPorSeccion.get(sec))}" class="text-xs text-wiki-accent hover:text-wiki-accentLight hover:underline">${sec.spoiler ? '<span class="text-wiki-muted" title="Contenido declarado como spoiler">[spoiler] </span>' : ''}${escapeHtml(sec.heading)}</a>`).join('')}
       </div>
     </nav>
   ` : '';
@@ -983,25 +991,40 @@ async function loadArticle(slug) {
     </details>
   ` : '';
 
-  let infoboxHtml = '';
-  if (article.infobox) {
-    const info = article.infobox;
-    const color = /^#[0-9a-fA-F]{3,8}$/.test(info.color || '') ? info.color : '#d8c39a';
-    const img = (info.image || article.image_path || '').startsWith('/assets/') ? info.image || article.image_path : '';
-    const filas = (info.attributes || []).filter(attr => attr && typeof attr.label === 'string' && typeof attr.value === 'string')
-      .map(attr => {
-        const valor = SPOILER_RE.test(attr.label) || SPOILER_RE.test(attr.value)
-          ? `<span class="spoiler-content">${escapeHtml(attr.value)}</span>` : escapeHtml(attr.value);
-        return `<div class="fandom-infobox-row"><div class="fandom-infobox-label">${escapeHtml(attr.label)}</div><div class="fandom-infobox-value">${valor}</div></div>`;
-      }).join('');
+  // La ficha se renderiza desde el perfil canónico de la base, no desde
+  // etiquetas sueltas del Markdown. El infobox crudo queda como respaldo.
+  const perfil = article.character_profile;
+  const info = article.infobox || {};
+  const color = /^#[0-9a-fA-F]{3,8}$/.test(info.color || '') ? info.color : '#d8c39a';
+  const img = (info.image || article.image_path || '').startsWith('/assets/') ? info.image || article.image_path : '';
+  let filas = '';
 
-    infoboxHtml = `
-      <aside class="fandom-infobox w-full lg:w-80" style="--infobox-accent: ${color}" aria-label="Ficha de ${escapeHtml(article.title)}">
-        ${img ? `<div class="fandom-infobox-image"><img src="${escapeHtml(img)}" alt="${escapeHtml(article.title)}" loading="lazy" decoding="async"></div>` : ''}
-        <div class="fandom-infobox-data">${filas}</div>
-      </aside>
-    `;
+  if (perfil && Array.isArray(perfil.groups)) {
+    filas = perfil.groups.map(grupo => `
+      <section class="fandom-infobox-group" data-group="${escapeHtml(grupo.key)}">
+        <h3 class="fandom-infobox-group-title">${escapeHtml(grupo.label)}</h3>
+        ${(grupo.fields || []).map(campo => {
+          const texto = escapeHtml(campo.value || SIN_DATOS);
+          const valor = campo.spoiler ? `<span class="spoiler-content">${texto}</span>` : texto;
+          const clase = campo.missing ? ' fandom-infobox-value--missing' : '';
+          const swatch = campo.key === 'dialog_color' && /^#[0-9a-fA-F]{3,8}$/.test(campo.value || '')
+            ? `<span class="fandom-infobox-swatch" style="background:${escapeHtml(campo.value)}"></span>` : '';
+          return `<div class="fandom-infobox-row" data-field="${escapeHtml(campo.key)}"><div class="fandom-infobox-label">${escapeHtml(campo.label)}</div><div class="fandom-infobox-value${clase}">${swatch}${valor}</div></div>`;
+        }).join('')}
+      </section>`).join('');
+  } else if (article.infobox) {
+    filas = (info.attributes || [])
+      .filter(attr => attr && typeof attr.label === 'string' && typeof attr.value === 'string')
+      .map(attr => `<div class="fandom-infobox-row"><div class="fandom-infobox-label">${escapeHtml(attr.label)}</div><div class="fandom-infobox-value">${escapeHtml(attr.value)}</div></div>`)
+      .join('');
   }
+
+  const infoboxHtml = filas ? `
+    <aside class="fandom-infobox w-full lg:w-80" style="--infobox-accent: ${color}" aria-label="Ficha de ${escapeHtml(article.title)}">
+      ${img ? `<div class="fandom-infobox-image"><img src="${escapeHtml(img)}" alt="${escapeHtml(article.title)}" loading="lazy" decoding="async"></div>` : ''}
+      <div class="fandom-infobox-data">${filas}</div>
+    </aside>
+  ` : '';
 
   // CON-01: estado y procedencia como metadatos, fuera del texto de lectura.
   const estado = String(article.status || 'documentado').toUpperCase();

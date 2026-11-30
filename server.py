@@ -24,6 +24,10 @@ EDIT_MODE = os.environ.get("WIKI_EDIT", "0") == "1"
 WRITE_TOKEN = os.environ.get("WIKI_WRITE_TOKEN", "")
 MAX_BODY = 1_000_000
 BASE_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE_DIR / "scripts"))
+from build import texto_fts  # noqa: E402  (misma regla de spoilers que build.py)
+from character_schema import CATEGORIAS_PERSONAJE, registrar_perfil  # noqa: E402
+
 DATA_DIR = BASE_DIR / "data"
 PUBLIC_DIR = BASE_DIR / "public"
 CONTENT_DIR = Path(os.environ.get("WIKI_CONTENT_PATH") or (BASE_DIR / "content"))
@@ -338,6 +342,12 @@ class WikiHandler(SimpleHTTPRequestHandler):
                     return
                 data = dict(row)
                 data["infobox"] = json.loads(data["infobox_json"]) if data.get("infobox_json") else None
+                fila_perfil = cur.execute(
+                    "SELECT profile_json FROM character_profiles WHERE slug = ?", (row["slug"],)
+                ).fetchone()
+                data["character_profile"] = (
+                    json.loads(fila_perfil["profile_json"]) if fila_perfil else None
+                )
                 data["backlinks"] = [r[0] for r in cur.execute(
                     "SELECT from_slug FROM links WHERE to_slug = ? ORDER BY from_slug", (row["slug"],)
                 )]
@@ -575,7 +585,12 @@ class WikiHandler(SimpleHTTPRequestHandler):
             con.execute("DELETE FROM articles_fts WHERE slug = ?", (slug,))
             con.execute("INSERT INTO articles_fts(slug,title,subtitle,summary,content_markdown,tags) VALUES (?,?,?,?,?,?)",
                         (slug, title, data.get("subtitle", ""), data.get("summary", ""),
-                         data.get("content_markdown", ""), data.get("tags", "")))
+                         texto_fts(data.get("content_markdown", "")), data.get("tags", "")))
+            if category in CATEGORIAS_PERSONAJE:
+                registrar_perfil(con, slug, infobox, status, data.get("subtitle", ""))
+            else:
+                con.execute("DELETE FROM character_profiles WHERE slug = ?", (slug,))
+                con.execute("DELETE FROM character_fields WHERE slug = ?", (slug,))
             con.commit()
         except sqlite3.Error:
             con.rollback()

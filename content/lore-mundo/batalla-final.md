@@ -15,6 +15,7 @@ La batalla final es una entrada de lore de Braviestale: Orden vigente de la bata
 
 El cierre tiene tres fases, no cuatro: Destigio en su forma humana, Lucifer volando sobre el lago de Miasma mientras el grupo queda en tierra, y la forma colosal tras una nueva inmersión y el derrumbe del suelo. El orden quedó fijado el 31-10-2026 y fue confirmado de nuevo el 28-11-2026.<sup id="ref1"><a href="#fn1">1</a></sup>
 
+<!-- spoiler -->
 ## Historia del desenlace
 
 - **CONFIRMADO.** Primera fase: Destigio pelea con su cuerpo actual en el escenario ordinario de esa zona. No se empieza sobre un puente ni entre ruinas ya derrumbadas.
