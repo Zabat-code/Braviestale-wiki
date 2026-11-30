@@ -16,5 +16,13 @@ jobs:
         run: python3 scripts/build.py --check
       - name: Integridad de la wiki
         run: python3 scripts/check_wiki.py
+      - name: Cifras documentadas
+        run: python3 scripts/update_docs_counts.py --check
+      - name: Exportación estática y seguridad
+        run: |
+          python3 scripts/export_static.py --out site
+          python3 scripts/export_static.py --check --out site
+      - name: Pruebas del exportador
+        run: python3 -m unittest tests.test_export_static
       - name: Pruebas unitarias (puerto efímero, base temporal)
         run: python3 -m unittest discover -s tests

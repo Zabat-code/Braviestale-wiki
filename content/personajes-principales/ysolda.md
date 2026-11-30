@@ -73,7 +73,7 @@ Su humor es práctico y no se deja arrebatárselo la solemnidad: «Una partida. 
 
 ## Referencias y decisiones
 
-Las rutas son relativas a la raíz del proyecto JH (`/media/gerardo/1C02208A02206ACA2/Braviestale/01-proyecto/btm-completo/jh/`), salvo cuando se indica una ruta absoluta. Cada nota declara su autoridad. Los números del texto llevan a esta lista.
+Las rutas son relativas a la raíz del proyecto JH, salvo cuando se indica una ruta absoluta. Cada nota declara su autoridad. Los números del texto llevan a esta lista.
 
 <p id="fn1">1. CONFIRMADO/DOCUMENTADO — identidad, Don, función y voz: <code>Canon de personajes (Ysolda)</code>; <code>Diálogos de Aldenbrock</code>; <code>Diálogos de la Ciudadela</code>. <a href="#ref1">↑</a> <a href="#ref1b">↑</a></p>
 

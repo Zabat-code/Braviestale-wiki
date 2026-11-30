@@ -9,6 +9,7 @@ data/*.db-wal
 data/*.db-shm
 data/.token
 # Exportación pública generada bajo demanda; se publica como artefacto, no se versiona.
+site/
 data/biblia-publica.sqlite
 server.log
 __pycache__/

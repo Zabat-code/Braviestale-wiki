@@ -8,8 +8,8 @@
 ## 0. Estado actual
 
 - Proyecto local de wiki estilo Fandom para **Braviestale** (`btm/jh`).
-- Artículos: <!-- COUNT:articulos --> **433** · Categorías:
-  <!-- COUNT:categorias --> **7** · Imágenes distintas:
+- Artículos: <!-- COUNT:articulos --> **453** · Categorías:
+  <!-- COUNT:categorias --> **9** · Imágenes distintas:
   <!-- COUNT:imagenes --> **205** (cifras generadas por `scripts/update_docs_counts.py`).
 - Base viva: `data/braviestale_wiki.db` (SQLite + FTS5, artefacto generado).
   La biblia `data/braviestale-biblia.sqlite` es un artefacto **separado**.
@@ -23,14 +23,16 @@
 `content/<categoria>/<slug>.md` manda; la DB se reconstruye con:
 
 ```bash
-python3 scripts/build.py                  # aplica migrations/0001, 0002 y 0003 si faltan
+python3 scripts/build.py                  # aplica migrations/0001 a 0004 si faltan
 python3 scripts/build.py --check          # comprueba DB vs content, sin escribir
 python3 scripts/check_wiki.py             # métricas; código 1 si hay fallos
 python3 -m unittest discover -s tests     # puerto efímero + DB temporal
 python3 scripts/update_docs_counts.py --check
+python3 scripts/export_static.py --out site
+python3 scripts/export_static.py --check --out site
 ```
 
-El build respeta `redirects` (244), `links` (76), categorías, etiquetas y
+El build respeta `redirects` (244), `links` (152), categorías, etiquetas y
 reconstruye FTS de forma determinista. Es idempotente: dos ejecuciones dan el
 mismo volcado. El editor de la interfaz escribe `content/` y la DB; una edición
 manual en Markdown sobrevive a un rebuild. `WIKI_DB_PATH` y
@@ -52,8 +54,26 @@ la familia de Mira y la biografía de Ysolda son visibles, mientras que las
 secciones declaradas siguen plegadas y fuera del FTS.
 
 Estructura: `public/` (SPA + assets WebP/PNG), `scripts/` (build, check,
-migraciones, biblia y scripts históricos), `server.py` (HTTP/API), `tests/`,
-`.github/workflows/wiki-ci.yml`, `data/` (DB publicada, biblia, backups).
+migraciones, biblia, exportador y scripts históricos), `server.py` (HTTP/API),
+`tests/`, `.github/workflows/wiki-ci.yml` y `.github/workflows/pages.yml`,
+`data/` (DB publicada, biblia, backups), `site/` (export estático generado,
+ignorado por Git).
+
+### Publicación estática y bilingüismo (Task 4/5)
+
+`content/i18n/en/<slug>.md` es el par EN de cada artículo; solo se considera
+revisado cuando `translation_status: reviewed` coincide con la columna de la
+DB. El exportador lee esos archivos sin escribirlos: el HTML de cada artículo
+ES referencia `js/en/<slug>.js`, que define `window.WIKI_EN_ARTICLE` sin
+`fetch` (la CSP pública tiene `connect-src 'none'`). Las páginas EN se
+prerenderizan; mientras la revisión esté pendiente se muestra un aviso neutro
+y no se presenta texto traducido como confirmado. El placeholder de PayPal no
+se publica nunca: si `site-config.json` sigue con `<HANDLE_PENDIENTE>`, el pie
+muestra «Enlace de donaciones pendiente de publicación».
+
+La exportación no copia `data/**`, backups, correos ni rutas de `/home/`:
+solo `public/` y páginas generadas. `pages.yml` publica desde Actions; la
+edición local sigue cerrada salvo `WIKI_EDIT=1` + `X-Wiki-Token`.
 
 ## 2. Fuentes canónicas del juego (solo lectura)
 
