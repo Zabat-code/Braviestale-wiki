@@ -21,6 +21,7 @@ La secta opera en los rincones del exterior, especialmente en la zona de Quazeli
 
 La secta no tiene una representacion publica formal, sino que su estructura es la sociedad y la cultura de la epoca.
 
+<!-- spoiler -->
 ## Muerte y derrota
 
 La muerte del lider fue un golpe decisivo para la secta, y el resto de la organizacion cayo en la presidencia.
@@ -31,6 +32,7 @@ La secta continúa los experimentos del **Forastero** bajo la interpretación de
 
 > Fuente: `game/60_secta_morwena.rpy`, `game/02_personajes.rpy`.
 
+<!-- spoiler -->
 ## La secta en las notas de worldbuilding
 
 El documento de ideas del proyecto describe células activas «mientras la secta trabaje», con presión narrativa temporal, y recomienda mostrarla mediante actitudes de NPCs, encargos y encuentros, no en monólogos únicos (`jh_worldbuilding_lore_enemigos.md`). Esta parte es **propuesta de worldbuilding**, no canon ratificado.

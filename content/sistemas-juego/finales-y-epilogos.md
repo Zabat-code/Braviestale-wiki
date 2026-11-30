@@ -16,6 +16,7 @@ Finales y epílogos es un sistema de juego de Braviestale: Combate final, desped
 y una **fiesta de completitud** (`game/69_campana_final.rpy`, `game/71_epilogos.rpy`,
 `game/99_cierre_epilogos_20261101.rpy`).
 
+<!-- spoiler -->
 ## Secuencia del final
 
 | Pieza | Label | Función |

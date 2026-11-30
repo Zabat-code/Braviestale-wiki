@@ -170,6 +170,54 @@ class ServidorTest(unittest.TestCase):
         self.assertNotIn('onclick="', app)
         self.assertTrue((ROOT / "public" / "vendor" / "purify.min.js").is_file())
 
+    # ---------- FICH-01: plantilla gobernada por la base ----------
+    def test_fich01_la_api_entrega_el_perfil_canónico(self):
+        for slug in ("mira", "ysolda"):
+            estado, _, cuerpo = pedir(self.puerto("lectura"), f"/api/articles/{slug}")
+            self.assertEqual(estado, 200, cuerpo)
+            datos = json.loads(cuerpo)
+            perfil = datos["character_profile"]
+            self.assertIsNotNone(perfil)
+            self.assertEqual(perfil["schema"], "character-fields/v1")
+            campos = {f["key"] for g in perfil["groups"] for f in g["fields"]}
+            self.assertIn("family", campos)
+            self.assertIn("role", campos)
+            self.assertIn("record_status", campos)
+            self.assertTrue(all(f["value"].strip() for g in perfil["groups"] for f in g["fields"]))
+
+    def test_fich01_la_edicion_regenera_la_plantilla(self):
+        base = {
+            "slug": "zz-ficha", "title": "Ficha de prueba",
+            "subtitle": "Sanadora de prueba", "category_slug": "personajes-secundarios",
+            "content_markdown": "Texto de prueba.",
+        }
+        origen = {"Origin": f"http://127.0.0.1:{self.puerto('edicion')}"}
+        estado, _, cuerpo = self.post("edicion", {
+            **base, "infobox": {"attributes": [
+                {"label": "Padres", "value": "Aldric y Miranda"},
+            ]},
+        }, cabeceras=origen)
+        self.assertEqual(estado, 200, cuerpo)
+        estado, _, cuerpo = pedir(self.puerto("lectura"), "/api/articles/zz-ficha")
+        self.assertEqual(estado, 200, cuerpo)
+        perfil = json.loads(cuerpo)["character_profile"]
+        familia = next(f for g in perfil["groups"] for f in g["fields"] if f["key"] == "family")
+        self.assertEqual(familia["value"], "Aldric y Miranda")
+        self.assertEqual(familia["source_label"], "Padres")
+
+        # La edición posterior cambia la etiqueta, no el campo canónico.
+        estado, _, cuerpo = self.post("edicion", {
+            **base, "infobox": {"attributes": [
+                {"label": "Familiares", "value": "Sin familia registrada"},
+            ]},
+        }, cabeceras=origen)
+        self.assertEqual(estado, 200, cuerpo)
+        estado, _, cuerpo = pedir(self.puerto("lectura"), "/api/articles/zz-ficha")
+        perfil = json.loads(cuerpo)["character_profile"]
+        familia = next(f for g in perfil["groups"] for f in g["fields"] if f["key"] == "family")
+        self.assertEqual(familia["value"], "Sin familia registrada")
+        self.assertEqual(familia["source_label"], "Familiares")
+
     # ---------- SEG-03: servidor multiproceso y límites ----------
     def test_seg03_una_conexion_colgada_no_bloquea(self):
         with socket.create_connection(("127.0.0.1", self.puerto("lectura")), timeout=3) as lenta:

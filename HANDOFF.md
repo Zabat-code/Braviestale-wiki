@@ -23,18 +23,33 @@
 `content/<categoria>/<slug>.md` manda; la DB se reconstruye con:
 
 ```bash
-python3 scripts/build.py                  # aplica migrations/0001 y 0002 si faltan
+python3 scripts/build.py                  # aplica migrations/0001, 0002 y 0003 si faltan
 python3 scripts/build.py --check          # comprueba DB vs content, sin escribir
 python3 scripts/check_wiki.py             # métricas; código 1 si hay fallos
 python3 -m unittest discover -s tests     # puerto efímero + DB temporal
 python3 scripts/update_docs_counts.py --check
 ```
 
-El build respeta `redirects` (244), `links` (72), categorías, etiquetas y
+El build respeta `redirects` (244), `links` (76), categorías, etiquetas y
 reconstruye FTS de forma determinista. Es idempotente: dos ejecuciones dan el
 mismo volcado. El editor de la interfaz escribe `content/` y la DB; una edición
 manual en Markdown sobrevive a un rebuild. `WIKI_DB_PATH` y
 `WIKI_CONTENT_PATH` permiten trabajar sobre copias sin tocar los originales.
+
+### Plantilla única de personajes (FICH-01)
+
+`scripts/character_schema.py` es la única definición de campos de personaje.
+`build.py` lee las 32 variantes históricas de etiquetas del infobox y las
+normaliza a 19 campos canónicos en `character_profiles` y `character_fields`;
+la SPA renderiza esa tabla, nunca las etiquetas sueltas. Los campos de la
+plantilla que no tienen dato muestran «Información aún no disponible» y los
+contextuales se omiten. No hay que editar fichas una por una: se edita el
+Markdown o el esquema y se reconstruye la base.
+
+Los spoilers ya no se infieren por palabras como «falleció» o «final»: solo se
+oculta una sección si va precedida de `<!-- spoiler -->` en el Markdown. Por eso
+la familia de Mira y la biografía de Ysolda son visibles, mientras que las
+secciones declaradas siguen plegadas y fuera del FTS.
 
 Estructura: `public/` (SPA + assets WebP/PNG), `scripts/` (build, check,
 migraciones, biblia y scripts históricos), `server.py` (HTTP/API), `tests/`,

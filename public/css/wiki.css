@@ -145,6 +145,34 @@ header {
   font-weight: 500;
 }
 
+/* Plantilla única de personajes: agrupa los campos canónicos de la base. */
+.fandom-infobox-group + .fandom-infobox-group {
+  border-top: 1px solid var(--btm-line);
+}
+.fandom-infobox-group-title {
+  padding: 0.45rem 0.8rem 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--btm-gold);
+  background: rgba(102, 84, 59, 0.18);
+}
+.fandom-infobox-value--missing {
+  color: var(--btm-muted);
+  font-style: italic;
+  font-weight: 400;
+}
+.fandom-infobox-swatch {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.35rem;
+  border: 1px solid var(--btm-line);
+  border-radius: 0.15rem;
+  vertical-align: baseline;
+}
+
 /* Acordeones de ficha */
 .wiki-accordion {
   border: 1px solid var(--btm-line);

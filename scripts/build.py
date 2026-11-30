@@ -32,6 +32,12 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import quote
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from character_schema import (  # noqa: E402
+    CAMPOS_COLUMNAS, CATEGORIAS_PERSONAJE, campos_de_perfil, estado_real_perfiles,
+    perfil_personaje,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONTENT = ROOT / "content"
 DEFAULT_DB = ROOT / "data" / "braviestale_wiki.db"
@@ -90,9 +96,8 @@ CREATE VIRTUAL TABLE IF NOT EXISTS articles_fts USING fts5(
 );
 """
 
-SPOILER_RE = re.compile(
-    r"(muerte|fallec|final|desenlace|secta|postgame|traici|asesin|desapar|derrot)", re.I
-)
+# CON-02: un spoiler se declara, no se adivina por palabras del texto.
+SPOILER_MARKER_RE = re.compile(r"^\s*<!--\s*spoiler\s*-->\s*$", re.I)
 WIKI_LINK_RE = re.compile(r"#/wiki/([a-z0-9-]+)")
 BRACKET_LINK_RE = re.compile(r"\[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]")
 
@@ -228,25 +233,34 @@ def redirecciones_para(articulo):
     return []
 
 
-def texto_fts(markdown):
-    """Excluye de búsqueda las secciones marcadas como spoiler (CON-02)."""
-    lineas = (markdown or "").split("\n")
+def secciones_markdown(markdown):
+    """Devuelve (intro, secciones) respetando ``<!-- spoiler -->`` (CON-02)."""
     intro, secciones, actual = [], [], None
-    for linea in lineas:
+    marcado = False
+    for linea in (markdown or "").split("\n"):
+        if SPOILER_MARKER_RE.match(linea):
+            marcado = True
+            continue
         encontrado = re.match(r"^##\s+(.+)$", linea)
         if encontrado:
             if actual:
                 secciones.append(actual)
-            actual = (encontrado.group(1).strip(), [])
+            actual = {"heading": encontrado.group(1).strip(), "lines": [], "spoiler": marcado}
+            marcado = False
         elif actual is None:
             intro.append(linea)
         else:
-            actual[1].append(linea)
+            actual["lines"].append(linea)
     if actual:
         secciones.append(actual)
+    return intro, secciones
+
+
+def texto_fts(markdown):
+    """Excluye de búsqueda solo las secciones declaradas como spoiler."""
+    intro, secciones = secciones_markdown(markdown)
     partes = [" ".join(intro)]
-    partes.extend(" ".join(lineas) for titulo, lineas in secciones
-                  if not SPOILER_RE.search(titulo))
+    partes.extend(" ".join(sec["lines"]) for sec in secciones if not sec["spoiler"])
     return "\n".join(partes)
 
 
@@ -288,6 +302,24 @@ def recoger_contenido(content):
             "review_note": nulo_o_texto(meta, "review_note"),
         })
 
+    # Fichas de personaje: una sola plantilla gobernada por character_schema.
+    perfiles, campos_personaje = {}, {}
+    for articulo in articulos:
+        if articulo["category_slug"] not in CATEGORIAS_PERSONAJE:
+            continue
+        try:
+            infobox = json.loads(articulo["infobox_json"] or "{}")
+        except (TypeError, ValueError):
+            infobox = {}
+        perfil = perfil_personaje(infobox, articulo["status"], articulo["subtitle"])
+        if not perfil:
+            continue
+        perfiles[articulo["slug"]] = perfil
+        campos_personaje[articulo["slug"]] = {
+            tuple(fila[c] for c in CAMPOS_COLUMNAS)
+            for fila in campos_de_perfil(articulo["slug"], perfil)
+        }
+
     slugs = set(vistos)
     enlaces = set()
     for articulo in articulos:
@@ -322,6 +354,8 @@ def recoger_contenido(content):
         "etiquetas": etiquetas,
         "categorias_por_articulo": {a["slug"]: a["category_slug"] for a in articulos},
         "fts": fts,
+        "perfiles": perfiles,
+        "campos_personaje": campos_personaje,
     }
 
 
@@ -365,6 +399,7 @@ def estado_real(con):
             "SELECT at.slug,t.name FROM article_tags at JOIN tags t ON t.id=at.tag_id ORDER BY t.name"):
         etiquetas.setdefault(slug, []).append(nombre)
     cats_art = {r[0]: r[1] for r in con.execute("SELECT slug,category_slug FROM article_categories")}
+    perfiles, campos_personaje = estado_real_perfiles(con)
     fts = {}
     for r in con.execute(
             "SELECT slug,title,subtitle,summary,content_markdown,tags FROM articles_fts"):
@@ -377,6 +412,8 @@ def estado_real(con):
         "etiquetas": etiquetas,
         "categorias_por_articulo": cats_art,
         "fts": fts,
+        "perfiles": perfiles,
+        "campos_personaje": campos_personaje,
     }
 
 
@@ -417,8 +454,19 @@ def comparar(deseado, real):
         añadir("article_categories no coincide con el frontmatter")
     if deseado["fts"] != real["fts"]:
         añadir("articles_fts no coincide con el contenido (reejecuta build.py)")
+    if deseado["perfiles"] != real["perfiles"]:
+        for slug in sorted(set(deseado["perfiles"]) | set(real["perfiles"])):
+            if deseado["perfiles"].get(slug) != real["perfiles"].get(slug):
+                añadir(f"character_profile no coincide con el esquema: {slug}")
+    ds_campos = set().union(*deseado["campos_personaje"].values()) if deseado["campos_personaje"] else set()
+    rs_campos = set(real["campos_personaje"])
+    for fila in sorted(ds_campos - rs_campos):
+        añadir(f"falta character_fields: {fila}")
+    for fila in sorted(rs_campos - ds_campos):
+        añadir(f"sobra character_fields: {fila}")
     total = sum(len(v) for v in
-                (deseado["redirecciones"], deseado["enlaces"], deseado["fts"], deseado["articulos"]))
+                (deseado["redirecciones"], deseado["enlaces"], deseado["fts"],
+                 deseado["articulos"], deseado["perfiles"]))
     return fallos, total
 
 
@@ -445,6 +493,19 @@ def escribir(con, deseado):
             con.execute(sql_update, valores[1:] + (slug,))
         else:
             con.execute(sql_insert, valores)
+
+    # Fichas de personaje: la tabla se reescribe completa desde el esquema.
+    con.execute("DELETE FROM character_profiles")
+    con.execute("DELETE FROM character_fields")
+    sql_campos = ("INSERT INTO character_fields(" + ",".join(CAMPOS_COLUMNAS) + ") VALUES ("
+                  + ",".join("?" for _ in CAMPOS_COLUMNAS) + ")")
+    for slug in sorted(deseado["perfiles"]):
+        con.execute(
+            "INSERT INTO character_profiles(slug,profile_json,updated_at) VALUES (?,?,'generado')",
+            (slug, json.dumps(deseado["perfiles"][slug], ensure_ascii=False, sort_keys=True)),
+        )
+    for filas in deseado["campos_personaje"].values():
+        con.executemany(sql_campos, sorted(filas))
 
     con.execute("DELETE FROM article_categories")
     for slug, categoria in sorted(deseado["categorias_por_articulo"].items()):
@@ -529,6 +590,7 @@ def run(args):
         "redirecciones": len(deseado["redirecciones"]),
         "enlaces": len(deseado["enlaces"]),
         "etiquetas": len({n for lista in deseado["etiquetas"].values() for n in lista}),
+        "perfiles_personaje": len(deseado["perfiles"]),
     }, ensure_ascii=False))
     return 0
 
