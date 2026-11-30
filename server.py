@@ -39,6 +39,7 @@ SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 ALLOWED_CATEGORIES = {
     "personajes-principales", "personajes-secundarios", "bestiario-enemigos",
     "regiones", "facciones", "sistemas-juego", "lore-mundo",
+    "guia", "historia",
 }
 
 if not WRITE_TOKEN and EDIT_MODE:

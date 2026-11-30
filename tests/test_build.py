@@ -4,11 +4,16 @@ from __future__ import annotations
 
 import json
 import sqlite3
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from _helpers import ROOT, construir_base, copiar_contenido, ejecutar, volcado_hash
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _helpers import ROOT, construir_base, copiar_contenido, ejecutar, volcado_hash  # noqa: E402
+
+sys.path.insert(0, str(ROOT / "scripts"))
+from build import CATEGORY_DEFAULTS, recoger_contenido  # noqa: E402
 
 
 class BuildTest(unittest.TestCase):
@@ -35,11 +40,12 @@ class BuildTest(unittest.TestCase):
             cats = con.execute("SELECT COUNT(*) FROM categories").fetchone()[0]
             redir = con.execute("SELECT COUNT(*) FROM redirects").fetchone()[0]
             enlaces = con.execute("SELECT COUNT(*) FROM links").fetchone()[0]
-            self.assertEqual((total, fts, cats, redir, enlaces), (433, 433, 7, 244, 76))
+            self.assertEqual((total, fts, cats, redir, enlaces), (453, 453, 9, 244, 152))
             self.assertEqual(list(con.execute("PRAGMA foreign_key_check")), [])
             self.assertEqual(
                 con.execute("SELECT version FROM schema_migrations ORDER BY version").fetchall(),
-                [("0001_auditoria",), ("0002_metadata",), ("0003_character_fields",)],
+                [("0001_auditoria",), ("0002_metadata",), ("0003_character_fields",),
+                 ("0004_i18n",)],
             )
         finally:
             con.close()
@@ -144,6 +150,48 @@ class CharacterFieldsBuildTest(unittest.TestCase):
             self.assertNotIn("La muerte del lider", fts_secta)
         finally:
             con.close()
+
+
+class CategoriasContenidoTest(unittest.TestCase):
+    def test_categorias_nuevas_aceptadas(self):
+        slugs = {fila[0] for fila in CATEGORY_DEFAULTS}
+        assert {"guia", "historia"} <= slugs
+
+    def test_estados_publicados_visibles(self):
+        import os
+
+        articulos = recoger_contenido(ROOT / "content")["articulos"].values()
+        nuevos = [a for a in articulos if a["category_slug"] in {"guia", "historia"}]
+        assert len(nuevos) == 20, len(nuevos)
+
+        por_slug = {a["slug"]: a for a in nuevos}
+        slugs_ruling = {
+            "guia-indice", "historia-indice", "historia-aldenbrock",
+            "historia-extenia", "historia-quazelia",
+            "historia-continente-olvidado", "historia-batalla-final",
+        }
+        assert slugs_ruling <= set(por_slug), set(por_slug)
+
+        for articulo in nuevos:
+            assert articulo["status"].strip(), articulo["slug"]
+            assert articulo["status"] != "CONFIRMADO", articulo["slug"]
+
+        for slug in ("romances", "mundo-abierto"):
+            assert "PENDIENTE" in por_slug[slug]["content_markdown"], slug
+
+        assert {"guia", "historia"} <= {fila[0] for fila in CATEGORY_DEFAULTS}
+
+        anterior = os.environ.get("WIKI_EDIT")
+        os.environ["WIKI_EDIT"] = "0"
+        try:
+            import server  # noqa: E402
+
+            assert {"guia", "historia"} <= server.ALLOWED_CATEGORIES
+        finally:
+            if anterior is None:
+                os.environ.pop("WIKI_EDIT", None)
+            else:
+                os.environ["WIKI_EDIT"] = anterior
 
 
 if __name__ == "__main__":

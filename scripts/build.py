@@ -37,13 +37,14 @@ from character_schema import (  # noqa: E402
     CAMPOS_COLUMNAS, CATEGORIAS_PERSONAJE, campos_de_perfil, estado_real_perfiles,
     perfil_personaje,
 )
+from i18n import load_english_article_from  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONTENT = ROOT / "content"
 DEFAULT_DB = ROOT / "data" / "braviestale_wiki.db"
 MIGRATIONS_DIR = ROOT / "scripts" / "migrations"
 
-# Etiquetas visibles de las siete secciones publicadas. No son canon: son
+# Etiquetas visibles de las nueve secciones publicadas. No son canon: son
 # solamente los nombres que ya tenía la base publicada (DAT-02).
 CATEGORY_DEFAULTS = (
     ("personajes-principales", "Compañeros Principales",
@@ -60,6 +61,10 @@ CATEGORY_DEFAULTS = (
      "Magia, combate, armas, objetos, progresión, música y campaña.", "swords", 6),
     ("lore-mundo", "Mundo y Cronología",
      "Cosmogonía, Dones, Miasma, templos, secta y cronología del mundo.", "book-open", 7),
+    ("guia", "Guía",
+     "Cómo jugar: recorrido, misiones, armas, compañeros y actividades opcionales.", "compass", 8),
+    ("historia", "Historia",
+     "Los doce capítulos de la historia de Braviestale, con spoilers declarados.", "scroll-text", 9),
 )
 
 BASE_SCHEMA = """
@@ -77,6 +82,9 @@ CREATE TABLE IF NOT EXISTS articles (
     subtitle TEXT,
     category_slug TEXT NOT NULL,
     summary TEXT,
+    title_en TEXT,
+    summary_en TEXT,
+    translation_status TEXT DEFAULT 'pending',
     content_markdown TEXT NOT NULL,
     infobox_json TEXT,
     image_path TEXT,
@@ -268,7 +276,9 @@ def recoger_contenido(content):
     """Devuelve el estado deseado leído solo de content/*.md."""
     if not content.is_dir():
         raise ValueError(f"No existe el directorio de contenido {content}")
-    archivos = sorted(content.rglob("*.md"))
+    # content/i18n/** son pares EN versionados, no artículos ES: no se ingieren.
+    archivos = sorted(p for p in content.rglob("*.md")
+                      if "i18n" not in p.relative_to(content).parts)
     if not archivos:
         raise ValueError(f"No hay archivos .md en {content}")
     permitidas = {fila[0] for fila in CATEGORY_DEFAULTS}
@@ -286,12 +296,18 @@ def recoger_contenido(content):
         if slug in vistos:
             raise ValueError(f"Slug duplicado: {slug} ({archivo} y {vistos[slug]})")
         vistos[slug] = archivo
+        ingles = load_english_article_from(slug, content) or {}
+        titulo, resumen = valor(meta, "title"), valor(meta, "summary")
         articulos.append({
             "slug": slug,
-            "title": valor(meta, "title"),
+            "title": titulo,
             "subtitle": valor(meta, "subtitle"),
             "category_slug": categoria,
-            "summary": valor(meta, "summary"),
+            "summary": resumen,
+            "title_en": str(ingles.get("title") or titulo),
+            "summary_en": str(ingles.get("summary") or resumen),
+            "translation_status": ("reviewed" if ingles.get("translation_status") == "reviewed"
+                                   else "pending"),
             "content_markdown": cuerpo,
             "infobox_json": json_texto(meta, "infobox", {}),
             "image_path": nulo_o_texto(meta, "image"),
@@ -380,6 +396,9 @@ def estado_real(con):
             "subtitle": r["subtitle"] or "",
             "category_slug": r["category_slug"],
             "summary": r["summary"] or "",
+            "title_en": r.get("title_en") or "",
+            "summary_en": r.get("summary_en") or "",
+            "translation_status": r.get("translation_status") or "pending",
             "content_markdown": r["content_markdown"] or "",
             "infobox_json": normalizar_json(r.get("infobox_json"), {}),
             "image_path": r["image_path"] or None,
@@ -479,8 +498,9 @@ def escribir(con, deseado):
     for slug in [r[0] for r in con.execute("SELECT slug FROM articles") if r[0] not in slugss]:
         con.execute("DELETE FROM articles WHERE slug=?", (slug,))
 
-    columnas = ("slug", "title", "subtitle", "category_slug", "summary", "content_markdown",
-                "infobox_json", "image_path", "tags", "status", "sources", "internal_id", "review_note")
+    columnas = ("slug", "title", "subtitle", "category_slug", "summary", "title_en", "summary_en",
+                "translation_status", "content_markdown", "infobox_json", "image_path", "tags",
+                "status", "sources", "internal_id", "review_note")
     actualizacion = ", ".join(f"{c}=?" for c in columnas if c != "slug")
     sql_insert = (f"INSERT INTO articles({','.join(columnas)}) "
                   f"VALUES ({','.join('?' for _ in columnas)})")
