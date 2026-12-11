@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'">
+  <title>Progression and Levels</title>
+  <meta name="description" content="HP, MP and attribute curves for the seven playable profiles, from level 1 to 100.">
+  <base href="/Braviestale-wiki/">
+  <link rel="canonical" href="https://zabat-code.github.io/Braviestale-wiki/en/wiki/progresion-niveles/">
+  <link rel="alternate" hreflang="es" href="https://zabat-code.github.io/Braviestale-wiki/wiki/progresion-niveles/">
+<link rel="alternate" hreflang="en" href="https://zabat-code.github.io/Braviestale-wiki/en/wiki/progresion-niveles/">
+<link rel="alternate" hreflang="x-default" href="https://zabat-code.github.io/Braviestale-wiki/wiki/progresion-niveles/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Progression and Levels">
+  <meta property="og:description" content="HP, MP and attribute curves for the seven playable profiles, from level 1 to 100.">
+  <meta property="og:url" content="https://zabat-code.github.io/Braviestale-wiki/en/wiki/progresion-niveles/">
+  <meta property="og:locale" content="en_US">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Progression and Levels",
+  "description": "HP, MP and attribute curves for the seven playable profiles, from level 1 to 100.",
+  "url": "https://zabat-code.github.io/Braviestale-wiki/en/wiki/progresion-niveles/",
+  "inLanguage": "en",
+  "articleSection": "sistemas-juego",
+  "dateModified": "2026-11-25 00:21:43",
+  "mainEntityOfPage": "https://zabat-code.github.io/Braviestale-wiki/en/wiki/progresion-niveles/"
+}</script>
+  <link rel="stylesheet" href="css/wiki.css">
+  <link rel="stylesheet" href="css/wiki-static.css">
+</head>
+<body class="bg-wiki-dark text-wiki-text min-h-screen flex flex-col font-sans antialiased">
+  <a href="index.html" class="wiki-skip-link">Skip to main content</a>
+  <header class="sticky top-0 z-50 bg-wiki-dark/95 border-b border-wiki-border px-4 py-2.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+      <a href="index.html" class="font-extrabold tracking-wider text-lg text-wiki-accent">Braviestale</a>
+      <nav aria-label="Explore wiki" class="flex items-center gap-3 text-xs text-wiki-accent">
+        <a href="index.html">Home</a>
+        <a href="wiki/index.html">Published articles</a>
+        <a href="index.html#categorias">Categories</a>
+      </nav>
+    </div>
+  </header>
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-6" id="mainContent">
+    <article class="space-y-6 animate-fadeIn">
+      <header>
+        <h1 class="wiki-title text-3xl font-extrabold" data-i18n-article="title">Progression and Levels</h1>
+        <p class="text-base text-wiki-accent">Curvas de experiencia adaptadas de Final Fantasy IV</p>
+        <p class="text-sm text-wiki-muted">HP, MP and attribute curves for the seven playable profiles, from level 1 to 100.</p>
+      </header>
+      
+      
+      <div class="article-layout">
+        <aside class="fandom-infobox"><h2 class="wiki-title">Progresión y niveles</h2><div class="fandom-infobox-row"><div class="fandom-infobox-label">Perfiles</div><div class="fandom-infobox-value">7</div></div><div class="fandom-infobox-row"><div class="fandom-infobox-label">Rango</div><div class="fandom-infobox-value">1–100</div></div><div class="fandom-infobox-row"><div class="fandom-infobox-label">Adaptación</div><div class="fandom-infobox-value">Interpolación de puntos de referencia; nivel inicial remapeado a 1; HP/PM reescalados; atributos propios; después de 70 extensión determinista, sin pérdidas aleatorias de stats.</div></div></aside>
+        <div class="article-main wiki-prose" data-i18n-article="body" data-article-body><p>Progression and Levels is a game system in Braviestale: HP, MP and attribute curves for the seven playable profiles, from level 1 to 100.</p>
+<h2>How it was built</h2>
+<ul><li><code>referencia</code>: «FFIV main 2D/PSP game; points published as data extracted from the PSP. Not a complete dump of the game.»</li><li><code>adaptacion</code>: «Interpolation of reference points; starting level remapped to 1; HP/MP rescaled; custom attributes; after level 70, deterministic extension with no random stat losses.»</li><li><code>columnas_referencia</code>: <code>nivel</code>, <code>hp</code>, <code>mp</code>, <code>fue</code>, <code>agi</code>, <code>vit</code>, <code>int</code>, <code>sab</code>.</li><li>The custom curves add <code>def</code>, <code>per</code>, <code>vol</code>, <code>sue</code> and <code>car</code> to those columns.</li></ul>
+<h2>Adapted profiles</h2>
+<p>| Profile | Role | Reference | Initial HP | Initial MP |<br>|---|---|---|---:|---:|<br>| Kael (<code>prota</code>) | Balanced bearer | cecil ×1 | 80 | 18 |<br>| Dorian | Resilient warrior | kain ×1 | 90 | 12 |<br>| Mira | Balanced mage | rosa ×0.5, palom ×0.5 | 65 | 28 |<br>| Wren | Healer | rosa ×1 | 70 | 32 |<br>| Theron | Offensive mage | palom ×1 | 60 | 30 |<br>| Sable | Swift fighter | edge ×1 | 75 | 12 |<br>| Elyra | Explorer | edge ×0.6, rosa ×0.4 | 75 | 20 |</p>
+<h2>Level curves (sample)</h2>
+<p>Levels 1, 10, 20, 30, 40, 50, 60, 70 and 100 are shown. The complete table, level by level up to 100, is in the cited JSON.</p>
+<h3>Kael (`prota`)</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 80 | 18 | 7 | 6 | 6 | 5 | 6 | 3 | 5 | 5 | 4 | 5 |<br>| 10 | 186 | 41 | 10 | 8 | 9 | 9 | 10 | 5 | 6 | 8 | 6 | 6 |<br>| 20 | 354 | 67 | 16 | 9 | 15 | 11 | 14 | 9 | 7 | 11 | 8 | 8 |<br>| 30 | 575 | 93 | 27 | 13 | 24 | 16 | 18 | 16 | 9 | 14 | 11 | 10 |<br>| 40 | 1045 | 119 | 38 | 18 | 32 | 20 | 22 | 21 | 12 | 17 | 13 | 12 |<br>| 50 | 1738 | 145 | 52 | 22 | 41 | 25 | 27 | 28 | 15 | 21 | 16 | 14 |<br>| 60 | 2460 | 171 | 66 | 27 | 51 | 29 | 31 | 34 | 18 | 24 | 18 | 16 |<br>| 70 | 3249 | 200 | 74 | 31 | 60 | 33 | 36 | 41 | 20 | 28 | 21 | 18 |<br>| 100 | 4904 | 260 | 93 | 41 | 79 | 40 | 45 | 54 | 26 | 34 | 28 | 24 |</p>
+<h3>Dorian</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 90 | 12 | 8 | 6 | 8 | 3 | 4 | 5 | 5 | 7 | 4 | 5 |<br>| 10 | 295 | 28 | 14 | 10 | 14 | 4 | 7 | 9 | 7 | 9 | 6 | 6 |<br>| 20 | 616 | 46 | 23 | 15 | 21 | 4 | 10 | 14 | 10 | 12 | 8 | 8 |<br>| 30 | 1029 | 64 | 32 | 20 | 28 | 5 | 13 | 19 | 13 | 14 | 11 | 10 |<br>| 40 | 1564 | 82 | 42 | 25 | 35 | 6 | 17 | 24 | 16 | 17 | 13 | 12 |<br>| 50 | 2214 | 100 | 52 | 30 | 43 | 7 | 22 | 30 | 19 | 20 | 16 | 14 |<br>| 60 | 2896 | 118 | 59 | 35 | 50 | 8 | 25 | 34 | 22 | 23 | 18 | 16 |<br>| 70 | 3582 | 138 | 66 | 39 | 57 | 8 | 28 | 39 | 25 | 25 | 21 | 18 |<br>| 100 | 5022 | 180 | 80 | 49 | 71 | 10 | 35 | 49 | 31 | 30 | 28 | 24 |</p>
+<h3>Mira</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 65 | 28 | 4 | 7 | 5 | 8 | 8 | 3 | 5 | 5 | 4 | 5 |<br>| 10 | 223 | 79 | 10 | 10 | 9 | 12 | 12 | 6 | 7 | 8 | 6 | 6 |<br>| 20 | 457 | 134 | 15 | 13 | 14 | 17 | 16 | 9 | 9 | 11 | 8 | 8 |<br>| 30 | 761 | 188 | 19 | 15 | 19 | 22 | 21 | 13 | 10 | 15 | 11 | 10 |<br>| 40 | 1137 | 243 | 23 | 18 | 23 | 26 | 27 | 16 | 12 | 19 | 13 | 12 |<br>| 50 | 1570 | 298 | 27 | 21 | 28 | 31 | 32 | 19 | 13 | 23 | 16 | 14 |<br>| 60 | 2031 | 352 | 30 | 25 | 33 | 36 | 35 | 23 | 16 | 25 | 18 | 16 |<br>| 70 | 2529 | 408 | 34 | 28 | 37 | 40 | 38 | 25 | 18 | 28 | 21 | 18 |<br>| 100 | 3577 | 524 | 41 | 34 | 45 | 50 | 43 | 31 | 21 | 31 | 28 | 24 |</p>
+<h3>Wren</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 70 | 32 | 3 | 6 | 5 | 6 | 9 | 3 | 5 | 7 | 4 | 5 |<br>| 10 | 233 | 90 | 9 | 10 | 9 | 7 | 15 | 6 | 7 | 12 | 6 | 6 |<br>| 20 | 480 | 149 | 15 | 13 | 14 | 9 | 23 | 9 | 9 | 18 | 8 | 8 |<br>| 30 | 803 | 212 | 21 | 16 | 19 | 11 | 31 | 13 | 11 | 24 | 11 | 10 |<br>| 40 | 1205 | 276 | 27 | 18 | 23 | 12 | 40 | 16 | 12 | 30 | 13 | 12 |<br>| 50 | 1671 | 339 | 33 | 21 | 28 | 14 | 48 | 19 | 14 | 36 | 16 | 14 |<br>| 60 | 2166 | 400 | 36 | 24 | 34 | 15 | 53 | 23 | 16 | 40 | 18 | 16 |<br>| 70 | 2699 | 462 | 39 | 28 | 37 | 17 | 57 | 25 | 18 | 43 | 21 | 18 |<br>| 100 | 3819 | 592 | 46 | 34 | 44 | 20 | 65 | 30 | 22 | 49 | 28 | 24 |</p>
+<h3>Theron</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 60 | 30 | 3 | 6 | 4 | 9 | 6 | 3 | 5 | 5 | 4 | 5 |<br>| 10 | 201 | 89 | 9 | 8 | 8 | 16 | 7 | 6 | 6 | 6 | 6 | 6 |<br>| 20 | 403 | 152 | 13 | 10 | 13 | 24 | 9 | 9 | 7 | 7 | 8 | 8 |<br>| 30 | 663 | 213 | 16 | 13 | 18 | 32 | 11 | 13 | 9 | 9 | 11 | 10 |<br>| 40 | 982 | 274 | 17 | 16 | 22 | 40 | 12 | 16 | 11 | 10 | 13 | 12 |<br>| 50 | 1345 | 335 | 19 | 19 | 27 | 47 | 14 | 19 | 13 | 11 | 16 | 14 |<br>| 60 | 1734 | 397 | 22 | 23 | 31 | 55 | 16 | 22 | 15 | 12 | 18 | 16 |<br>| 70 | 2157 | 461 | 26 | 26 | 36 | 63 | 18 | 25 | 17 | 14 | 21 | 18 |<br>| 100 | 3047 | 594 | 35 | 32 | 45 | 79 | 21 | 32 | 21 | 16 | 28 | 24 |</p>
+<h3>Sable</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 75 | 12 | 7 | 9 | 6 | 3 | 3 | 3 | 6 | 5 | 4 | 5 |<br>| 10 | 332 | 27 | 12 | 13 | 10 | 5 | 5 | 6 | 8 | 6 | 6 | 6 |<br>| 20 | 643 | 44 | 18 | 17 | 14 | 8 | 7 | 9 | 11 | 8 | 8 | 8 |<br>| 30 | 981 | 61 | 24 | 21 | 17 | 11 | 9 | 11 | 13 | 10 | 11 | 10 |<br>| 40 | 1341 | 78 | 30 | 25 | 22 | 14 | 10 | 14 | 16 | 10 | 13 | 12 |<br>| 50 | 1754 | 95 | 34 | 29 | 26 | 17 | 11 | 17 | 18 | 11 | 16 | 14 |<br>| 60 | 2204 | 112 | 38 | 33 | 29 | 20 | 13 | 19 | 20 | 12 | 18 | 16 |<br>| 70 | 2685 | 129 | 42 | 37 | 33 | 23 | 15 | 22 | 23 | 14 | 21 | 18 |<br>| 100 | 3696 | 165 | 51 | 46 | 40 | 29 | 18 | 27 | 28 | 16 | 28 | 24 |</p>
+<h3>Elyra</h3>
+<p>| nivel | hp | mp | fue | agi | vit | int | sab | def | per | vol | sue | car |<br>|---|---|---|---|---|---|---|---|---|---|---|---|---|<br>| 1 | 75 | 20 | 6 | 8 | 6 | 6 | 6 | 3 | 8 | 5 | 4 | 5 |<br>| 10 | 289 | 47 | 11 | 12 | 10 | 8 | 10 | 6 | 10 | 8 | 6 | 6 |<br>| 20 | 570 | 75 | 17 | 16 | 14 | 10 | 14 | 9 | 13 | 11 | 8 | 8 |<br>| 30 | 898 | 104 | 23 | 19 | 18 | 13 | 18 | 11 | 15 | 14 | 11 | 10 |<br>| 40 | 1273 | 134 | 29 | 23 | 23 | 15 | 23 | 15 | 17 | 18 | 13 | 12 |<br>| 50 | 1705 | 164 | 34 | 26 | 27 | 17 | 27 | 18 | 19 | 21 | 16 | 14 |<br>| 60 | 2170 | 193 | 38 | 30 | 32 | 20 | 29 | 21 | 21 | 22 | 18 | 16 |<br>| 70 | 2669 | 222 | 41 | 33 | 35 | 22 | 32 | 23 | 23 | 24 | 21 | 18 |<br>| 100 | 3717 | 283 | 49 | 41 | 42 | 27 | 38 | 28 | 28 | 29 | 28 | 24 |</p>
+<h2>Original reference points</h2>
+<p>External source used by the adapter (not Braviestale canon):</p>
+<ul><li>cecil: https://finalfantasy.fandom.com/wiki/Cecil_(Final_Fantasy_IV_party_member)</li><li>kain: https://finalfantasy.fandom.com/wiki/Kain_(Final_Fantasy_IV_party_member)</li><li>rosa: https://finalfantasy.fandom.com/wiki/Rosa_(Final_Fantasy_IV_party_member)</li><li>edge: https://finalfantasy.fandom.com/wiki/Edge_(Final_Fantasy_IV_party_member)</li><li>palom: https://finalfantasy.fandom.com/wiki/Palom_(Final_Fantasy_IV_party_member)</li></ul>
+<h2>See also</h2>
+<ul><li>[[Los Dones y Afinidades Elementales]]</li><li>[[Magias por personaje]]</li><li>[[Objetos y materiales]]</li></ul></div>
+      </div>
+      <p class="text-xs text-wiki-muted">PENDIENTE</p>
+      <details class="wiki-accordion wiki-technical-details"><summary>Public sources and provenance</summary><div class="wiki-accordion-body"><p>PENDIENTE</p><ul><li>docs/wiki_lore/PENDIENTES_CANON.md</li></ul></div></details>
+    </article>
+  </main>
+  <footer class="bg-wiki-deep border-t border-wiki-border py-6 text-center text-xs text-wiki-muted">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>Braviestale Wiki · archive of characters, places and stories</span>
+      <span><span>Donation link pending publication</span></span>
+    </div>
+  </footer>
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/static-page.js"></script>
+</body>
+</html>

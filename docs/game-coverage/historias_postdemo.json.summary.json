@@ -1,0 +1,19 @@
+{
+  "file": "/home/gerardo/Desktop/btm/jh/game/data/historias_postdemo.json",
+  "type": "dict",
+  "keys": [
+    "version",
+    "personajes",
+    "reparto",
+    "arcos",
+    "fuentes",
+    "excepciones",
+    "nombres_regionales"
+  ],
+  "personajes_count": 166,
+  "reparto_count": 81,
+  "arcos_count": 42,
+  "fuentes_count": 2,
+  "excepciones_count": 3,
+  "nombres_regionales_count": 3
+}

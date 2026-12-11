@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "guardia-coliseo-izq",
+  "title": "Coliseum Guard (tall blond)",
+  "summary": "Tall blond guard of the Coliseum; his fear of Sable depends on the active slots.",
+  "body": "Coliseum Guard (tall blond) is a supporting character in Braviestale: Tall blond guard of the Coliseum; his fear of Sable depends on the active slots.\n\n\u003c!-- CANON-CONFIRMADO-20261127 --\u003e\n\n## Author details\n\n- **CONFIRMED BY THE AUTHOR** · `Matriz de NPC y diálogos (31-10)`:\n  - He fears Sable only when she is not among the two active slots.\n  - He is courteous with Mira/Wren present and turned down an invitation from Elyra; he has no past partner and no universal cruelty.\n\n\u003c!-- VECINOS-AUTORIDAD-20261127 --\u003e\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eColiseum Guard (tall blond) is a supporting character in Braviestale: Tall blond guard of the Coliseum; his fear of Sable depends on the active slots.\u003c/p\u003e\n\u003cp\u003e\u0026lt;!-- CANON-CONFIRMADO-20261127 --\u0026gt;\u003c/p\u003e\n\u003ch2\u003eAuthor details\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003e\u003cstrong\u003eCONFIRMED BY THE AUTHOR\u003c/strong\u003e · \u003ccode\u003eMatriz de NPC y diálogos (31-10)\u003c/code\u003e:\u003c/li\u003e\u003cli\u003eHe fears Sable only when she is not among the two active slots.\u003c/li\u003e\u003cli\u003eHe is courteous with Mira/Wren present and turned down an invitation from Elyra; he has no past partner and no universal cruelty.\u003c/li\u003e\u003c/ul\u003e\n\u003cp\u003e\u0026lt;!-- VECINOS-AUTORIDAD-20261127 --\u0026gt;\u003c/p\u003e"
+};

@@ -1,0 +1,11 @@
+{
+  "file": "/home/gerardo/Desktop/btm/jh/game/data/enemigos_postdemo.json",
+  "type": "dict",
+  "keys": [
+    "version",
+    "enemigos",
+    "arte"
+  ],
+  "enemigos_count": 41,
+  "arte_count": 41
+}

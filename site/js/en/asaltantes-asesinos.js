@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "asaltantes-asesinos",
+  "title": "Raiders / Assassins",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nRaiders / Assassins is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Common on roads and in abandoned cities.\n\n## Combat role\n\nFast raid: comes and goes without leaving a trace. Precise assassination: only specific targets are attacked, without wasting time on enemies who are not worth it.\n\n## Weaknesses\n\n- Direct strength and open environments.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and tends to appear in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone in those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eRaiders / Assassins is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eCommon on roads and in abandoned cities.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eFast raid: comes and goes without leaving a trace. Precise assassination: only specific targets are attacked, without wasting time on enemies who are not worth it.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eDirect strength and open environments.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and tends to appear in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone in those regions.\u003c/p\u003e"
+};

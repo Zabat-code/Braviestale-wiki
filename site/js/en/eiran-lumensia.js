@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "eiran-lumensia",
+  "title": "Lorenzo",
+  "summary": "Resident of Lumensia · community gardener. Adult half-elf, simple hat and sorted seeds. Character from the postdemo stories block.",
+  "body": "Lorenzo is a supporting character in Braviestale: Resident of Lumensia · community gardener. Adult half-elf, simple hat and sorted seeds. Character from the postdemo stories block.\n\n**Trade:** community gardener. Adult half-elf, simple hat and sorted seeds\n\n## Personality\n\nCalm, speaks of what he watched grow; avoids moralizing\n\n## Phrases\n\n\u003e **«If I'm the only one watering it, it isn't everyone's»**\n\n\u003e **«Today I want the garden to survive when I'm gone.»**\n\n## Arcs in Which He Appears\n\n`LUM-03`\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eLorenzo is a supporting character in Braviestale: Resident of Lumensia · community gardener. Adult half-elf, simple hat and sorted seeds. Character from the postdemo stories block.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eTrade:\u003c/strong\u003e community gardener. Adult half-elf, simple hat and sorted seeds\u003c/p\u003e\n\u003ch2\u003ePersonality\u003c/h2\u003e\n\u003cp\u003eCalm, speaks of what he watched grow; avoids moralizing\u003c/p\u003e\n\u003ch2\u003ePhrases\u003c/h2\u003e\n\u003cblockquote\u003e\u003cstrong\u003e«If I\u0026#x27;m the only one watering it, it isn\u0026#x27;t everyone\u0026#x27;s»\u003c/strong\u003e\u003c/blockquote\u003e\n\u003cblockquote\u003e\u003cstrong\u003e«Today I want the garden to survive when I\u0026#x27;m gone.»\u003c/strong\u003e\u003c/blockquote\u003e\n\u003ch2\u003eArcs in Which He Appears\u003c/h2\u003e\n\u003cp\u003e\u003ccode\u003eLUM-03\u003c/code\u003e\u003c/p\u003e"
+};

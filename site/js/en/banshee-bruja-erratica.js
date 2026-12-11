@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "banshee-bruja-erratica",
+  "title": "Banshee / Erratic Witch",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nBanshee / Erratic Witch is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Humid areas, castles and abandoned foundations.\n\n## Combat role\n\nScreaming and cackling: it creates sound and light effects that disorganize enemies. It can appear in groups to increase the effect.\n\n## Weaknesses\n\n- Pure light and fire.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone through such regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eBanshee / Erratic Witch is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eHumid areas, castles and abandoned foundations.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eScreaming and cackling: it creates sound and light effects that disorganize enemies. It can appear in groups to increase the effect.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003ePure light and fire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone through such regions.\u003c/p\u003e"
+};

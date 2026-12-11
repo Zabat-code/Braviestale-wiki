@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "oso-de-montanas",
+  "title": "Oso de montañas",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Oso de montañas is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Area of craters, mountains and moorland.\n\n## Combat role\n\nPhysical attack: earth strike. Stress attack: loyal critical. It can attack with claws and paws, and its weight lets it knock enemies down.\n\n## Weaknesses\n\n- Marble and lava.\n\n## In the world of Braviestale\n\nThis enemy is a good example of hunting in harsh regions and tends to appear in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone in those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eOso de montañas is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eArea of craters, mountains and moorland.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003ePhysical attack: earth strike. Stress attack: loyal critical. It can attack with claws and paws, and its weight lets it knock enemies down.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eMarble and lava.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy is a good example of hunting in harsh regions and tends to appear in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone in those regions.\u003c/p\u003e"
+};

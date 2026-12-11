@@ -1,0 +1,19 @@
+{
+  "file": "/home/gerardo/Desktop/btm/jh/game/data/progresion_ff4_jh.json",
+  "type": "dict",
+  "keys": [
+    "version",
+    "referencia",
+    "fuentes",
+    "columnas_referencia",
+    "referencias",
+    "perfiles",
+    "adaptacion",
+    "curvas"
+  ],
+  "fuentes_count": 5,
+  "columnas_referencia_count": 8,
+  "referencias_count": 5,
+  "perfiles_count": 7,
+  "curvas_count": 7
+}

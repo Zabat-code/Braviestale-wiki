@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "manticora-menor",
+  "title": "Mantícora menor",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Mantícora menor is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Open desert areas, dunes and roads.\n\n## Combat role\n\nNight attack: a pointed strike. It can form an armor shield that gives it resistance to hits. Its driving allows it to move quickly across the sand.\n\n## Weaknesses\n\n- Light and fire.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone through such regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eMantícora menor is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eOpen desert areas, dunes and roads.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eNight attack: a pointed strike. It can form an armor shield that gives it resistance to hits. Its driving allows it to move quickly across the sand.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eLight and fire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone through such regions.\u003c/p\u003e"
+};

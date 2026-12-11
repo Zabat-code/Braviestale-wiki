@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "enemigo-quimera",
+  "title": "Chimera",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Chimera is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Mixed areas: the crossings between seas, deserts and mountains.\n\n## Combat Role\n\nMultiple attacks: its active parts launch attacks of different types. Each part can attack with a special ability, making it difficult to counterattack.\n\n## Weaknesses\n\n- Fire.\n\n## In the World of Braviestale\n\nThis enemy is a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone in those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eChimera is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eMixed areas: the crossings between seas, deserts and mountains.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat Role\u003c/h2\u003e\n\u003cp\u003eMultiple attacks: its active parts launch attacks of different types. Each part can attack with a special ability, making it difficult to counterattack.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eFire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the World of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy is a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has made many travelers avoid those routes alone in those regions.\u003c/p\u003e"
+};

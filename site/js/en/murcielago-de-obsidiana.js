@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "murcielago-de-obsidiana",
+  "title": "Obsidian Bat",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nObsidian Bat is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Dark, abyssal areas, abandoned foundations, abandoned temples.\n\n## Combat role\n\nAir attack: a flying strike. Shadow attack: attacks with magic. It can appear and\ndisappear in a few regions.\n\n## Weaknesses\n\n- Pure Luz and fire.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears\nin areas with high Miasma. Its appearance on faces and hands has made many\ntravelers avoid those routes alone in those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eObsidian Bat is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eDark, abyssal areas, abandoned foundations, abandoned temples.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eAir attack: a flying strike. Shadow attack: attacks with magic. It can appear and\u003cbr\u003edisappear in a few regions.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003ePure Luz and fire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears\u003cbr\u003ein areas with high Miasma. Its appearance on faces and hands has made many\u003cbr\u003etravelers avoid those routes alone in those regions.\u003c/p\u003e"
+};

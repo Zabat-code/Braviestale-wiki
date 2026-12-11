@@ -1,0 +1,14 @@
+{
+  "file": "/home/gerardo/Desktop/btm/jh/game/data/armas_sistema.json",
+  "type": "dict",
+  "keys": [
+    "armas",
+    "niveles_stats",
+    "precios_nivel",
+    "familias"
+  ],
+  "armas_count": 6,
+  "niveles_stats_count": 6,
+  "precios_nivel_count": 10,
+  "familias_count": 6
+}

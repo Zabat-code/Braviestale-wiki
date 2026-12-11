@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "fauna-mutada",
+  "title": "Fauna mutada",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nFauna mutada is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Contaminated areas and Miasma zones.\n\n## Combat role\n\nImprovised attack: uses whatever it finds as a weapon, with limited strength. Its mutated nature lets it adapt quickly to battle.\n\n## Weaknesses\n\n- Loud noises and fire.\n\n## In the world of Braviestale\n\nThis enemy is a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eFauna mutada is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eContaminated areas and Miasma zones.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eImprovised attack: uses whatever it finds as a weapon, with limited strength. Its mutated nature lets it adapt quickly to battle.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eLoud noises and fire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy is a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\u003c/p\u003e"
+};

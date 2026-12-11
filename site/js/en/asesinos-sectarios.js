@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "asesinos-sectarios",
+  "title": "Sectarian Assassins",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Sectarian Assassins is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Open areas of the Forgotten Continent, abandoned foundations.\n\n## Combat role\n\nAssassination: concentric fire wall. False: attacks the nearest enemy. They can be formed into groups to increase the effect.\n\n## Weaknesses\n\n- Pure fire and pure light hold them back.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Their appearance in faces and hands has made many travellers avoid those routes alone in those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eSectarian Assassins is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eOpen areas of the Forgotten Continent, abandoned foundations.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eAssassination: concentric fire wall. False: attacks the nearest enemy. They can be formed into groups to increase the effect.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003ePure fire and pure light hold them back.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Their appearance in faces and hands has made many travellers avoid those routes alone in those regions.\u003c/p\u003e"
+};

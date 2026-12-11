@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "enemigo-lich",
+  "title": "Lich",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Lich is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Dark and mystical areas, caves and forgotten temples.\n\n## Combat role\n\nControl magic: dominates enemies with psychic spells. It can summon sea and manipulate the magic in its surroundings to create exclusives.\n\n## Weaknesses\n\n- Fire and light.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eLich is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eDark and mystical areas, caves and forgotten temples.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eControl magic: dominates enemies with psychic spells. It can summon sea and manipulate the magic in its surroundings to create exclusives.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eFire and light.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\u003c/p\u003e"
+};

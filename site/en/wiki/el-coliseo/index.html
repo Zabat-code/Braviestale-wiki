@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'">
+  <title>El Coliseo</title>
+  <meta name="description" content="Combat area in Ciudadela where Sable and Greg have duels with their own rules; arena battles use specific enemies and elemental runes apply statuses.">
+  <base href="/Braviestale-wiki/">
+  <link rel="canonical" href="https://zabat-code.github.io/Braviestale-wiki/en/wiki/el-coliseo/">
+  <link rel="alternate" hreflang="es" href="https://zabat-code.github.io/Braviestale-wiki/wiki/el-coliseo/">
+<link rel="alternate" hreflang="en" href="https://zabat-code.github.io/Braviestale-wiki/en/wiki/el-coliseo/">
+<link rel="alternate" hreflang="x-default" href="https://zabat-code.github.io/Braviestale-wiki/wiki/el-coliseo/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="El Coliseo">
+  <meta property="og:description" content="Combat area in Ciudadela where Sable and Greg have duels with their own rules; arena battles use specific enemies and elemental runes apply statuses.">
+  <meta property="og:url" content="https://zabat-code.github.io/Braviestale-wiki/en/wiki/el-coliseo/">
+  <meta property="og:locale" content="en_US">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "El Coliseo",
+  "description": "Combat area in Ciudadela where Sable and Greg have duels with their own rules; arena battles use specific enemies and elemental runes apply statuses.",
+  "url": "https://zabat-code.github.io/Braviestale-wiki/en/wiki/el-coliseo/",
+  "inLanguage": "en",
+  "articleSection": "sistemas-juego",
+  "dateModified": "2026-11-25 00:18:33",
+  "mainEntityOfPage": "https://zabat-code.github.io/Braviestale-wiki/en/wiki/el-coliseo/"
+}</script>
+  <link rel="stylesheet" href="css/wiki.css">
+  <link rel="stylesheet" href="css/wiki-static.css">
+</head>
+<body class="bg-wiki-dark text-wiki-text min-h-screen flex flex-col font-sans antialiased">
+  <a href="index.html" class="wiki-skip-link">Skip to main content</a>
+  <header class="sticky top-0 z-50 bg-wiki-dark/95 border-b border-wiki-border px-4 py-2.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+      <a href="index.html" class="font-extrabold tracking-wider text-lg text-wiki-accent">Braviestale</a>
+      <nav aria-label="Explore wiki" class="flex items-center gap-3 text-xs text-wiki-accent">
+        <a href="index.html">Home</a>
+        <a href="wiki/index.html">Published articles</a>
+        <a href="index.html#categorias">Categories</a>
+      </nav>
+    </div>
+  </header>
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-6" id="mainContent">
+    <article class="space-y-6 animate-fadeIn">
+      <header>
+        <h1 class="wiki-title text-3xl font-extrabold" data-i18n-article="title">El Coliseo</h1>
+        <p class="text-base text-wiki-accent">Arena de Ciudadela: duelos, runas elementales y apuestas</p>
+        <p class="text-sm text-wiki-muted">Combat area in Ciudadela where Sable and Greg have duels with their own rules; arena battles use specific enemies and elemental runes apply statuses.</p>
+      </header>
+      
+      
+      <div class="article-layout">
+        <aside class="fandom-infobox"><h2 class="wiki-title">El Coliseo</h2><div class="fandom-infobox-row"><div class="fandom-infobox-label">Tipo</div><div class="fandom-infobox-value">Ubicación / sistema de combate</div></div><div class="fandom-infobox-row"><div class="fandom-infobox-label">Ciudad</div><div class="fandom-infobox-value">Ciudadela</div></div><div class="fandom-infobox-row"><div class="fandom-infobox-label">Duelos propios</div><div class="fandom-infobox-value">Sable, Greg</div></div><div class="fandom-infobox-row"><div class="fandom-infobox-label">Mecánica</div><div class="fandom-infobox-value">Runas elementales y estados</div></div></aside>
+        <div class="article-main wiki-prose" data-i18n-article="body" data-article-body><p>El Coliseo is a game system in Braviestale: Combat area in Ciudadela where Sable and Greg have duels with their own rules; arena battles use specific enemies and elemental runes apply statuses.</p>
+<h2>Featured duels</h2>
+<ul><li><strong>Sable:</strong> fixed duel equivalent to level 8, with AI profile <code>sable_coliseo</code>, high evasion (duel base doubled with a potion) and rotating selection of <strong>elemental runes</strong>. (<code>59_sable_coliseo.rpy</code>)</li><li><strong>Greg:</strong> optional duel after recruiting Sable; level 12, <strong>Shadow</strong> affinity, <strong>Impact</strong> attack, with <strong>MP drain</strong> on hit. (<code>83_greg_coliseo.rpy</code>)</li></ul>
+<h2>Elemental runes</h2>
+<p>In Sable&#x27;s duel, each rune applies a different status (<code>RUNAS_SABLE</code>):</p>
+<p>| Element | Status |<br>|---|---|<br>| Fire | Burn |<br>| Water | Wet |<br>| Earth | Heavy |<br>| Air | Disoriented |<br>| Light | Blindness |<br>| Shadow | Curse |</p>
+<h2>Arena enemies</h2>
+<p>The enemy catalog includes Coliseo-specific variants: <strong>Aspirante del Coliseo</strong>, <strong>Guardián de Arena</strong>, <strong>Veterano del Coliseo</strong> and <strong>Guerrero del Coliseo</strong>, as well as <strong>Guardia del Coliseo</strong>, <strong>Viajera</strong> and <strong>Showman</strong>.</p>
+<blockquote>Sources: <code>game/59_sable_coliseo.rpy</code>, <code>game/83_greg_coliseo.rpy</code>,</blockquote>
+<blockquote><code>game/34_misiones_arcos_ciudadela.rpy</code>, <code>game/data/enemigos.json</code>.</blockquote></div>
+      </div>
+      <p class="text-xs text-wiki-muted">DOCUMENTADO</p>
+      <details class="wiki-accordion wiki-technical-details"><summary>Public sources and provenance</summary><div class="wiki-accordion-body"><p>DOCUMENTADO</p><ul><li>game/59_sable_coliseo.rpy</li><li>game/83_greg_coliseo.rpy</li><li>game/34_misiones_arcos_ciudadela.rpy</li><li>game/data/enemigos.json</li></ul></div></details>
+    </article>
+  </main>
+  <footer class="bg-wiki-deep border-t border-wiki-border py-6 text-center text-xs text-wiki-muted">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>Braviestale Wiki · archive of characters, places and stories</span>
+      <span><span>Donation link pending publication</span></span>
+    </div>
+  </footer>
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/static-page.js"></script>
+</body>
+</html>

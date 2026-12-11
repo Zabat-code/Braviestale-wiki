@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "enemigo-basilisco",
+  "title": "Basilisco",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nBasilisco is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Warm areas, dunes and sandy terrain.\n\n## Combat role\n\nIts venom lowers perception and weakens enemies. It can spread its venom over its skin and the surrounding air, making any contact with it dangerous.\n\n## Weaknesses\n\n- Fire and light.\n\n## In the world of Braviestale\n\nThis enemy is a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eBasilisco is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eWarm areas, dunes and sandy terrain.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eIts venom lowers perception and weakens enemies. It can spread its venom over its skin and the surrounding air, making any contact with it dangerous.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eFire and light.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy is a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\u003c/p\u003e"
+};

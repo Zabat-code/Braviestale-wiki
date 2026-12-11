@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "buitre-rapaz",
+  "title": "Buitre rapaz",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nBuitre rapaz is an enemy in the bestiary of Braviestale.\n\n## Habitat\n\n- Circular areas, mountain leaps and paths.\n\n## Combat Role\n\nPrecise attack: a quick, hurried strike. It approaches silently, strikes with its sharp teeth and withdraws before its victim can react.\n\n## Weaknesses\n\n- Fire.\n\n## In the World of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and often appears in areas with high Miasma. Its appearance face-to-face and hand-to-hand has led many travelers to avoid those routes alone through such regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eBuitre rapaz is an enemy in the bestiary of Braviestale.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eCircular areas, mountain leaps and paths.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat Role\u003c/h2\u003e\n\u003cp\u003ePrecise attack: a quick, hurried strike. It approaches silently, strikes with its sharp teeth and withdraws before its victim can react.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eFire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the World of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and often appears in areas with high Miasma. Its appearance face-to-face and hand-to-hand has led many travelers to avoid those routes alone through such regions.\u003c/p\u003e"
+};

@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "perro-de-hueso-inspiracion-tipo-cubone",
+  "title": "Bone Dog (Cubone-style inspiration)",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "\nPerro de hueso (Cubone-style inspiration) is an enemy in the bestiary of Braviestale.\n\n## Habitat\n\n- Forest areas, thickets and woods.\n\n## Combat Role\n\nFast attack: it chases enemies and attacks them with the speed of a run. It can defend its bone and attack in silence.\n\n## Weaknesses\n\n- Fire.\n\n## In the World of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and often appears in areas with high Miasma. Its appearance face-to-face and hand-to-hand has led many travelers to avoid those routes alone through such regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003ePerro de hueso (Cubone-style inspiration) is an enemy in the bestiary of Braviestale.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eForest areas, thickets and woods.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat Role\u003c/h2\u003e\n\u003cp\u003eFast attack: it chases enemies and attacks them with the speed of a run. It can defend its bone and attack in silence.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eFire.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the World of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and often appears in areas with high Miasma. Its appearance face-to-face and hand-to-hand has led many travelers to avoid those routes alone through such regions.\u003c/p\u003e"
+};

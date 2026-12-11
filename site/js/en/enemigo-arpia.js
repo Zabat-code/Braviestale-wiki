@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "enemigo-arpia",
+  "title": "Harpy",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Harpy is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Dwells in abandoned stables and foundations where there is little movement.\n\n## Combat role\n\nAerial attack: fast and precise strike. Salt claws: deals damage while flying. Can attack in groups to startle.\n\n## Weaknesses\n\n- Pure fire and pure light push it back. Its speed allows it to stay out of reach.\n\n## In the world of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eHarpy is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eDwells in abandoned stables and foundations where there is little movement.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat role\u003c/h2\u003e\n\u003cp\u003eAerial attack: fast and precise strike. Salt claws: deals damage while flying. Can attack in groups to startle.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003ePure fire and pure light push it back. Its speed allows it to stay out of reach.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the world of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Its appearance on faces and hands has led many travelers to avoid those routes alone through those regions.\u003c/p\u003e"
+};

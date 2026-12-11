@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "vela-lumensia",
+  "title": "Prudencia",
+  "summary": "Resident of Lumensia · guesthouse keeper. Elderly human, keyring and red scarf. Character from the postdemo stories block.",
+  "body": "Prudencia is a supporting character in Braviestale: a resident of Lumensia · guesthouse keeper. Elderly human, keyring and red scarf. Character from the postdemo stories block.\n\n**Occupation:** guesthouse keeper. Elderly human, keyring and red scarf\n\n## Personality\n\nWelcoming, sets limits with humor\n\n## Lines\n\n\u003e **«There is a bed. What there isn't is a second bed inside the first»**\n\n\u003e **«Today I want to keep rooms accessible and quiet.»**\n\n## Arcs featured in\n\n`LUM-04`\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003ePrudencia is a supporting character in Braviestale: a resident of Lumensia · guesthouse keeper. Elderly human, keyring and red scarf. Character from the postdemo stories block.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eOccupation:\u003c/strong\u003e guesthouse keeper. Elderly human, keyring and red scarf\u003c/p\u003e\n\u003ch2\u003ePersonality\u003c/h2\u003e\n\u003cp\u003eWelcoming, sets limits with humor\u003c/p\u003e\n\u003ch2\u003eLines\u003c/h2\u003e\n\u003cblockquote\u003e\u003cstrong\u003e«There is a bed. What there isn\u0026#x27;t is a second bed inside the first»\u003c/strong\u003e\u003c/blockquote\u003e\n\u003cblockquote\u003e\u003cstrong\u003e«Today I want to keep rooms accessible and quiet.»\u003c/strong\u003e\u003c/blockquote\u003e\n\u003ch2\u003eArcs featured in\u003c/h2\u003e\n\u003cp\u003e\u003ccode\u003eLUM-04\u003c/code\u003e\u003c/p\u003e"
+};

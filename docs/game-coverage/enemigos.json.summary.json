@@ -1,0 +1,11 @@
+{
+  "file": "/home/gerardo/Desktop/btm/jh/game/data/enemigos.json",
+  "type": "dict",
+  "keys": [
+    "version",
+    "enemigos",
+    "items"
+  ],
+  "enemigos_count": 44,
+  "items_count": 72
+}

@@ -1,0 +1,8 @@
+window.WIKI_EN_ARTICLE = {
+  "slug": "sectarios-clandestinos",
+  "title": "Clandestine Sectarians",
+  "summary": "Enemy. Real data from the game's enemy catalog.",
+  "body": "Clandestine Sectarians is an enemy in Braviestale's bestiary.\n\n## Habitat\n\n- Dark areas, streets and abandoned foundations.\n\n## Combat Role\n\nClose-in attack: they strike at close range with benefit swords. They travel in silence and attack when the enemy least expects it.\n\n## Weaknesses\n\n- Light.\n\n## In the World of Braviestale\n\nThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Their appearance in faces and hands has led many travelers to avoid those routes alone through such regions.\n",
+  "translation_status": "reviewed",
+  "body_html": "\u003cp\u003eClandestine Sectarians is an enemy in Braviestale\u0026#x27;s bestiary.\u003c/p\u003e\n\u003ch2\u003eHabitat\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eDark areas, streets and abandoned foundations.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eCombat Role\u003c/h2\u003e\n\u003cp\u003eClose-in attack: they strike at close range with benefit swords. They travel in silence and attack when the enemy least expects it.\u003c/p\u003e\n\u003ch2\u003eWeaknesses\u003c/h2\u003e\n\u003cul\u003e\u003cli\u003eLight.\u003c/li\u003e\u003c/ul\u003e\n\u003ch2\u003eIn the World of Braviestale\u003c/h2\u003e\n\u003cp\u003eThis enemy offers a good example of hunting in harsh regions and usually appears in areas with high Miasma. Their appearance in faces and hands has led many travelers to avoid those routes alone through such regions.\u003c/p\u003e"
+};
