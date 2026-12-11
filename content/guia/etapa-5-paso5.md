@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 5: Mazmorra de Profundidades"
+subtitle: "Quinta escena: Profundidades subterráneas"
+category: "guia"
+summary: "Paso 5 de 12: Desciende a las profundidades bajo la Ciudadela. Resuelve el acertijo de las runas para continuar."
+tags: "guia,etapa-5,mazmorra"
+image: "etapa-5-runas.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-5"
+review_note: "Captura de pantalla de la entrada a las profundidades. El acertijo de las runas requiere ordenar los símbolos según el lore del juego."
+infobox:
+  title: "Etapa 5: Profundidades"
+  subtitle: "Acertijo de runas"
+  attributes:
+    - label: "Objetivo"
+      value: "Resolver el acertijo de las 4 runas"
+    - label: "Dificultad"
+      value: "Media - requiere lore"
+    - label: "Recompensa"
+      value: "Llave antigua"

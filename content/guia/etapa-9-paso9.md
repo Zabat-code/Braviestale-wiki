@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 9: Torre de Observación"
+subtitle: "Novena escena: La torre prohibida"
+category: "guia"
+summary: "Paso 9 de 12: Sube a la torre de observación para obtener una vista panorámica del mapa y el próximo objetivo."
+tags: "guia,etapa-9,torre"
+image: "etapa-9-torre.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-9"
+review_note: "Captura de pantalla de la torre de observación. Una escalera espiral lleva a la cima. La vista muestra toda la región incluyendo la aldea de origen."
+infobox:
+  title: "Etapa 9: Torre de Observación"
+  subtitle: "Vista panorámica"
+  attributes:
+    - label: "Subida"
+      value: "12 pisos de escalera"
+    - label: "Vista"
+      value: "Todo el mapa de la región"
+    - label: "Objetivo visible"
+      value: "Ciudadela final"

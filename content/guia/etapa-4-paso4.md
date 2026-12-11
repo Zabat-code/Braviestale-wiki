@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 4: Patio Interior"
+subtitle: "Cuarta escena: El patio de armas"
+category: "guia"
+summary: "Paso 4 de 12: El patio interior de la Ciudadela. Entrena a tus compañeros y prepárate para los desafíos siguientes."
+tags: "guia,etapa-4,patio"
+image: "etapa-4-patio.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-4"
+review_note: "Captura de pantalla del patio interior. Aquí el jugador puede entrenar a sus compañeros antes de continuar."
+infobox:
+  title: "Etapa 4: Patio Interior"
+  subtitle: "Preparación"
+  attributes:
+    - label: "Objetivo"
+      value: "Entrenar a compañeros y recolectar recursos"
+    - label: "Recursos"
+      value: "3 cristales de entrenamiento"
+    - label: "Compañeros disponibles"
+      value: "Mira y Dorian"

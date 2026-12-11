@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 10: Batalla Final"
+subtitle: "Decimoprimera escena: El enfrentamiento"
+category: "guia"
+summary: "Paso 10 de 12: La batalla final contra el jefe principal. Usa todas las habilidades y compañeros aprendidos a lo largo del recorrido."
+tags: "guia,etapa-10,jefe"
+image: "etapa-10-jefe.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-10"
+review_note: "Captura de pantalla de la batalla final. El jefe principal con todas sus fases. Recomendación: usa los buffs de las etapas anteriores y maximiza la afinidad con los compañeros."
+infobox:
+  title: "Etapa 10: Batalla Final"
+  subtitle: "Jefe final"
+  attributes:
+    - label: "Fases"
+      value: "3 fases"
+    - label: "Recomendación"
+      value: "Maxima afinidad con compañeros antes"
+    - label: "Premio"
+      value: "Créditos de final + logro"

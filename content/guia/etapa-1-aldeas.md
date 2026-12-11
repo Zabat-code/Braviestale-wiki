@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 1: Aldea - Comienzo de la aventura"
+subtitle: "Primera escena: La aldea de inicio"
+category: "guia"
+summary: "Paso 1 de 12: Explora la aldea, habla con los NPCs y entiende los controles básicos."
+tags: "guia,etapa-1,albegi"
+image: "etapa-1-aldeas.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-1"
+review_note: "Captura de pantalla de la aldea al inicio. Aquí el jugador aprende a moverse, hablar con aldeanos y recibir la primera misión."
+infobox:
+  title: "Etapa 1: Aldea"
+  subtitle: "Comienzo de la aventura"
+  attributes:
+    - label: "Objetivo"
+      value: "Explorar la aldea y hablar con el alcalde"
+    - label: "Ubicación"
+      value: "Aldea inicial"
+    - label: "NPC clave"
+      value: "Mayor Alden"

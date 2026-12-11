@@ -1,0 +1,20 @@
+---\ntitle: "Mapa de Recorrido - Braviestale Demo"
+subtitle: "Sigue el camino marcado paso a paso"
+category: "guia"
+summary: "Visualización paso a paso del recorrido de la demo desde la aldea hasta la Ciudadela."
+tags: "guia,mapa,recorrido,visual"
+image: "mapa-recorrido-full.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: ""
+review_note: "Mapa visual con capturas de pantalla de cada etapa para que los jugadores no se pierdan"
+infobox:
+  title: "Mapa de Recorrido"
+  subtitle: "12 pasos de la aldea a la Ciudadela"
+  attributes:
+    - label: "Etapas totales"
+      value: "12 escenas principales"
+    - label: "Inicio"
+      value: "Aldea"
+    - label: "Fin"
+      value: "Ciudadela"

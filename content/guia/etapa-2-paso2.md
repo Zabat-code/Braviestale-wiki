@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 2: Sendero a la Ciudadela"
+subtitle: "Segunda escena: El camino hacia la Ciudadela"
+category: "guia"
+summary: "Paso 2 de 12: Sigue el sendero principal, derrota a los primeros enemigos y llega a las puertas de la Ciudadela."
+tags: "guia,etapa-2,sendero"
+image: "etapa-2-paso2.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-2"
+review_note: "Captura de pantalla del sendero entre la aldea y la Ciudadela. El jugador debe seguir el camino principal sin desviarse."
+infobox:
+  title: "Etapa 2: Sendero"
+  subtitle: "Hacia la Ciudadela"
+  attributes:
+    - label: "Objetivo"
+      value: "Llegar a las puertas de la Ciudadela"
+    - label: "Enemigos"
+      value: "Goblins menores (2-3)"
+    - label: "Distancia"
+      value: "Aprox. 500m desde la aldea"

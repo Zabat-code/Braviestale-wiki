@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 12: Despedida Final"
+subtitle: "Decimotercera escena: Créditos y resumen"
+category: "guia"
+summary: "Paso 12 de 12: Créditos finales, resumen de logros y opciones posteriores a la campaña. ¿Qué hacer después de completar la demo?"
+tags: "guia,etapa-12,creditos"
+image: "etapa-12-creditos.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-12"
+review_note: "Captura de pantalla de los créditos finales y el menú posterior a la campaña. Incluye logros desbloqueados y opciones New Game+."
+infobox:
+  title: "Etapa 12: Despedida Final"
+  subtitle: "Después de la campaña"
+  attributes:
+    - label: "Logros"
+      value: "Hasta 15 desbloqueables"
+    - label: "New Game+"
+      value: "Disponible al completar"
+    - label: "Actividades opcionales"
+      value: "Romances, encargos secundarios"

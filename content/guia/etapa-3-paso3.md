@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 3: Entrada a la Ciudadela"
+subtitle: "Tercera escena: Primeras puertas"
+category: "guia"
+summary: "Paso 3 de 12: Entra a la Ciudadela por la puerta principal, evita trampas y encuentra el camino al patio interior."
+tags: "guia,etapa-3,ciudadela"
+image: "etapa-3-paso3.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-3"
+review_note: "Captura de pantalla del interior de la Ciudadela al entrar por la puerta principal. Busca la señal roja que indica la ruta correcta."
+infobox:
+  title: "Etapa 3: Ciudadela"
+  subtitle: "Entrada principal"
+  attributes:
+    - label: "Objetivo"
+      value: "Superar la puerta principal y entrar al patio"
+    - label: "Trampas"
+      value: "1 trampa de presión visible"
+    - label: "Pista"
+      value: "Sigue las antorchas rojas"

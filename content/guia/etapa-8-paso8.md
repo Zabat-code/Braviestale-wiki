@@ -1,0 +1,22 @@
+---\ntitle: "Etapa 8: Salón de Consejos"
+subtitle: "Octava escena: Consejo con los mayores"
+category: "guia"
+summary: "Paso 8 de 12: Habla con los mayores en el salón principal. Toma decisiones que afectan el final del juego."
+tags: "guia,etapa-8,salon"
+image: "etapa-8-salon.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-8"
+review_note: "Captura de pantalla del salón de consejos. Figuras de los mayores alrededor de una mesa. El jugador debe elegir una de tres opciones de diálogo."
+infobox:
+  title: "Etapa 8: Salón de Consejos"
+  subtitle: "Decisiones críticas"
+  attributes:
+    - label: "Decisión 1"
+      value: "Aliarse con los elfos"
+    - label: "Decisión 2"
+      value: "Aliarse con los humanos"
+    - label: "Decisión 3"
+      value: "Neutralidad"
+    - label: "Impacto"
+      value: "Afecta el final del juego"

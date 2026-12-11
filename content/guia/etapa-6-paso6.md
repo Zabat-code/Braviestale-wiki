@@ -1,0 +1,22 @@
+---\ntitle: "Etapa 6: Cámaras de Pruebas"
+subtitle: "Sexta escena: Pruebas de valor"
+category: "guia"
+summary: "Paso 6 de 12: Supera 3 desafíos de combate y habilidad en las cámaras de pruebas. Cada uno otorga un beneficio diferente."
+tags: "guia,etapa-6,camaras"
+image: "etapa-6-pruebas.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-6"
+review_note: "Captura de pantalla de las cámaras de pruebas. Tres estaciones con desafíos de combate, habilidad y conocimiento lore."
+infobox:
+  title: "Etapa 6: Cámaras de Pruebas"
+  subtitle: "3 desafíos"
+  attributes:
+    - label: "Desafío 1"
+      value: "Combate (derrota a 5 enemigos)"
+    - label: "Desafío 2"
+      value: "Habilidad (plataforma)"
+    - label: "Desafío 3"
+      value: "Lore (preguntas sobre el juego)"
+    - label: "Premio final"
+      value: "Poción de resistencia"

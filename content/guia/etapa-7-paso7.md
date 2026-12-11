@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 7: Cámara de Eco"
+subtitle: "Séptima escena: El eco del pasado"
+category: "guia"
+summary: "Paso 7 de 12: Encuentra el eco de batallas pasadas. Una visión narrativa que revela el historial de la Ciudadela."
+tags: "guia,etapa-7,eco"
+image: "etapa-7-eco.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-7"
+review_note: "Captura de pantalla de la cámara de eco. Efecto visual de proyecciones fantasmas que narran la historia de la Ciudadela."
+infobox:
+  title: "Etapa 7: Cámara de Eco"
+  subtitle: "Narrativa"
+  attributes:
+    - label: "Objetivo"
+      value: "Presenciar la visión histórica"
+    - label: "Aprendizaje"
+      value: "Historia de la Ciudadela y sus defensas"
+    - label: "Consejo"
+      value: "Presta atención a los diálogos fantasmales"

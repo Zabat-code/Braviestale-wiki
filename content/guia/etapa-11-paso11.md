@@ -1,0 +1,20 @@
+---\ntitle: "Etapa 11: Epílogo"
+subtitle: "Decimosegunda escena: Después de la batalla"
+category: "guia"
+summary: "Paso 11 de 12: Después de derrotar al jefe, el juego muestra el epílogo. Véanse los resultados de las decisiones tomadas a lo largo de la campaña."
+tags: "guia,etapa-11,epilogo"
+image: "etapa-11-epilogo.png"
+status: "DOCUMENTADO"
+sources: ["Guía de la demo 1.8.5"]
+internal_id: "etapa-11"
+review_note: "Captura de pantalla del epílogo. Escena de cierre con los personajes principales. Muestra el destino de cada compañero según las decisiones del jugador."
+infobox:
+  title: "Etapa 11: Epílogo"
+  subtitle: "Cierre de la historia"
+  attributes:
+    - label: "Duración"
+      value: "5-10 minutos"
+    - label: "Finales múltiples"
+      value: "3 variantes según decisiones"
+    - label: "Créditos"
+      value: "Incluidos al final"
